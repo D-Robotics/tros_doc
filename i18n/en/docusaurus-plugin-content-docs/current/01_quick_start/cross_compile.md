@@ -88,6 +88,24 @@ sudo docker run -it --entrypoint="/bin/bash" -v PC local directory:docker direct
 
 </TabItem>
 
+<TabItem value="jazzy" label="Jazzy">
+
+```shell
+## Create directory
+cd  /mnt/data/kairui.wang/test
+mkdir -p cc_ws/tros_ws/src
+## Get cross-compilation docker
+wget http://archive.d-robotics.cc/TogetheROS/cross_compile_docker/pc_tros_ubuntu24.04_v1.0.1.tar.gz
+## Load docker image
+sudo docker load --input pc_tros_ubuntu24.04_v1.0.1.tar.gz
+## View image ID for pc_tros
+sudo docker images
+## Start docker with mounted directory
+sudo docker run -it --entrypoint="/bin/bash" -v PC local directory:docker directory imageID, for example sudo docker run -it --entrypoint="/bin/bash" -v /mnt/data/kairui.wang/test:/mnt/test 7558a8995e6d
+```
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -130,7 +148,7 @@ sudo docker load --input pc_tros_ubuntu24.04_v1.0.1.tar.gz
 ## View image ID for pc_tros
 sudo docker images
 ## Start docker with mounted directory
-sudo docker run -it --entrypoint="/bin/bash" -v PC local directory:docker directory imageID, for example sudo docker run -it --entrypoint="/bin/bash" -v /mnt/data/kairui.wang/test:/mnt/test 4cbdb9d61e19
+sudo docker run -it --entrypoint="/bin/bash" -v PC local directory:docker directory imageID, for example sudo docker run -it --entrypoint="/bin/bash" -v /mnt/data/kairui.wang/test:/mnt/test 7558a8995e6d
 ```
 
 </TabItem>
@@ -188,6 +206,20 @@ vcs-import src < ./robot_dev_config/ros2_release.repos
 cd /mnt/test/cc_ws/tros_ws
 ## Get configuration files
 git clone https://github.com/D-Robotics/robot_dev_config.git -b develop 
+## Run cd robot_dev_config, use git tag --list to view available release versions
+## Use git reset --hard [tag] to specify release version. See Build Specific tros.b Version section on this page for details
+## Pull code
+vcs-import src < ./robot_dev_config/ros2_release.repos 
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```shell
+cd /mnt/test/cc_ws/tros_ws
+## Get configuration files
+git clone https://github.com/D-Robotics/robot_dev_config.git -b jazzy
 ## Run cd robot_dev_config, use git tag --list to view available release versions
 ## Use git reset --hard [tag] to specify release version. See Build Specific tros.b Version section on this page for details
 ## Pull code
@@ -256,6 +288,14 @@ The complete project directory structure is as follows
 The `tros_ws/robot_dev_config` path contains configuration and script files needed for code pulling, building, and packaging; the `tros_ws/src` path stores the pulled code; the `sysroot_docker` path contains header files and libraries for cross-compilation dependencies, corresponding to the RDK's `/` directory. For example, the media library path in `sysroot_docker` is `sysroot_docker/usr/lib/hbmedia/` , and on RDK it is `/usr/lib/hbmedia/` .
 
 During compilation, the `sysroot_docker` installation path is specified via the `CMAKE_SYSROOT` macro in the `robot_dev_config/aarch64_toolchainfile.cmake` build script.
+
+<DocScope products="RDK-X5">
+
+:::info
+For Ubuntu 24.04 (Jazzy), the sysroot directory is named `sysroot_docker_noble`. It corresponds to `sysroot_docker` in the directory structure above and is likewise placed under `cc_ws`; its `usr_x5` subdirectory holds the header files and libraries needed for RDK X5 cross compilation. Both `build.sh` and `aarch64_toolchainfile.cmake` in `robot_dev_config` already use the name `sysroot_docker_noble`.
+:::
+
+</DocScope>
 
 :::info
 For robot_dev_config tag numbers (version information), please refer to the [Release Notes](./changelog.md) section.

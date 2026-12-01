@@ -26,6 +26,15 @@ Nav2 (Navigation2) is the built-in navigation framework in ROS2, designed to fin
 | RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | Start the simulation environment on the PC, start navigation on the RDK, and display navigation results via Rviz2 |
 | RDK S100, RDK S100P | Ubuntu 22.04 (Humble) | Start the simulation environment on the PC, start navigation on the RDK, and display navigation results via Rviz2 |
 
+<DocScope products="RDK-X5">
+
+:::info
+The simulation flow of this chapter is not yet available for the Ubuntu 24.04 (Jazzy) version of RDK X5; this chapter currently applies to the Ubuntu 22.04 (Humble) version only.
+:::
+
+</DocScope>
+
+
 ## Preparation
 
 ### RDK Platform

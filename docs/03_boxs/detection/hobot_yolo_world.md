@@ -23,7 +23,7 @@ YOLO-World 是一种先进的开放词汇目标检测方法，根据输入文本
 
 | 平台                             | 运行方式     | 示例功能                                                 |
 | -------------------------------- | ------------ | -------------------------------------------------------- |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | 启动 MIPI/USB 摄像头/本地回灌，并通过 Web 展示推理渲染结果 |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) | 启动 MIPI/USB 摄像头/本地回灌，并通过 Web 展示推理渲染结果 |
 
 ## 算法信息
 
@@ -63,6 +63,15 @@ YOLO-World(hobot_yolo_world) package 订阅 sensor package 发布的图片，同
 ```bash
 # 配置tros.b环境
 source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
 ```
 
 </TabItem>
@@ -110,6 +119,27 @@ ros2 launch hobot_yolo_world yolo_world.launch.py yolo_world_texts:="red bottle,
 
 </TabItem>
 
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
+```
+
+```shell
+
+# 从tros.b的安装路径中拷贝出运行示例需要的配置文件。
+cp -r /opt/tros/${TROS_DISTRO}/lib/hobot_yolo_world/config/ .
+
+# 配置USB摄像头
+export CAM_TYPE=usb
+
+# 启动launch文件
+ros2 launch hobot_yolo_world yolo_world.launch.py yolo_world_texts:="red bottle,trash bin"
+```
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -124,6 +154,15 @@ ros2 launch hobot_yolo_world yolo_world.launch.py yolo_world_texts:="red bottle,
 ```bash
 # 配置tros.b环境
 source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
 ```
 
 </TabItem>
@@ -203,6 +242,10 @@ cd tool/
 # 安装依赖
 pip install -r requirements.txt
 ```
+
+:::caution **注意**
+如果执行上面的命令时提示 `error: externally-managed-environment`（Ubuntu 24.04 的 pip 默认禁止往系统环境安装软件包），请在命令末尾加上 `--break-system-packages` 参数后重新执行，即 `pip install -r requirements.txt --break-system-packages`。
+:::
 
 ```bash
 # 修改class.list里的词汇

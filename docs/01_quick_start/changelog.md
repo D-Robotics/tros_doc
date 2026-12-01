@@ -369,6 +369,16 @@ import DocScope from '@site/src/components/DocScope';
 - 修复编译器升级引入的兼容性问题。
 - 修复板端编译部分 ROS2 pkg 存在的路径依赖问题。
 
+## tros-jazzy
+
+### 版本号：2.5.8 (2026-11-28)
+
+新增功能（ `RDK X5` 平台）：
+- 支持 `RDK X5` 平台。
+
+功能变更（ `RDK X5` 平台）：
+- 适配 Ubuntu 24.04 系统和 ROS2 Jazzy。
+
 </DocScope>
 
 <DocScope products="RDK-S100">

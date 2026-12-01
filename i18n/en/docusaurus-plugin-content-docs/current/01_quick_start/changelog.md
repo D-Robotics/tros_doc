@@ -369,6 +369,16 @@ Bug Fixes:
 - Fixed compatibility issues introduced by compiler upgrade.
 - Fixed path dependency issues in some ROS2 pkg on-board compilation.
 
+## tros-jazzy
+
+### Version: 2.5.8 (2026-11-28)
+
+New Features ( `RDK X5` platform):
+- Support for `RDK X5` platform.
+
+Changes ( `RDK X5` platform):
+- Adapted to Ubuntu 24.04 system and ROS2 Jazzy.
+
 </DocScope>
 
 <DocScope products="RDK-S100">

@@ -27,6 +27,15 @@ import DocScope from '@site/src/components/DocScope';
 | RDK X3 | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) | 启动音频模块算法，并在终端显示结果 |
 | RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | 启动音频模块算法，并在终端显示结果 |
 
+<DocScope products="RDK-X5">
+
+:::info
+RDK X5 的 Ubuntu 24.04 (Jazzy) 版本暂不提供 hobot_audio 功能包，本章节仅适用于 Ubuntu 22.04 (Humble) 版本。Jazzy 版本上如需语音唤醒、命令词识别、声源定位和语音识别功能，可以参考 [speech_agent_audio](speech_agent_audio.md)、[speech_agent_asr](speech_agent_asr.md) 和[智能语音盒子](../../04_apps/smart_voice_box.md)。
+:::
+
+</DocScope>
+
+
 ## 准备工作
 
 1. RDK 已烧录好 Ubuntu 系统镜像。

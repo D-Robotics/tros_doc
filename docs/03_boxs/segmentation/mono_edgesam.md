@@ -26,7 +26,7 @@ mono_edgesam package 是基于 [EdgeSAM](https://github.com/chongzhou96/EdgeSAM)
 
 | 平台                  | 运行方式     | 示例功能                                                     |
 | --------------------- | ------------ | ------------------------------------------------------------ |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | · 启动 MIPI/USB 摄像头/本地回灌, 推理渲染结果在 Web 显示/保存在本地 |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) | · 启动 MIPI/USB 摄像头/本地回灌, 推理渲染结果在 Web 显示/保存在本地 |
 | RDK S100, RDK S100P | Ubuntu 22.04 (Humble) | · 启动 MIPI/USB 摄像头/本地回灌, 推理渲染结果在 Web 显示/保存在本地 |
 | RDK S600 | Ubuntu 24.04 (Jazzy) | · 启动 MIPI/USB 摄像头/本地回灌, 推理渲染结果在 Web 显示/保存在本地 |
 
@@ -77,6 +77,15 @@ package 对外发布包含语义分割和目标检测信息的算法 msg, 用户
 ```bash
 # 配置tros.b环境
 source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
 ```
 
 </TabItem>
@@ -133,6 +142,15 @@ source /opt/tros/humble/setup.bash
 
 </TabItem>
 
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
+```
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -181,6 +199,15 @@ ros2 launch mono_edgesam sam.launch.py
 ```bash
 # 配置tros.b环境
 source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
 ```
 
 </TabItem>

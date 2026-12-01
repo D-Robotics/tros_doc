@@ -314,7 +314,7 @@ Code repository: [https://github.com/D-Robotics/hobot_cv](https://github.com/D-R
 | Platform | Runtime | Example Functionality |
 | ------- | ------------- | ------------------------------ |
 | RDK X3, RDK X3 Module| Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) | Read images and crop them |
-| RDK X5, RDK X5 Module| Ubuntu 22.04 (Humble) | Read images and crop them |
+| RDK X5, RDK X5 Module| Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) | Read images and crop them |
 
 ### Preparation
 
@@ -358,6 +358,15 @@ source /opt/tros/humble/setup.bash
 ```bash
 # Configure tros.b environment
 source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
 ```
 
 </TabItem>
@@ -407,7 +416,7 @@ Code repository: [https://github.com/D-Robotics/hobot_cv](https://github.com/D-R
 | Platform | Runtime |
 | ------- | ------------- |
 | RDK X3, RDK X3 Module | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) |
-| RDK X5, RDK X5 Module| Ubuntu 22.04 (Humble) |
+| RDK X5, RDK X5 Module| Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) |
 | RDK S100 | Ubuntu 22.04 (Humble) |
 | RDK S600 | Ubuntu 24.04 (Jazzy) |
 
@@ -453,6 +462,15 @@ source /opt/tros/humble/setup.bash
 ```bash
 # Configure tros.b environment
 source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
 ```
 
 </TabItem>
@@ -748,6 +766,7 @@ Code repository: [https://github.com/D-Robotics/hobot_cv](https://github.com/D-R
 | Platform | Runtime | Example Functionality |
 | ------- | ------------- | ------------------------------ |
 | RDK X5, RDK X5 Module, RDK S100 | Ubuntu 22.04 (Humble) | Conversion between nv12 and bgr24 |
+| RDK X5, RDK X5 Module | Ubuntu 24.04 (Jazzy) | Conversion between nv12 and bgr24 |
 | RDK S600 | Ubuntu 24.04 (Jazzy) | Conversion between nv12 and bgr24 |
 
 ### Preparation
@@ -769,6 +788,15 @@ Code repository: [https://github.com/D-Robotics/hobot_cv](https://github.com/D-R
 ```bash
 # Configure tros.b environment
 source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
 ```
 
 </TabItem>

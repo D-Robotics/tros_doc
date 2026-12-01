@@ -24,6 +24,7 @@ Web 展示用于预览摄像头图像（JPEG 格式）和算法效果，通过�
 | ------- | ------------- | ------------------------------ |
 | RDK X3, RDK X3 Module | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble)  | 启动 MIPI 摄像头，并通过 Web 展示图像 |
 | RDK X5, RDK X5 Module,RDK S100 | Ubuntu 22.04 (Humble)  | 启动 MIPI 摄像头，并通过 Web 展示图像 |
+| RDK X5, RDK X5 Module | Ubuntu 24.04 (Jazzy)  | 启动 MIPI 摄像头，并通过 Web 展示图像 |
 | RDK S600 | Ubuntu 24.04 (Jazzy) | 启动 MIPI 摄像头，并通过 Web 展示图像 |
 
 ### 准备工作
@@ -76,6 +77,16 @@ Web 展示用于预览摄像头图像（JPEG 格式）和算法效果，通过�
    ```
 
    </TabItem>
+
+   <TabItem value="jazzy" label="Jazzy">
+
+   ```bash
+   # 配置tros.b环境
+   source /opt/tros/jazzy/setup.bash
+   ```
+
+   </TabItem>
+
    </Tabs>
    </DocScope>
 
@@ -143,6 +154,16 @@ Web 展示用于预览摄像头图像（JPEG 格式）和算法效果，通过�
    ```
 
    </TabItem>
+
+   <TabItem value="jazzy" label="Jazzy">
+
+   ```bash
+   # 配置tros.b环境
+   source /opt/tros/jazzy/setup.bash
+   ```
+
+   </TabItem>
+
    </Tabs>
    </DocScope>
 
@@ -210,6 +231,16 @@ Web 展示用于预览摄像头图像（JPEG 格式）和算法效果，通过�
    ```
 
    </TabItem>
+
+   <TabItem value="jazzy" label="Jazzy">
+
+   ```bash
+   # 配置tros.b环境
+   source /opt/tros/jazzy/setup.bash
+   ```
+
+   </TabItem>
+
    </Tabs>
    </DocScope>
 
@@ -270,7 +301,7 @@ Web 展示用于预览摄像头图像（JPEG 格式）和算法效果，通过�
 | 平台     | 运行方式     | 示例功能                       |
 | -------- | ------------ | ------------------------------ |
 | RDK X3, RDK X3 Module | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) | 启动 MIPI 摄像头，并通过 HDMI 展示图像 |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | 启动 MIPI 摄像头，并通过 HDMI 展示图像 |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) | 启动 MIPI 摄像头，并通过 HDMI 展示图像 |
 
 :::caution **注意**
 HDMI 展示**EOL**说明：
@@ -326,6 +357,16 @@ source /opt/tros/humble/setup.bash
 ```
 
 </TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
+```
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -370,6 +411,7 @@ TogetheROS.Bot 兼容 ROS2，为了方便预览图像效果，可以通过 RViz2
 | ------- | ------------- |
 | RDK X3, RDK X3 Module | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) |
 | RDK X5, RDK X5 Module, RDK S100 | Ubuntu 22.04 (Humble) |
+| RDK X5, RDK X5 Module | Ubuntu 24.04 (Jazzy) |
 | RDK S600 | Ubuntu 24.04 (Jazzy) |
 ### 准备工作
 
@@ -417,6 +459,16 @@ TogetheROS.Bot 兼容 ROS2，为了方便预览图像效果，可以通过 RViz2
    ```
 
    </TabItem>
+
+   <TabItem value="jazzy" label="Jazzy">
+
+   ```bash
+   # 配置tros.b环境
+   source /opt/tros/jazzy/setup.bash
+   ```
+
+   </TabItem>
+
    </Tabs>
    </DocScope>
 
@@ -495,6 +547,16 @@ TogetheROS.Bot 兼容 ROS2，为了方便预览图像效果，可以通过 RViz2
    ```
 
    </TabItem>
+
+   <TabItem value="jazzy" label="Jazzy">
+
+   ```bash
+   # 配置tros.b环境
+   source /opt/tros/jazzy/setup.bash
+   ```
+
+   </TabItem>
+
    </Tabs>
    </DocScope>
 
@@ -569,6 +631,15 @@ TogetheROS.Bot 兼容 ROS2，为了方便预览图像效果，可以通过 RViz2
    ```
 
 </TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+   ```shell
+   source /opt/tros/jazzy/setup.bash
+   ```
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -625,7 +696,7 @@ TogetheROS.Bot 兼容 ROS2，支持通过 RQt 预览压缩格式图像，可以�
 
 | 平台    | 运行方式      |
 | ------- | ------------- |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) |
 | RDK S600 | Ubuntu 24.04 (Jazzy) |
 
 ### 准备工作
@@ -637,11 +708,11 @@ TogetheROS.Bot 兼容 ROS2，支持通过 RQt 预览压缩格式图像，可以�
 2. RDK 已成功安装 tros.b。
 
 <DocScope products="RDK-X5">
-3. PC 已安装 Ubuntu 20.04/Ubuntu 22.04 系统、ROS2 Foxy/Humble 桌面版和数据可视化工具 RQt，并且和 RDK 在同一网段（IP 地址前三位相同）。
+3. PC 已安装 Ubuntu 20.04/Ubuntu 22.04/Ubuntu 24.04 系统、ROS2 Foxy/Humble/Jazzy 桌面版和数据可视化工具 RQt，并且和 RDK 在同一网段（IP 地址前三位相同）。
 
-   - ROS2 安装参考：[Foxy 版本](https://docs.ros.org/en/foxy/Installation/Ubuntu-Install-Debians.html)，[Humble 版本](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html)
+   - ROS2 安装参考：[Foxy 版本](https://docs.ros.org/en/foxy/Installation/Ubuntu-Install-Debians.html)，[Humble 版本](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html)，[Jazzy 版本](https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debians.html)
 
-   - PC 端安装 rqt-image-view ： `ros-$ROS_DISTRO-rqt-image-view ros-$ROS_DISTRO-rqt` 。其中 `$ROS_DISTRO` 为 ROS2 版本，如 `foxy` 、 `humble` 。
+   - PC 端安装 rqt-image-view ： `ros-$ROS_DISTRO-rqt-image-view ros-$ROS_DISTRO-rqt` 。其中 `$ROS_DISTRO` 为 ROS2 版本，如 `foxy` 、 `humble` 、 `jazzy` 。
 </DocScope>
 
 <DocScope products="RDK-S600">
@@ -668,6 +739,16 @@ TogetheROS.Bot 兼容 ROS2，支持通过 RQt 预览压缩格式图像，可以�
    ```
 
    </TabItem>
+
+   <TabItem value="jazzy" label="Jazzy">
+
+   ```bash
+   # 配置tros.b环境
+   source /opt/tros/jazzy/setup.bash
+   ```
+
+   </TabItem>
+
    </Tabs>
    </DocScope>
 
@@ -700,6 +781,16 @@ TogetheROS.Bot 兼容 ROS2，支持通过 RQt 预览压缩格式图像，可以�
    ```
 
    </TabItem>
+
+   <TabItem value="jazzy" label="Jazzy">
+
+   ```bash
+   # 配置tros.b环境
+   source /opt/tros/jazzy/setup.bash
+   ```
+
+   </TabItem>
+
    </Tabs>
    </DocScope>
 
@@ -730,6 +821,14 @@ TogetheROS.Bot 兼容 ROS2，支持通过 RQt 预览压缩格式图像，可以�
    source /opt/tros/humble/setup.bash
    ```
 </TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+   ```shell
+   source /opt/tros/jazzy/setup.bash
+   ```
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -778,6 +877,7 @@ Foxglove 是一个开源的工具包，包括线上和线下版。旨在简化�
 | ------- | ------------- |
 | RDK X3, RDK X3 Module | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) |
 | RDK X5, RDK X5 Module, RDK S100 | Ubuntu 22.04 (Humble) |
+| RDK X5, RDK X5 Module | Ubuntu 24.04 (Jazzy) |
 | RDK S600 | Ubuntu 24.04 (Jazzy) |
 
 ### 准备工作
@@ -828,6 +928,16 @@ source /opt/tros/humble/setup.bash
 ```
 
 </TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
+```
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -898,6 +1008,16 @@ source /opt/tros/humble/setup.bash
 ```
 
 </TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
+```
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 

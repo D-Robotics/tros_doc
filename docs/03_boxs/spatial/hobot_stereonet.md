@@ -75,7 +75,7 @@ zed相机代码仓库：https://github.com/D-Robotics/hobot_zed_cam
 
 | 平台                  | 系统支持                           | 示例功能                                      |
 | --------------------- | ---------------------------------- | --------------------------------------------- |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble)              | 启动双目相机，推理出深度结果，并在 Web 端显示 |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy)              | 启动双目相机，推理出深度结果，并在 Web 端显示 |
 | RDK S100, RDK S100P   | Ubuntu 22.04 (Humble)              | 启动双目相机，推理出深度结果，并在 Web 端显示 |
 
 ## 3. 模型版本
@@ -130,6 +130,9 @@ zed相机代码仓库：https://github.com/D-Robotics/hobot_zed_cam
 | tros-humble-hobot-stereonet 功能包版本 | 2.5.0 及以上      | `apt list \| grep tros-humble-hobot-stereonet/` |
 | tros-humble-mipi-cam 功能包版本        | 2.3.13 及以上     | `apt list \| grep tros-humble-mipi-cam/`        |
 | tros-humble-hobot-zed-cam 功能包版本   | 2.3.3 及以上      | `apt list \| grep tros-humble-hobot-zed-cam/`   |
+| tros-jazzy-hobot-stereonet 功能包版本  | 2.5.0 及以上      | `apt list \| grep tros-jazzy-hobot-stereonet/`  |
+| tros-jazzy-mipi-cam 功能包版本         | 2.3.13 及以上     | `apt list \| grep tros-jazzy-mipi-cam/`         |
+| tros-jazzy-hobot-zed-cam 功能包版本    | 2.3.3 及以上      | `apt list \| grep tros-jazzy-hobot-zed-cam/`    |
 
 </DocScope>
 
@@ -159,6 +162,18 @@ sudo apt install --only-upgrade tros-humble-hobot-zed-cam
 ```
 
 </TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+sudo apt update
+sudo apt install --only-upgrade tros-jazzy-hobot-stereonet
+sudo apt install --only-upgrade tros-jazzy-mipi-cam
+sudo apt install --only-upgrade tros-jazzy-hobot-zed-cam
+```
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -183,6 +198,9 @@ sudo apt install --only-upgrade tros-humble-hobot-zed-cam
 
 如果以上指令无法将程序更新到最新版本，则需要将apt源文件修改为beta源：
 
+<Tabs groupId="tros-distro">
+<TabItem value="humble" label="Humble">
+
 ```bash
 # 修改为beta源，执行以下命令：
 sudo echo 'deb [signed-by=/usr/share/keyrings/sunrise.gpg] http://archive.d-robotics.cc/ubuntu-rdk-x5-beta  jammy main' | sudo tee /etc/apt/sources.list.d/sunrise.list
@@ -192,6 +210,21 @@ apt update
 sudo echo 'deb [signed-by=/usr/share/keyrings/sunrise.gpg] http://archive.d-robotics.cc/ubuntu-rdk-x5  jammy main' | sudo tee /etc/apt/sources.list.d/sunrise.list
 apt update
 ```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+Ubuntu 24.04 (Jazzy) 版本的功能包目前发布在 beta 源，暂未提供正式源。
+
+```bash
+# 修改为beta源，执行以下命令：
+sudo echo 'deb [signed-by=/usr/share/keyrings/sunrise.gpg] http://archive.d-robotics.cc/ubuntu-rdk-x5-beta  noble main' | sudo tee /etc/apt/sources.list.d/sunrise.list
+apt update
+```
+
+</TabItem>
+</Tabs>
 
 :::caution **注意**
 **如果`sudo apt update`命令执行失败或报错，请查看[常见问题](https://developer.d-robotics.cc/rdk_x_doc/FAQ/hardware_and_system?v=3.5.0&p=RDK+X5#q10-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86)章节的`Q10: apt update 命令执行失败或报错如何处理？`解决。**
@@ -300,6 +333,17 @@ cp -rv /opt/tros/humble/share/hobot_stereonet/script/run_stereo.sh ./
 ```
 
 </TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+cp -rv /opt/tros/jazzy/share/hobot_stereonet/script/run_cam.sh ./
+cp -rv /opt/tros/jazzy/share/hobot_stereonet/script/run_codec_web.sh ./
+cp -rv /opt/tros/jazzy/share/hobot_stereonet/script/run_stereo.sh ./
+```
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 

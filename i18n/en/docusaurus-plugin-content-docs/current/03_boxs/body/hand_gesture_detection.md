@@ -60,7 +60,7 @@ Game character control example based on gesture recognition and body pose analys
 | Platform                             | Runtime Environment     | Example Functionality                                        |
 | -------------------------------- | ------------ | ----------------------------------------------- |
 | RDK X3, RDK X3 Module | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) | Start MIPI/USB camera and display inference rendering results via Web |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | Start MIPI/USB camera and display inference rendering results via Web |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) | Start MIPI/USB camera and display inference rendering results via Web |
 ## Algorithm Info
 
 <DocScope products="RDK-X3">
@@ -105,6 +105,12 @@ The examples below start static gesture recognition by default.
 2. Dynamic gesture recognition is only available in `TROS Humble 2.3.1` and later versions. TROS release notes: [Release Notes](../../01_quick_start/changelog.md). Version check method: [apt Installation and Upgrade](../../01_quick_start/install_tros.md).
 :::
 
+<DocScope products="RDK-X5">
+
+Dynamic gesture recognition is also supported on the Ubuntu 24.04 (Jazzy) version of RDK X5.
+
+</DocScope>
+
 ### Using MIPI Camera
 
 <DocScope products="RDK-X3">
@@ -137,6 +143,15 @@ source /opt/tros/humble/setup.bash
 ```bash
 # Configure tros.b environment
 source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
 ```
 
 </TabItem>
@@ -195,6 +210,15 @@ source /opt/tros/humble/setup.bash
 
 </TabItem>
 
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
+```
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -221,6 +245,12 @@ This feature is only supported in `TROS Humble 2.3.1` and later versions.
 `TROS` release notes: [Release Notes](../../01_quick_start/changelog.md). Version check method: [apt Installation and Upgrade](../../01_quick_start/install_tros.md).
 :::
 
+<DocScope products="RDK-X5">
+
+This feature is also supported on the Ubuntu 24.04 (Jazzy) version of RDK X5.
+
+</DocScope>
+
 
 <DocScope products="RDK-X3">
 <Tabs groupId="tros-distro">
@@ -243,6 +273,15 @@ source /opt/tros/humble/setup.bash
 ```bash
 # Configure tros.b environment
 source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
 ```
 
 </TabItem>

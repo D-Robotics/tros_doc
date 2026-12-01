@@ -37,7 +37,7 @@ The project contains several nodes:
 
 | Platform                  | Runtime Environment     | Example Functionality                                                     |
 | --------------------- | ------------ | ------------------------------------------------------------ |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | · Start CLIP indexing/retrieval, save indexing results locally/display retrieval results on web |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) | · Start CLIP indexing/retrieval, save indexing results locally/display retrieval results on web |
 | RDK S100, RDK S100P | Ubuntu 22.04 (Humble) | · Start CLIP indexing/retrieval, save indexing results locally/display retrieval results on web |
 
 ## Algorithm Information
@@ -73,6 +73,14 @@ pip3 install wcwidth
 pip3 install regex
 ```
 
+<DocScope products="RDK-X5">
+
+:::caution **Note**
+If the commands above report `error: externally-managed-environment` (pip on Ubuntu 24.04 refuses to install packages into the system environment by default), append `--break-system-packages` to each command and run it again, for example `pip3 install onnxruntime --break-system-packages`.
+:::
+
+</DocScope>
+
 ### Model Download
 ```shell
 # Download the model files required for the example from the web.
@@ -93,10 +101,27 @@ Set clip_mode to "0" to index image files in the "/root/config" directory and st
 <DocScope products="RDK-X5">
 
 
+<Tabs groupId="tros-distro">
+<TabItem value="humble" label="Humble">
+
 ```shell
 # Configure the ROS2 environment
 source /opt/tros/humble/setup.bash
+```
 
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```shell
+# Configure the ROS2 environment
+source /opt/tros/jazzy/setup.bash
+```
+
+</TabItem>
+</Tabs>
+
+```shell
 # Copy the configuration files required for the example from the tros.b installation path.
 cp -r /opt/tros/${TROS_DISTRO}/lib/clip_encode_image/config/ .
 
@@ -132,10 +157,27 @@ Set clip_mode to "1" to search the image database clip.db with the text "a diagr
 <DocScope products="RDK-X5">
 
 
+<Tabs groupId="tros-distro">
+<TabItem value="humble" label="Humble">
+
 ```shell
 # Configure the ROS2 environment
 source /opt/tros/humble/setup.bash
+```
 
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```shell
+# Configure the ROS2 environment
+source /opt/tros/jazzy/setup.bash
+```
+
+</TabItem>
+</Tabs>
+
+```shell
 # Launch the launch file
 ros2 launch clip_manage hobot_clip_manage.launch.py clip_mode:=1 clip_db_file:=clip.db clip_result_folder:=result clip_text:="a diagram"
 ```

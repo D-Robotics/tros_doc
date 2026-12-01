@@ -23,7 +23,7 @@ zed 相机代码仓库：https://github.com/D-Robotics/hobot_zed_cam
 
 | 平台                  | 系统支持              | 示例功能                                                   |
 | --------------------- | --------------------- | ---------------------------------------------------------- |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | 启动双目相机，并通过 Web 展示双目图像，rviz2 展示占用网格结果 |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) | 启动双目相机，并通过 Web 展示双目图像，rviz2 展示占用网格结果 |
 | RDK S100, RDK S100P   | Ubuntu 22.04 (Humble) | 启动双目相机，并通过 Web 展示双目图像，rviz2 展示占用网格结果 |
 
 ## 算法信息
@@ -64,6 +64,17 @@ zed 相机代码仓库：https://github.com/D-Robotics/hobot_zed_cam
 | dstereo_occnet 功能包版本 | 1.0.1 及以上      | `apt list \| grep tros-humble-dstereo-occnet/` |
 | hobot_zed_cam            | 2.3.3 及以上      | `apt list \| grep tros-humble-hobot-zed-cam/`  |
 
+<DocScope products="RDK-X5">
+
+Ubuntu 24.04 (Jazzy) 版本的功能包版本要求：
+
+|                          | 版本要求         | 查询方式                                      |
+| ------------------------ | ---------------- | --------------------------------------------- |
+| dstereo_occnet 功能包版本 | 1.0.1 及以上 | `apt list \| grep tros-jazzy-dstereo-occnet/` |
+| hobot_zed_cam            | 2.3.3 及以上 | `apt list \| grep tros-jazzy-hobot-zed-cam/`  |
+
+</DocScope>
+
 ## 使用介绍
 
 ### 1. 搭配 ZED-2i 相机
@@ -79,6 +90,16 @@ zed 相机代码仓库：https://github.com/D-Robotics/hobot_zed_cam
 ```bash
 # 配置tros.b环境
 source /opt/tros/humble/setup.bash
+```
+
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
 ```
 
 
@@ -125,6 +146,16 @@ source /opt/tros/humble/setup.bash
 
 </TabItem>
 
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
+```
+
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -143,12 +174,44 @@ source /opt/tros/humble/setup.bash
 </Tabs>
 </DocScope>
 
+<DocScope products="RDK-X5">
+<Tabs groupId="tros-distro">
+<TabItem value="humble" label="Humble">
+
+```bash
+# 安装rviz2
+sudo apt install ros-humble-rviz2
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 安装rviz2
+sudo apt install ros-jazzy-rviz2
+```
+
+</TabItem>
+</Tabs>
+
+```bash
+# 启动rviz2
+rviz2
+```
+
+</DocScope>
+
+<DocScope products="RDK-S100">
+
 ```bash
 # 安装rviz2
 sudo apt install ros-humble-rviz2
 # 启动rviz2
 rviz2
 ```
+
+</DocScope>
 
 <img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/05_Robot_development/03_boxs/function/image/box_adv/rviz2-occ.png" alt="RViz2 中显示立体占用栅格（Occupancy）可视化效果" style={{ width: '80%', maxWidth: '980px', height: 'auto', display: 'block', margin: '0 auto' }} /><br/>
 
@@ -161,6 +224,16 @@ rviz2
 ```bash
 # 配置tros.b环境
 source /opt/tros/humble/setup.bash
+```
+
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
 ```
 
 

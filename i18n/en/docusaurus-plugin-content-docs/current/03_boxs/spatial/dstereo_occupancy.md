@@ -23,7 +23,7 @@ ZED camera code repository: https://github.com/D-Robotics/hobot_zed_cam
 
 | Platform                  | System Support              | Example Features                                                   |
 | --------------------- | --------------------- | ---------------------------------------------------------- |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | Start stereo camera; display stereo images via Web; display occupancy grid results via rviz2 |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) | Start stereo camera; display stereo images via Web; display occupancy grid results via rviz2 |
 | RDK S100, RDK S100P   | Ubuntu 22.04 (Humble) | Start stereo camera; display stereo images via Web; display occupancy grid results via rviz2 |
 
 ## Algorithm Information
@@ -63,6 +63,17 @@ ZED camera code repository: https://github.com/D-Robotics/hobot_zed_cam
 | dstereo_occnet package version | 1.0.1 and above      | `apt list \| grep tros-humble-dstereo-occnet/` |
 | hobot_zed_cam            | 2.3.3 and above      | `apt list \| grep tros-humble-hobot-zed-cam/`  |
 
+<DocScope products="RDK-X5">
+
+Package version requirements for Ubuntu 24.04 (Jazzy):
+
+|                          | Version Requirement    | Query Method                                      |
+| ------------------------ | ---------------------- | ------------------------------------------------ |
+| dstereo_occnet package version | 1.0.1 and above | `apt list \| grep tros-jazzy-dstereo-occnet/` |
+| hobot_zed_cam            | 2.3.3 and above        | `apt list \| grep tros-jazzy-hobot-zed-cam/`  |
+
+</DocScope>
+
 ## Usage
 
 ### 1. With ZED-2i Camera
@@ -78,6 +89,16 @@ ZED camera code repository: https://github.com/D-Robotics/hobot_zed_cam
 ```bash
 # Configure tros.b environment
 source /opt/tros/humble/setup.bash
+```
+
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
 ```
 
 
@@ -124,6 +145,16 @@ source /opt/tros/humble/setup.bash
 
 </TabItem>
 
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
+```
+
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -142,12 +173,44 @@ source /opt/tros/humble/setup.bash
 </Tabs>
 </DocScope>
 
+<DocScope products="RDK-X5">
+<Tabs groupId="tros-distro">
+<TabItem value="humble" label="Humble">
+
+```bash
+# Install rviz2
+sudo apt install ros-humble-rviz2
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Install rviz2
+sudo apt install ros-jazzy-rviz2
+```
+
+</TabItem>
+</Tabs>
+
+```bash
+# Start rviz2
+rviz2
+```
+
+</DocScope>
+
+<DocScope products="RDK-S100">
+
 ```bash
 # Install rviz2
 sudo apt install ros-humble-rviz2
 # Start rviz2
 rviz2
 ```
+
+</DocScope>
 
 <img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/05_Robot_development/03_boxs/function/image/box_adv/rviz2-occ.png" alt="RViz2 visualization of stereo occupancy grid results" style={{ width: '80%', maxWidth: '980px', height: 'auto', display: 'block', margin: '0 auto' }} /><br/>
 
@@ -160,6 +223,16 @@ rviz2
 ```bash
 # Configure tros.b environment
 source /opt/tros/humble/setup.bash
+```
+
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
 ```
 
 

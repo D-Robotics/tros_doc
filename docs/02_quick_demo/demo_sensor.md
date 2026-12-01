@@ -22,7 +22,7 @@ import DocScope from '@site/src/components/DocScope';
 | 平台    | 运行方式     |
 | ------- | ------------ |
 | RDK X3, RDK X3 Module | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) |
 | RDK S100, RDK S100P | Ubuntu 22.04 (Humble) |
 | RDK S600 | Ubuntu 24.04 (Jazzy) |
 
@@ -78,6 +78,16 @@ import DocScope from '@site/src/components/DocScope';
     ```
 
    </TabItem>
+
+    <TabItem value="jazzy" label="Jazzy">
+
+    ```bash
+    # 配置tros.b环境
+    source /opt/tros/jazzy/setup.bash
+    ```
+
+    </TabItem>
+
     </Tabs>
     </DocScope>
 
@@ -169,6 +179,16 @@ source /opt/tros/humble/setup.bash
 ```
 
 </TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
+```
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -246,6 +266,16 @@ ros2 launch websocket websocket.launch.py websocket_image_topic:=/image websocke
     ```
 
     </TabItem>
+
+    <TabItem value="jazzy" label="Jazzy">
+
+    ```bash
+    # 配置tros.b环境
+    source /opt/tros/jazzy/setup.bash
+    ```
+
+    </TabItem>
+
     </Tabs>
     </DocScope>
 
@@ -337,6 +367,16 @@ ros2 launch websocket websocket.launch.py websocket_image_topic:=/image websocke
     ```
 
     </TabItem>
+
+    <TabItem value="jazzy" label="Jazzy">
+
+    ```bash
+    # 配置tros.b环境
+    source /opt/tros/jazzy/setup.bash
+    ```
+
+    </TabItem>
+
     </Tabs>
     </DocScope>
 
@@ -405,6 +445,16 @@ ros2 launch websocket websocket.launch.py websocket_image_topic:=/image websocke
     ```
 
     </TabItem>
+
+    <TabItem value="jazzy" label="Jazzy">
+
+    ```bash
+    # 配置tros.b环境
+    source /opt/tros/jazzy/setup.bash
+    ```
+
+    </TabItem>
+
     </Tabs>
     </DocScope>
 
@@ -479,6 +529,16 @@ ros2 launch websocket websocket.launch.py websocket_image_topic:=/image websocke
     ```
 
     </TabItem>
+
+    <TabItem value="jazzy" label="Jazzy">
+
+    ```bash
+    # 配置tros.b环境
+    source /opt/tros/jazzy/setup.bash
+    ```
+
+    </TabItem>
+
     </Tabs>
     </DocScope>
 
@@ -661,6 +721,16 @@ ros2 launch websocket websocket.launch.py websocket_image_topic:=/image websocke
     ```
 
     </TabItem>
+
+    <TabItem value="jazzy" label="Jazzy">
+
+    ```bash
+    # 配置tros.b环境
+    source /opt/tros/jazzy/setup.bash
+    ```
+
+    </TabItem>
+
     </Tabs>
     </DocScope>
 
@@ -712,6 +782,16 @@ ros2 launch websocket websocket.launch.py websocket_image_topic:=/image websocke
     ```
 
     </TabItem>
+
+    <TabItem value="jazzy" label="Jazzy">
+
+    ```bash
+    # 配置tros.b环境
+    source /opt/tros/jazzy/setup.bash
+    ```
+
+    </TabItem>
+
     </Tabs>
     </DocScope>
 
@@ -758,6 +838,15 @@ ros2 launch websocket websocket.launch.py websocket_image_topic:=/image websocke
    ```
 
 </TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+   ```shell
+   root@ubuntu:~# source /opt/tros/jazzy/setup.bash
+   ```
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -857,6 +946,16 @@ ros2 launch websocket websocket.launch.py websocket_image_topic:=/image websocke
     ```
 
     </TabItem>
+
+    <TabItem value="jazzy" label="Jazzy">
+
+    ```bash
+    # 配置tros.b环境
+    source /opt/tros/jazzy/setup.bash
+    ```
+
+    </TabItem>
+
     </Tabs>
     </DocScope>
 
@@ -884,6 +983,16 @@ ros2 launch websocket websocket.launch.py websocket_image_topic:=/image websocke
     ```
 
     </TabItem>
+
+    <TabItem value="jazzy" label="Jazzy">
+
+    ```bash
+    # 配置tros.b环境
+    source /opt/tros/jazzy/setup.bash
+    ```
+
+    </TabItem>
+
     </Tabs>
     </DocScope>
 
@@ -926,7 +1035,7 @@ ros2 launch websocket websocket.launch.py websocket_image_topic:=/image websocke
 
 | 平台   | 运行方式      |
 | ------ | ------------- |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble)  |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy)  |
 | RDK S100, RDK S100P | Ubuntu 22.04 (Humble)  |
 | RDK S600 | Ubuntu 24.04 (Jazzy) |
 
@@ -975,6 +1084,15 @@ ros2 launch websocket websocket.launch.py websocket_image_topic:=/image websocke
         ```bash
         # 配置tros.b环境
         source /opt/tros/humble/setup.bash
+        ```
+
+        </TabItem>
+
+        <TabItem value="jazzy" label="Jazzy">
+
+        ```bash
+        # 配置tros.b环境
+        source /opt/tros/jazzy/setup.bash
         ```
 
         </TabItem>
@@ -1046,6 +1164,15 @@ ros2 launch websocket websocket.launch.py websocket_image_topic:=/image websocke
         ```bash
         # 配置tros.b环境
         source /opt/tros/humble/setup.bash
+        ```
+
+        </TabItem>
+
+        <TabItem value="jazzy" label="Jazzy">
+
+        ```bash
+        # 配置tros.b环境
+        source /opt/tros/jazzy/setup.bash
         ```
 
         </TabItem>
@@ -1444,7 +1571,7 @@ ros2 launch websocket websocket.launch.py websocket_image_topic:=/image websocke
 | 平台    | 运行方式     |
 | ------- | ------------ |
 | RDK X3, RDK X3 Module | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) |
 ### 准备工作
 
 #### RDK 平台
@@ -1499,6 +1626,17 @@ ros2 launch websocket websocket.launch.py websocket_image_topic:=/image websocke
    ```shell
    # 配置tros.b环境
    source /opt/tros/humble/setup.bash
+   # 打印ros版本的环境变量
+   echo $ROS_DISTRO
+   ```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+   ```shell
+   # 配置tros.b环境
+   source /opt/tros/jazzy/setup.bash
    # 打印ros版本的环境变量
    echo $ROS_DISTRO
    ```
@@ -1594,7 +1732,7 @@ ros2 launch realsense2_camera rs_launch.py enable_rgbd:=true enable_sync:=true a
 | 平台    | 运行方式     |
 | ------- | ------------ |
 | RDK X3, RDK X3 Module | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) |
 
 ### 准备工作
 
@@ -1650,6 +1788,17 @@ ros2 launch realsense2_camera rs_launch.py enable_rgbd:=true enable_sync:=true a
    ```shell
    # 配置tros.b环境
    source /opt/tros/humble/setup.bash
+   # 打印ros版本的环境变量
+   echo $ROS_DISTRO
+   ```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+   ```shell
+   # 配置tros.b环境
+   source /opt/tros/jazzy/setup.bash
    # 打印ros版本的环境变量
    echo $ROS_DISTRO
    ```
@@ -1810,7 +1959,7 @@ ros2 launch orbbec_camera gemini2.launch.py depth_registration:=true
 
 | 平台    | 运行方式     |
 | ------- | ------------ |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) |
 
 ### 准备工作
 
@@ -1832,6 +1981,15 @@ ros2 launch orbbec_camera gemini2.launch.py depth_registration:=true
 ```bash
 # 配置tros.b环境
 source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
 ```
 
 </TabItem>

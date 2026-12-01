@@ -60,7 +60,7 @@ import DocScope from '@site/src/components/DocScope';
 | 平台                             | 运行方式     | 示例功能                                        |
 | -------------------------------- | ------------ | ----------------------------------------------- |
 | RDK X3, RDK X3 Module | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) | 启动 MIPI/USB 摄像头，并通过 Web 展示推理渲染结果 |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | 启动 MIPI/USB 摄像头，并通过 Web 展示推理渲染结果 |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) | 启动 MIPI/USB 摄像头，并通过 Web 展示推理渲染结果 |
 ## 算法信息
 
 <DocScope products="RDK-X3">
@@ -106,6 +106,12 @@ launch 启动脚本默认只启动静态手势识别，可以在运行时使用 
 2. 动态手势识别功能仅限于 `TROS Humble 2.3.1` 以及后续版本。TROS 版本发布记录：[版本发布记录](../../01_quick_start/changelog.md)，版本查看方法：[apt 安装与升级](../../01_quick_start/install_tros.md)。
 :::
 
+<DocScope products="RDK-X5">
+
+RDK X5 的 Ubuntu 24.04 (Jazzy) 版本同样支持动态手势识别功能。
+
+</DocScope>
+
 ### 使用 MIPI 摄像头
 
 <DocScope products="RDK-X3">
@@ -138,6 +144,15 @@ source /opt/tros/humble/setup.bash
 ```bash
 # 配置tros.b环境
 source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
 ```
 
 </TabItem>
@@ -196,6 +211,15 @@ source /opt/tros/humble/setup.bash
 
 </TabItem>
 
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
+```
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -222,6 +246,12 @@ ros2 launch hand_gesture_detection hand_gesture_detection.launch.py
 `TROS` 版本发布记录：[版本发布记录](../../01_quick_start/changelog.md)，版本查看方法：[apt 安装与升级](../../01_quick_start/install_tros.md)。
 :::
 
+<DocScope products="RDK-X5">
+
+RDK X5 的 Ubuntu 24.04 (Jazzy) 版本同样支持此功能。
+
+</DocScope>
+
 
 <DocScope products="RDK-X3">
 <Tabs groupId="tros-distro">
@@ -244,6 +274,15 @@ source /opt/tros/humble/setup.bash
 ```bash
 # 配置tros.b环境
 source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
 ```
 
 </TabItem>

@@ -24,6 +24,7 @@ Code repository: [https://github.com/D-Robotics/hobot_websocket](https://github.
 | ------- | ------------- | ------------------------------ |
 | RDK X3, RDK X3 Module | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble)  | Start MIPI camera and display images via Web |
 | RDK X5, RDK X5 Module,RDK S100 | Ubuntu 22.04 (Humble)  | Start MIPI camera and display images via Web |
+| RDK X5, RDK X5 Module | Ubuntu 24.04 (Jazzy)  | Start MIPI camera and display images via Web |
 | RDK S600 | Ubuntu 24.04 (Jazzy) | Start MIPI camera and display images via Web |
 
 ### Prerequisites
@@ -74,6 +75,15 @@ Code repository: [https://github.com/D-Robotics/hobot_websocket](https://github.
       ```bash
       # Configure tros.b environment
       source /opt/tros/humble/setup.bash
+      ```
+
+      </TabItem>
+
+      <TabItem value="jazzy" label="Jazzy">
+
+      ```bash
+      # Configure tros.b environment
+      source /opt/tros/jazzy/setup.bash
       ```
 
       </TabItem>
@@ -149,6 +159,15 @@ Code repository: [https://github.com/D-Robotics/hobot_websocket](https://github.
 
       </TabItem>
 
+      <TabItem value="jazzy" label="Jazzy">
+
+      ```bash
+      # Configure tros.b environment
+      source /opt/tros/jazzy/setup.bash
+      ```
+
+      </TabItem>
+
    </Tabs>
    </DocScope>
 
@@ -220,6 +239,15 @@ Code repository: [https://github.com/D-Robotics/hobot_websocket](https://github.
 
       </TabItem>
 
+      <TabItem value="jazzy" label="Jazzy">
+
+      ```bash
+      # Configure tros.b environment
+      source /opt/tros/jazzy/setup.bash
+      ```
+
+      </TabItem>
+
    </Tabs>
    </DocScope>
 
@@ -282,7 +310,7 @@ Code repository: [https://github.com/D-Robotics/hobot_hdmi](https://github.com/D
 | Platform     | Runtime Environment     | Example Function                       |
 | -------- | ------------ | ------------------------------ |
 | RDK X3, RDK X3 Module | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) | Start MIPI camera and display images via HDMI |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | Start MIPI camera and display images via HDMI |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) | Start MIPI camera and display images via HDMI |
 
 :::caution **Note**
 HDMI display **EOL** notice:
@@ -340,6 +368,15 @@ source /opt/tros/humble/setup.bash
 
 </TabItem>
 
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
+```
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -384,6 +421,7 @@ TogetheROS.Bot is compatible with ROS2. To conveniently preview image output, im
 | ------- | ------------- |
 | RDK X3, RDK X3 Module | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) |
 | RDK X5, RDK X5 Module, RDK S100 | Ubuntu 22.04 (Humble) |
+| RDK X5, RDK X5 Module | Ubuntu 24.04 (Jazzy) |
 | RDK S600 | Ubuntu 24.04 (Jazzy) |
 ### Prerequisites
 
@@ -429,6 +467,15 @@ TogetheROS.Bot is compatible with ROS2. To conveniently preview image output, im
       ```bash
       # Configure tros.b environment
       source /opt/tros/humble/setup.bash
+      ```
+
+      </TabItem>
+
+      <TabItem value="jazzy" label="Jazzy">
+
+      ```bash
+      # Configure tros.b environment
+      source /opt/tros/jazzy/setup.bash
       ```
 
       </TabItem>
@@ -515,6 +562,15 @@ TogetheROS.Bot is compatible with ROS2. To conveniently preview image output, im
 
       </TabItem>
 
+      <TabItem value="jazzy" label="Jazzy">
+
+      ```bash
+      # Configure tros.b environment
+      source /opt/tros/jazzy/setup.bash
+      ```
+
+      </TabItem>
+
    </Tabs>
    </DocScope>
 
@@ -593,6 +649,14 @@ TogetheROS.Bot is compatible with ROS2. To conveniently preview image output, im
 
 </TabItem>
 
+<TabItem value="jazzy" label="Jazzy">
+
+   ```shell
+   source /opt/tros/jazzy/setup.bash
+   ```
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -651,7 +715,7 @@ TogetheROS.Bot is compatible with ROS2 and supports previewing compressed format
 
 | Platform    | Runtime Environment      |
 | ------- | ------------- |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) |
 | RDK S600 | Ubuntu 24.04 (Jazzy) |
 
 ### Prerequisites
@@ -663,11 +727,11 @@ TogetheROS.Bot is compatible with ROS2 and supports previewing compressed format
 2. tros.b has been successfully installed on RDK.
 
 <DocScope products="RDK-X5">
-3. The PC has Ubuntu 20.04/Ubuntu 22.04, ROS2 Foxy/Humble desktop edition, and the RQt data visualization tool installed, and is on the same network segment as RDK (first three digits of IP address are the same).
+3. The PC has Ubuntu 20.04/Ubuntu 22.04/Ubuntu 24.04, ROS2 Foxy/Humble/Jazzy desktop edition, and the RQt data visualization tool installed, and is on the same network segment as RDK (first three digits of IP address are the same).
 
-   - ROS2 installation reference: [Foxy version](https://docs.ros.org/en/foxy/Installation/Ubuntu-Install-Debians.html), [Humble version](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html)
+   - ROS2 installation reference: [Foxy version](https://docs.ros.org/en/foxy/Installation/Ubuntu-Install-Debians.html), [Humble version](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html), [Jazzy version](https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debians.html)
 
-   - Install rqt-image-view on PC: `ros-$ROS_DISTRO-rqt-image-view ros-$ROS_DISTRO-rqt` . Where `$ROS_DISTRO` is the ROS2 version, such as `foxy` or `humble` .
+   - Install rqt-image-view on PC: `ros-$ROS_DISTRO-rqt-image-view ros-$ROS_DISTRO-rqt` . Where `$ROS_DISTRO` is the ROS2 version, such as `foxy`, `humble` or `jazzy` .
 </DocScope>
 
 <DocScope products="RDK-S600">
@@ -691,6 +755,15 @@ TogetheROS.Bot is compatible with ROS2 and supports previewing compressed format
       ```bash
       # Configure tros.b environment
       source /opt/tros/humble/setup.bash
+      ```
+
+      </TabItem>
+
+      <TabItem value="jazzy" label="Jazzy">
+
+      ```bash
+      # Configure tros.b environment
+      source /opt/tros/jazzy/setup.bash
       ```
 
       </TabItem>
@@ -729,6 +802,15 @@ TogetheROS.Bot is compatible with ROS2 and supports previewing compressed format
 
       </TabItem>
 
+      <TabItem value="jazzy" label="Jazzy">
+
+      ```bash
+      # Configure tros.b environment
+      source /opt/tros/jazzy/setup.bash
+      ```
+
+      </TabItem>
+
    </Tabs>
    </DocScope>
 
@@ -758,6 +840,13 @@ TogetheROS.Bot is compatible with ROS2 and supports previewing compressed format
 
    ```shell
    source /opt/tros/humble/setup.bash
+   ```
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+   ```shell
+   source /opt/tros/jazzy/setup.bash
    ```
 </TabItem>
 
@@ -810,6 +899,7 @@ Code repository: [https://github.com/D-Robotics/hobot_visualization](https://git
 | ------- | ------------- |
 | RDK X3, RDK X3 Module | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) |
 | RDK X5, RDK X5 Module, RDK S100 | Ubuntu 22.04 (Humble) |
+| RDK X5, RDK X5 Module | Ubuntu 24.04 (Jazzy) |
 | RDK S600 | Ubuntu 24.04 (Jazzy) |
 
 ### Prerequisites
@@ -858,6 +948,15 @@ source /opt/tros/humble/setup.bash
 ```bash
 # Configure tros.b environment
 source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
 ```
 
 </TabItem>
@@ -932,6 +1031,15 @@ source /opt/tros/humble/setup.bash
 ```bash
 # Configure tros.b environment
 source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
 ```
 
 </TabItem>

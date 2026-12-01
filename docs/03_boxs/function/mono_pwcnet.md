@@ -26,7 +26,7 @@ import DocScope from '@site/src/components/DocScope';
 
 | 平台                             | 运行方式     | 示例功能                                                 |
 | -------------------------------- | ------------ | -------------------------------------------------------- |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | 启动 MIPI/USB 摄像头/本地回灌，并通过 Web 展示推理渲染结果 |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) | 启动 MIPI/USB 摄像头/本地回灌，并通过 Web 展示推理渲染结果 |
 
 ## 算法信息
 
@@ -70,6 +70,16 @@ source /opt/tros/humble/setup.bash
 
 </TabItem>
 
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
+```
+
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -96,6 +106,16 @@ ros2 launch mono_pwcnet pwcnet.launch.py
 ```bash
 # 配置tros.b环境
 source /opt/tros/humble/setup.bash
+```
+
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
 ```
 
 
@@ -129,6 +149,16 @@ ros2 launch mono_pwcnet pwcnet.launch.py
 ```bash
 # 配置tros.b环境
 source /opt/tros/humble/setup.bash
+```
+
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
 ```
 
 

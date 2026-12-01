@@ -27,6 +27,15 @@ Voice-controlled car movement example: [Voice-Controlled Car Movement](../../04_
 | RDK X3 | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) | Start the audio module algorithm and display results in the terminal |
 | RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | Start the audio module algorithm and display results in the terminal |
 
+<DocScope products="RDK-X5">
+
+:::info
+The Ubuntu 24.04 (Jazzy) version of RDK X5 does not provide the hobot_audio package; this chapter applies to the Ubuntu 22.04 (Humble) version only. On the Jazzy version, for voice wake-up, command word recognition, sound source localization and speech recognition, refer to [speech_agent_audio](speech_agent_audio.md), [speech_agent_asr](speech_agent_asr.md) and the [Smart Voice Box](../../04_apps/smart_voice_box.md).
+:::
+
+</DocScope>
+
+
 ## Preparation
 
 1. The RDK has been flashed with the Ubuntu system image.

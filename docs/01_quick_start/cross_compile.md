@@ -86,6 +86,24 @@ sudo docker run -it --entrypoint="/bin/bash" -v PC本地目录:docker目录 imag
 ```
 
 </TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```shell
+## 创建目录
+cd  /mnt/data/kairui.wang/test
+mkdir -p cc_ws/tros_ws/src
+## 获取交叉编译用docker
+wget http://archive.d-robotics.cc/TogetheROS/cross_compile_docker/pc_tros_ubuntu24.04_v1.0.1.tar.gz
+## 加载docker镜像
+sudo docker load --input pc_tros_ubuntu24.04_v1.0.1.tar.gz
+## 查看pc_tros对应的image ID
+sudo docker images
+## 启动docker挂载目录
+sudo docker run -it --entrypoint="/bin/bash" -v PC本地目录:docker目录 imageID，这里以 sudo docker run -it --entrypoint="/bin/bash" -v /mnt/data/kairui.wang/test:/mnt/test 7558a8995e6d 为例
+```
+
+</TabItem>
 </Tabs>
 </DocScope>
 
@@ -127,7 +145,7 @@ sudo docker load --input pc_tros_ubuntu24.04_v1.0.1.tar.gz
 ## 查看pc_tros对应的image ID
 sudo docker images
 ## 启动docker挂载目录
-sudo docker run -it --entrypoint="/bin/bash" -v PC本地目录:docker目录 imageID，这里以 sudo docker run -it --entrypoint="/bin/bash" -v /mnt/data/kairui.wang/test:/mnt/test 4cbdb9d61e19 为例
+sudo docker run -it --entrypoint="/bin/bash" -v PC本地目录:docker目录 imageID，这里以 sudo docker run -it --entrypoint="/bin/bash" -v /mnt/data/kairui.wang/test:/mnt/test 7558a8995e6d 为例
 ```
 
 </TabItem>
@@ -183,6 +201,20 @@ vcs-import src < ./robot_dev_config/ros2_release.repos
 cd /mnt/test/cc_ws/tros_ws
 ## 获取配置文件
 git clone https://github.com/D-Robotics/robot_dev_config.git -b develop 
+## 执行cd robot_dev_config，使用 git tag --list 命令查看可用的发布版本
+## 使用 git reset --hard [tag号] 命令指定发布版本。详细说明参考本页面 编译指定版本tros.b 内容
+## 拉取代码
+vcs-import src < ./robot_dev_config/ros2_release.repos 
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```shell
+cd /mnt/test/cc_ws/tros_ws
+## 获取配置文件
+git clone https://github.com/D-Robotics/robot_dev_config.git -b jazzy
 ## 执行cd robot_dev_config，使用 git tag --list 命令查看可用的发布版本
 ## 使用 git reset --hard [tag号] 命令指定发布版本。详细说明参考本页面 编译指定版本tros.b 内容
 ## 拉取代码
@@ -248,6 +280,14 @@ vcs-import src < ./robot_dev_config/ros2_release.repos
 其中 `tros_ws/robot_dev_config` 路径包含代码拉取、编译、打包等功能所需要的配置、脚本文件； `tros_ws/src` 路径存放拉取的代码； `sysroot_docker` 路径包含交叉编译依赖的头文件和库，和 RDK 的 `/` 目录对应。例如媒体库在 `sysroot_docker` 中的路径为 `sysroot_docker/usr/lib/hbmedia/` ，在 RDK 中的路径为 `/usr/lib/hbmedia/` 。
 
 编译时，在 `robot_dev_config/aarch64_toolchainfile.cmake` 编译脚本中通过 `CMAKE_SYSROOT` 宏指定 `sysroot_docker` 的安装路径。
+
+<DocScope products="RDK-X5">
+
+:::info
+Ubuntu 24.04 (Jazzy) 版本使用的 sysroot 目录名为 `sysroot_docker_noble`，对应上文目录结构中的 `sysroot_docker`，同样放在 `cc_ws` 目录下，其中 `usr_x5` 子目录存放 RDK X5 平台交叉编译依赖的头文件和库。`robot_dev_config` 的 `build.sh` 和 `aarch64_toolchainfile.cmake` 中均已使用 `sysroot_docker_noble` 这一名称。
+:::
+
+</DocScope>
 
 :::info
 robot_dev_config 的 tag 号（版本信息），请查看[版本发布记录](./changelog.md)章节。

@@ -28,6 +28,15 @@ Code repository: (https://github.com/D-Robotics/audio_control.git)
 | RDK X3 | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) | Start the intelligent voice module to parse voice information and perform voice control, displaying control results via Gazebo |
 | RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | Start the intelligent voice module to parse voice information and perform voice control, displaying control results via Gazebo |
 
+<DocScope products="RDK-X5">
+
+:::info
+This feature depends on the hobot_audio package and is not yet supported on the Ubuntu 24.04 (Jazzy) version of RDK X5; this chapter applies to the Ubuntu 22.04 (Humble) version only.
+:::
+
+</DocScope>
+
+
 **Note: Only RDK X3 is supported. RDK X3 Module is not supported yet.**
 
 ## Preparation

@@ -24,7 +24,7 @@ Code repository: [https://github.com/D-Robotics/hobot_dnn](https://github.com/D-
 | Platform    | Runtime Environment     |
 | ------- | ------------ |
 | RDK X3, RDK X3 Module | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) |
 
 
 ## Prerequisites
@@ -69,6 +69,15 @@ source /opt/tros/humble/setup.bash
 ```bash
 # Configure tros.b environment
 source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
 ```
 
 </TabItem>
@@ -125,7 +134,15 @@ This feature is supported only in `TROS Humble 2.3.1` and later versions.
 `TROS` release notes: [Release Notes](../01_quick_start/changelog.md). Version check method: [apt Installation and Upgrade](../01_quick_start/install_tros.md).
 :::
 
+<DocScope products="RDK-X5">
+
+This feature is also supported on the Ubuntu 24.04 (Jazzy) version of RDK X5.
+
+</DocScope>
+
 **Publish images using MIPI/USB camera**
+
+<DocScope products="RDK-X3">
 
 ```bash
 # Configure tros.b environment
@@ -144,7 +161,48 @@ export CAM_TYPE=mipi
 ros2 launch hand_gesture_detection hand_gesture_fusion.launch.py
 ```
 
+</DocScope>
+
+<DocScope products="RDK-X5">
+<Tabs groupId="tros-distro">
+<TabItem value="humble" label="Humble">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
+```
+
+</TabItem>
+</Tabs>
+
+```bash
+# Copy the configuration files required for the example from the tros.b installation path.
+cp -r /opt/tros/${TROS_DISTRO}/lib/mono2d_body_detection/config/ .
+cp -r /opt/tros/${TROS_DISTRO}/lib/hand_lmk_detection/config/ .
+cp -r /opt/tros/${TROS_DISTRO}/lib/hand_gesture_detection/config/ .
+
+# Configure MIPI camera
+export CAM_TYPE=mipi
+# Command to use USB camera: export CAM_TYPE=usb
+
+# Start launch file
+ros2 launch hand_gesture_detection hand_gesture_fusion.launch.py
+```
+
+</DocScope>
+
 **Use local image feedback**
+
+<DocScope products="RDK-X3">
 
 ```bash
 # Configure tros.b environment
@@ -160,6 +218,45 @@ export CAM_TYPE=fb
 # Start launch file
 ros2 launch hand_gesture_detection hand_gesture_fusion.launch.py publish_image_source:=config/person_face_hand.jpg publish_image_format:=jpg publish_output_image_w:=960 publish_output_image_h:=544 publish_fps:=30
 ```
+
+</DocScope>
+
+<DocScope products="RDK-X5">
+<Tabs groupId="tros-distro">
+<TabItem value="humble" label="Humble">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
+```
+
+</TabItem>
+</Tabs>
+
+```bash
+# Copy the configuration files required for the example from the tros.b installation path.
+cp -r /opt/tros/${TROS_DISTRO}/lib/mono2d_body_detection/config/ .
+cp -r /opt/tros/${TROS_DISTRO}/lib/hand_lmk_detection/config/ .
+cp -r /opt/tros/${TROS_DISTRO}/lib/hand_gesture_detection/config/ .
+
+# Configure local feedback image
+export CAM_TYPE=fb
+
+# Start launch file
+ros2 launch hand_gesture_detection hand_gesture_fusion.launch.py publish_image_source:=config/person_face_hand.jpg publish_image_format:=jpg publish_output_image_w:=960 publish_output_image_h:=544 publish_fps:=30
+```
+
+</DocScope>
+
 
 Enter `http://IP:8000` in a PC browser to view the image and algorithm rendering results (IP is the RDK IP address):
 

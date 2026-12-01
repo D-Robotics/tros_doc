@@ -28,6 +28,15 @@ APP 以 PC 端 Gazebo 仿真环境下的虚拟小车举例，发布的控制指�
 | RDK X3 | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) | 启动智能语音模块解析语音信息并进行语音控制，通过 Gazebo 展示控制效果 |
 | RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | 启动智能语音模块解析语音信息并进行语音控制，通过 Gazebo 展示控制效果 |
 
+<DocScope products="RDK-X5">
+
+:::info
+本功能依赖 hobot_audio 功能包，RDK X5 的 Ubuntu 24.04 (Jazzy) 版本暂不支持，本章节仅适用于 Ubuntu 22.04 (Humble) 版本。
+:::
+
+</DocScope>
+
+
 **注意：仅支持 RDK X3，RDK X3 Module 暂不支持。**
 
 ## 准备工作

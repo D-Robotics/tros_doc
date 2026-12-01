@@ -130,6 +130,10 @@ Apps 是基于 D-Robotics RDK 机器人操作系统 Communication 和 Boxs 开�
 | [智能盒子](./04_apps/video_boxs.md) | &#10004; |
 | [视觉语音盒子](./04_apps/hobot_llamacpp.md) | &#10004; |
 
+:::info
+RDK X5 的 Ubuntu 24.04 (Jazzy) 版本暂不支持上表中的智能语音 [hobot_audio](./03_boxs/audio/hobot_audio.md) 以及语音相关示例、视觉惯性里程计 [hobot_vio](./03_boxs/spatial/hobot_vio.md)；[Navigation2](./04_apps/navigation2.md) 章节的仿真流程暂未提供。
+:::
+
 </DocScope>
 
 <DocScope products="RDK-S100">

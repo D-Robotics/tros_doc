@@ -23,7 +23,7 @@ mipi 相机代码仓库：https://github.com/D-Robotics/hobot_mipi_cam
 
 | 平台                  | 系统支持              | 示例功能                            |
 | --------------------- | --------------------- | ----------------------------------- |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | 启动双目相机，输出双目图像和 IMU 数据 |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) | 启动双目相机，输出双目图像和 IMU 数据 |
 
 ## 3. 准备工作
 
@@ -40,15 +40,33 @@ mipi 相机代码仓库：https://github.com/D-Robotics/hobot_mipi_cam
 | RDK X5 系统镜像版本                    | 3.4.1 及以上 | `cat /etc/version`                              |
 | tros-humble-hobot-stereonet 功能包版本 | 2.5.0 及以上 | `apt list \| grep tros-humble-hobot-stereonet/` |
 | tros-humble-mipi-cam 功能包版本        | 2.5.0 及以上 | `apt list \| grep tros-humble-mipi-cam/`        |
+| tros-jazzy-hobot-stereonet 功能包版本  | 2.5.0 及以上 | `apt list \| grep tros-jazzy-hobot-stereonet/`  |
+| tros-jazzy-mipi-cam 功能包版本         | 2.5.0 及以上 | `apt list \| grep tros-jazzy-mipi-cam/`         |
 
 - 如果系统镜像版本不符合要求，请参考文档对应章节进行镜像烧录
 - 如果功能包版本不符合要求，请执行以下指令进行更新：
+
+<Tabs groupId="tros-distro">
+<TabItem value="humble" label="Humble">
 
 ```bash
 sudo apt update
 sudo apt install --only-upgrade tros-humble-hobot-stereonet
 sudo apt install --only-upgrade tros-humble-mipi-cam
 ```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+sudo apt update
+sudo apt install --only-upgrade tros-jazzy-hobot-stereonet
+sudo apt install --only-upgrade tros-jazzy-mipi-cam
+```
+
+</TabItem>
+</Tabs>
 
 :::caution **注意**
 **如果 `sudo apt update` 命令执行失败或报错，请查看[常见问题](https://developer.d-robotics.cc/rdk_x_doc/FAQ/hardware_and_system?v=3.5.0&p=RDK+X5#q10-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86)章节的 `Q10: apt update 命令执行失败或报错如何处理？` 解决。**
@@ -100,9 +118,25 @@ ll /sys/bus/iio/devices/
 
 1. 执行如下指令启动相机：
 
+<Tabs groupId="tros-distro">
+<TabItem value="humble" label="Humble">
+
 ```bash
 source /opt/tros/humble/setup.bash
+```
 
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+source /opt/tros/jazzy/setup.bash
+```
+
+</TabItem>
+</Tabs>
+
+```bash
 ros2 launch mipi_cam mipi_cam_dual_channel.launch.py \
 mipi_channel:=2 mipi_channel2:=0 \
 mipi_lpwm_enable:=True mipi_frame_ts_type:=realtime \
@@ -170,9 +204,25 @@ bash run_stereo.sh --mipi_rotation 0.0
 
 - 运行指令
 
+<Tabs groupId="tros-distro">
+<TabItem value="humble" label="Humble">
+
 ```bash
 source /opt/tros/humble/setup.bash
+```
 
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+source /opt/tros/jazzy/setup.bash
+```
+
+</TabItem>
+</Tabs>
+
+```bash
 ros2 pkg prefix mipi_cam
 
 ros2 launch mipi_cam mipi_cam_dual_channel.launch.py \

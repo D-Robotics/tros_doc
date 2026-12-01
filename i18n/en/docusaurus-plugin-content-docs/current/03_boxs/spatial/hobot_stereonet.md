@@ -75,7 +75,7 @@ Stereo algorithm tutorial:
 
 | Platform              | System Support                     | Example Features                                             |
 | --------------------- | ---------------------------------- | ------------------------------------------------------------ |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble)              | Start stereo camera, infer depth results, and display on Web |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy)              | Start stereo camera, infer depth results, and display on Web |
 | RDK S100, RDK S100P   | Ubuntu 22.04 (Humble)              | Start stereo camera, infer depth results, and display on Web |
 
 ## 3. Model Versions
@@ -130,6 +130,9 @@ Stereo algorithm tutorial:
 | tros-humble-hobot-stereonet package | 2.5.0 and above      | `apt list \| grep tros-humble-hobot-stereonet/` |
 | tros-humble-mipi-cam package        | 2.3.13 and above     | `apt list \| grep tros-humble-mipi-cam/`        |
 | tros-humble-hobot-zed-cam package   | 2.3.3 and above      | `apt list \| grep tros-humble-hobot-zed-cam/`   |
+| tros-jazzy-hobot-stereonet package  | 2.5.0 and above      | `apt list \| grep tros-jazzy-hobot-stereonet/`  |
+| tros-jazzy-mipi-cam package         | 2.3.13 and above     | `apt list \| grep tros-jazzy-mipi-cam/`         |
+| tros-jazzy-hobot-zed-cam package    | 2.3.3 and above      | `apt list \| grep tros-jazzy-hobot-zed-cam/`    |
 
 </DocScope>
 
@@ -159,6 +162,18 @@ sudo apt install --only-upgrade tros-humble-hobot-zed-cam
 ```
 
 </TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+sudo apt update
+sudo apt install --only-upgrade tros-jazzy-hobot-stereonet
+sudo apt install --only-upgrade tros-jazzy-mipi-cam
+sudo apt install --only-upgrade tros-jazzy-hobot-zed-cam
+```
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -183,6 +198,9 @@ sudo apt install --only-upgrade tros-humble-hobot-zed-cam
 
 If the above commands cannot update the program to the latest version, change the apt source file to the beta source:
 
+<Tabs groupId="tros-distro">
+<TabItem value="humble" label="Humble">
+
 ```bash
 # Switch to beta source, run the following commands:
 sudo echo 'deb [signed-by=/usr/share/keyrings/sunrise.gpg] http://archive.d-robotics.cc/ubuntu-rdk-x5-beta  jammy main' | sudo tee /etc/apt/sources.list.d/sunrise.list
@@ -192,6 +210,21 @@ apt update
 sudo echo 'deb [signed-by=/usr/share/keyrings/sunrise.gpg] http://archive.d-robotics.cc/ubuntu-rdk-x5  jammy main' | sudo tee /etc/apt/sources.list.d/sunrise.list
 apt update
 ```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+Packages for Ubuntu 24.04 (Jazzy) are currently published on the beta source; no official source is available yet.
+
+```bash
+# Switch to beta source, run the following commands:
+sudo echo 'deb [signed-by=/usr/share/keyrings/sunrise.gpg] http://archive.d-robotics.cc/ubuntu-rdk-x5-beta  noble main' | sudo tee /etc/apt/sources.list.d/sunrise.list
+apt update
+```
+
+</TabItem>
+</Tabs>
 
 :::caution **Note**
 **If the `sudo apt update` command fails or reports an error, please refer to the [FAQ](https://developer.d-robotics.cc/rdk_x_doc/en/FAQ/hardware_and_system?v=3.5.0&p=RDK+X5#q10-what-to-do-if-apt-update-fails-eg-key-error-update-failure-lock-file-in-use) section `Q10: How to handle apt update command failure or error?` for resolution.**
@@ -300,6 +333,17 @@ cp -rv /opt/tros/humble/share/hobot_stereonet/script/run_stereo.sh ./
 ```
 
 </TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+cp -rv /opt/tros/jazzy/share/hobot_stereonet/script/run_cam.sh ./
+cp -rv /opt/tros/jazzy/share/hobot_stereonet/script/run_codec_web.sh ./
+cp -rv /opt/tros/jazzy/share/hobot_stereonet/script/run_stereo.sh ./
+```
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -908,9 +952,6 @@ After successful stereo algorithm startup, the following log is printed. `fx/fy/
 **RViz2 point cloud viewing:** RViz2 can be installed directly on RDK. Note the following configuration:
 
 ```bash
-# Install RViz2
-sudo apt install ros-humble-rviz2
-# Start RViz2
 if [[ -f /opt/tros/humble/setup.bash ]]; then
   source /opt/tros/humble/setup.bash
 elif [[ -f /opt/tros/jazzy/setup.bash ]]; then
@@ -919,6 +960,9 @@ else
   echo "Error: neither Humble nor Jazzy TROS environment was found"
   exit 1
 fi
+# Install RViz2
+sudo apt install ros-$ROS_DISTRO-rviz2
+# Start RViz2
 rviz2
 ```
 

@@ -130,6 +130,10 @@ Apps are algorithm application examples developed based on D-Robotics RDK robot 
 | [Intelligent Box](./04_apps/video_boxs.md) | &#10004; |
 | [Vision-Speech Box](./04_apps/hobot_llamacpp.md) | &#10004; |
 
+:::info
+The Ubuntu 24.04 (Jazzy) version of RDK X5 does not yet support Intelligent Speech [hobot_audio](./03_boxs/audio/hobot_audio.md) and Speech-Related Examples, or Visual Inertial Odometry [hobot_vio](./03_boxs/spatial/hobot_vio.md) listed in the table above, and the simulation flow of the [Navigation2](./04_apps/navigation2.md) chapter is not yet available.
+:::
+
 </DocScope>
 
 <DocScope products="RDK-S100">

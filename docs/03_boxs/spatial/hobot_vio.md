@@ -22,6 +22,15 @@ import DocScope from '@site/src/components/DocScope';
 | ------ | ------------ | ------------------------------------------------------------ |
 | RDK X3, RDK X3 Module | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) | 使用 realsense 的图像和 IMU 数据作为算法输入，算法输出机器人运动轨迹，轨迹可在 PC 的 rviz2 上可视化 |
 | RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | 使用 realsense 的图像和 IMU 数据作为算法输入，算法输出机器人运动轨迹，轨迹可在 PC 的 rviz2 上可视化 |
+
+<DocScope products="RDK-X5">
+
+:::info
+RDK X5 的 Ubuntu 24.04 (Jazzy) 版本暂不提供 hobot_vio 功能包，本章节仅适用于 Ubuntu 22.04 (Humble) 版本。
+:::
+
+</DocScope>
+
 ## 准备工作
 
 1. RDK 已烧录好 Ubuntu 系统镜像。

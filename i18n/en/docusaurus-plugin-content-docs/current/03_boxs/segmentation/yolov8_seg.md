@@ -26,7 +26,7 @@ Application scenarios: YOLOv8-Seg can identify individual objects in an image an
 
 | Platform    | Runtime      | Example Features                       |
 | ------- | ------------ | ------------------------------ |
-| RDK X5, RDK X5 Module| Ubuntu 22.04 (Humble) | · Start MIPI/USB camera/local image playback; save rendered results locally |
+| RDK X5, RDK X5 Module| Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) | · Start MIPI/USB camera/local image playback; save rendered results locally |
 | RDK S100, RDK S100P | Ubuntu 22.04 (Humble) | · Start MIPI/USB camera/local image playback; save rendered results locally |
 
 ## Algorithm Information
@@ -78,6 +78,16 @@ source /opt/tros/humble/setup.bash
 
 </TabItem>
 
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
+```
+
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -114,6 +124,16 @@ ros2 launch dnn_node_example dnn_node_example.launch.py dnn_example_dump_render_
 ```bash
 # Configure tros.b environment
 source /opt/tros/humble/setup.bash
+```
+
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
 ```
 
 
@@ -156,6 +176,16 @@ The YOLOv8-Seg segmentation example uses local JPEG/PNG images for playback. Aft
 ```bash
 # Configure tros.b environment
 source /opt/tros/humble/setup.bash
+```
+
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
 ```
 
 

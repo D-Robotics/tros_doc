@@ -37,7 +37,7 @@ import DocScope from '@site/src/components/DocScope';
 
 | 平台                  | 运行方式     | 示例功能                                                     |
 | --------------------- | ------------ | ------------------------------------------------------------ |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | · 启动 CLIP 入库/检索, 入库结果保存在本地/检索结果显示在 Web |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) | · 启动 CLIP 入库/检索, 入库结果保存在本地/检索结果显示在 Web |
 | RDK S100, RDK S100P | Ubuntu 22.04 (Humble) | · 启动 CLIP 入库/检索, 入库结果保存在本地/检索结果显示在 Web |
 
 ## 算法信息
@@ -74,6 +74,14 @@ pip3 install wcwidth
 pip3 install regex
 ```
 
+<DocScope products="RDK-X5">
+
+:::caution **注意**
+如果执行上面的命令时提示 `error: externally-managed-environment`（Ubuntu 24.04 的 pip 默认禁止往系统环境安装软件包），请在每条命令末尾加上 `--break-system-packages` 参数后重新执行，例如 `pip3 install onnxruntime --break-system-packages`。
+:::
+
+</DocScope>
+
 ### 模型下载
 ```shell
 # 从Web端下载运行示例需要的模型文件。
@@ -93,11 +101,27 @@ sudo tar -xf text_encoder.tar.gz -C config
 
 <DocScope products="RDK-X5">
 
+<Tabs groupId="tros-distro">
+<TabItem value="humble" label="Humble">
 
 ```shell
 # 配置ROS2环境
 source /opt/tros/humble/setup.bash
+```
 
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```shell
+# 配置ROS2环境
+source /opt/tros/jazzy/setup.bash
+```
+
+</TabItem>
+</Tabs>
+
+```shell
 # 从tros.b的安装路径中拷贝出运行示例需要的配置文件。
 cp -r /opt/tros/${TROS_DISTRO}/lib/clip_encode_image/config/ .
 
@@ -132,11 +156,27 @@ ros2 launch clip_manage hobot_clip_manage.launch.py clip_mode:=0 clip_image_mode
 
 <DocScope products="RDK-X5">
 
+<Tabs groupId="tros-distro">
+<TabItem value="humble" label="Humble">
 
 ```shell
 # 配置ROS2环境
 source /opt/tros/humble/setup.bash
+```
 
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```shell
+# 配置ROS2环境
+source /opt/tros/jazzy/setup.bash
+```
+
+</TabItem>
+</Tabs>
+
+```shell
 # 启动launch文件
 ros2 launch clip_manage hobot_clip_manage.launch.py clip_mode:=1 clip_db_file:=clip.db clip_result_folder:=result clip_text:="a diagram"
 ```

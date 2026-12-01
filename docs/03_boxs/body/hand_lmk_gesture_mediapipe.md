@@ -49,7 +49,7 @@ import DocScope from '@site/src/components/DocScope';
 
 | 平台                             | 运行方式     | 示例功能                                        |
 | -------------------------------- | ------------ | ----------------------------------------------- |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | 启动 MIPI/USB 摄像头，并通过 web 展示推理渲染结果 |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) | 启动 MIPI/USB 摄像头，并通过 web 展示推理渲染结果 |
 | RDK S100, RDK S100P | Ubuntu 22.04 (Humble) | 启动 MIPI/USB 摄像头，并通过 web 展示推理渲染结果 |
 
 ## 算法信息
@@ -83,10 +83,36 @@ import DocScope from '@site/src/components/DocScope';
 
 5. 安装功能包
 
+<DocScope products="RDK-X5">
+<Tabs groupId="tros-distro">
+<TabItem value="humble" label="Humble">
+
 ```shell
 apt install tros-humble-palm-detection-mediapipe
 apt install tros-humble-hand-landmarks-mediapipe
 ```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```shell
+apt install tros-jazzy-palm-detection-mediapipe
+apt install tros-jazzy-hand-landmarks-mediapipe
+```
+
+</TabItem>
+</Tabs>
+</DocScope>
+
+<DocScope products="RDK-S100">
+
+```shell
+apt install tros-humble-palm-detection-mediapipe
+apt install tros-humble-hand-landmarks-mediapipe
+```
+
+</DocScope>
 
 ## 使用介绍
 
@@ -102,6 +128,16 @@ apt install tros-humble-hand-landmarks-mediapipe
 ```bash
 # 配置tros.b环境
 source /opt/tros/humble/setup.bash
+```
+
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
 ```
 
 
@@ -151,6 +187,16 @@ source /opt/tros/humble/setup.bash
 
 </TabItem>
 
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
+```
+
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -190,6 +236,16 @@ ros2 launch hand_landmarks_mediapipe hand_landmarks.launch.py
 ```bash
 # 配置tros.b环境
 source /opt/tros/humble/setup.bash
+```
+
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
 ```
 
 

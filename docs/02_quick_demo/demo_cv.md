@@ -314,7 +314,7 @@ error sum:8.43744e+06,max:1,mean_error:0.430833　//均值滤波单张图片总�
 | 平台    | 运行方式      | 示例功能                       |
 | ------- | ------------- | ------------------------------ |
 | RDK X3, RDK X3 Module| Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) | 读取图片，进行抠图 |
-| RDK X5, RDK X5 Module| Ubuntu 22.04 (Humble) | 读取图片，进行抠图 |
+| RDK X5, RDK X5 Module| Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) | 读取图片，进行抠图 |
 
 ### 准备工作
 
@@ -358,6 +358,15 @@ source /opt/tros/humble/setup.bash
 ```bash
 # 配置tros.b环境
 source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
 ```
 
 </TabItem>
@@ -407,7 +416,7 @@ ros2 launch hobot_cv hobot_cv_crop.launch.py
 | 平台    | 运行方式      |
 | ------- | ------------- |
 | RDK X3, RDK X3 Module | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) |
-| RDK X5, RDK X5 Module| Ubuntu 22.04 (Humble) |
+| RDK X5, RDK X5 Module| Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) |
 | RDK S100 | Ubuntu 22.04 (Humble) |
 | RDK S600 | Ubuntu 24.04 (Jazzy) |
 
@@ -455,6 +464,16 @@ source /opt/tros/humble/setup.bash
 ```
 
 </TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
+```
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -744,6 +763,7 @@ cpu 占用为单核百分比，耗时统计单位为 ms
 | 平台    | 运行方式      | 示例功能                       |
 | ------- | ------------- | ------------------------------ |
 | RDK X5, RDK X5 Module, RDK S100 | Ubuntu 22.04 (Humble) | nv12,bgr24 之间的转换 |
+| RDK X5, RDK X5 Module | Ubuntu 24.04 (Jazzy) | nv12,bgr24 之间的转换 |
 | RDK S600 | Ubuntu 24.04 (Jazzy) | nv12,bgr24 之间的转换 |
 
 ### 准备工作
@@ -766,6 +786,15 @@ cpu 占用为单核百分比，耗时统计单位为 ms
 ```bash
 # 配置tros.b环境
 source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
 ```
 
 </TabItem>

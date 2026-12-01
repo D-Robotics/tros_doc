@@ -26,7 +26,7 @@ Code repository: (https://github.com/D-Robotics/hobot_falldown_detection)
 | Platform     | Runtime Environment     | Example Functionality                       |
 | -------- | ------------ | ------------------------------ |
 | RDK X3, RDK X3 Module | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) | Start MIPI/USB camera to capture images, perform human keypoint detection and pose detection, display images and algorithm results via Web, and publish pose events |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | Start MIPI/USB camera to capture images, perform human keypoint detection and pose detection, display images and algorithm results via Web, and publish pose events |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) | Start MIPI/USB camera to capture images, perform human keypoint detection and pose detection, display images and algorithm results via Web, and publish pose events |
 ## Preparation
 
 ### RDK Platform
@@ -85,6 +85,16 @@ source /opt/tros/humble/setup.bash
 
 </TabItem>
 
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
+```
+
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -135,6 +145,16 @@ source /opt/tros/humble/setup.bash
 ```bash
 # Configure tros.b environment
 source /opt/tros/humble/setup.bash
+```
+
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
 ```
 
 

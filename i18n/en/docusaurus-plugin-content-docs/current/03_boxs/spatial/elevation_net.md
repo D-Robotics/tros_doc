@@ -23,7 +23,7 @@ Application scenarios: Monocular elevation network detection parses depth and he
 | Platform                  | Runtime     | Example Features                               |
 | --------------------- | ------------ | -------------------------------------- |
 | RDK X3, RDK X3 Module | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) | · Start local image playback; save inference rendering results locally |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | · Start local image playback; save inference rendering results locally |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) | · Start local image playback; save inference rendering results locally |
 
 ## Algorithm Information
 
@@ -85,6 +85,15 @@ source /opt/tros/humble/setup.bash
 ```bash
 # Configure tros.b environment
 source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
 ```
 
 </TabItem>

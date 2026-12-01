@@ -26,7 +26,7 @@ App 以 PC 端 Gazebo 仿真环境下的虚拟小车举例，发布的控制指�
 | 平台    | 运行方式      |
 | ------- | ------------ |
 | RDK X3, RDK X3 Module | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble)|
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble)|
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy)|
 ## 准备工作
 
 ### RDK 平台
@@ -85,6 +85,18 @@ App 以 PC 端 Gazebo 仿真环境下的虚拟小车举例，发布的控制指�
 
   </TabItem>
 
+  <TabItem value="jazzy" label="Jazzy">
+
+    - Ubuntu 24.04 系统和[ROS2 Jazzy 桌面版](https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debians.html)
+    - Gazebo 和 Turtlebot3 相关的功能包（会同时安装新版的 Gazebo 仿真器），安装方法：
+
+     ```shell
+     sudo apt install ros-jazzy-turtlebot3
+     sudo apt install ros-jazzy-turtlebot3-simulations
+     ```
+
+  </TabItem>
+
  </Tabs>
  </DocScope>
 
@@ -127,6 +139,18 @@ source /opt/ros/humble/setup.bash
 
 ```shell
 source /opt/ros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+:::caution **注意**
+Jazzy 版本使用新版的 Gazebo 仿真器（随 `ros-jazzy-turtlebot3-simulations` 安装，界面与下图的 Gazebo Classic 不同）。仿真小车订阅的 `/cmd_vel` 默认为 `geometry_msgs/msg/TwistStamped` 类型，而 body_tracking 发布的 `/cmd_vel` 为 `geometry_msgs/msg/Twist` 类型。启动仿真前，需要先将 `/opt/ros/jazzy/share/turtlebot3_gazebo/params/turtlebot3_burger_bridge.yaml` 中 `cmd_vel` 的 `ros_type_name` 由 `geometry_msgs/msg/TwistStamped` 修改为 `geometry_msgs/msg/Twist`，否则仿真小车不会运动。
+:::
+
+```shell
+source /opt/ros/jazzy/setup.bash
 ```
 
 </TabItem>
@@ -184,6 +208,16 @@ source /opt/tros/humble/setup.bash
 
 </TabItem>
 
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
+```
+
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -234,6 +268,16 @@ source /opt/tros/humble/setup.bash
 ```bash
 # 配置tros.b环境
 source /opt/tros/humble/setup.bash
+```
+
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
 ```
 
 

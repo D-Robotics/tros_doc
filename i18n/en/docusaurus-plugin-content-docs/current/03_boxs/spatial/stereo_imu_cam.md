@@ -23,7 +23,7 @@ MIPI camera code repository:https://github.com/D-Robotics/hobot_mipi_cam
 
 | Platform                  | System Support              | Example Features                            |
 | --------------------- | --------------------- | ----------------------------------- |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | Start stereo camera; output stereo images and IMU data |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) | Start stereo camera; output stereo images and IMU data |
 
 ## 3. Preparation
 
@@ -40,15 +40,33 @@ MIPI camera code repository:https://github.com/D-Robotics/hobot_mipi_cam
 | RDK X5 system image version                    | 3.4.1 and above | `cat /etc/version`                              |
 | tros-humble-hobot-stereonet package version | 2.5.0 and above | `apt list \| grep tros-humble-hobot-stereonet/` |
 | tros-humble-mipi-cam package version        | 2.5.0 and above | `apt list \| grep tros-humble-mipi-cam/`        |
+| tros-jazzy-hobot-stereonet package version  | 2.5.0 and above | `apt list \| grep tros-jazzy-hobot-stereonet/`  |
+| tros-jazzy-mipi-cam package version         | 2.5.0 and above | `apt list \| grep tros-jazzy-mipi-cam/`         |
 
 - If the system image version does not meet requirements, refer to the corresponding documentation section for image flashing
 - If the package version does not meet requirements, run the following commands to update:
+
+<Tabs groupId="tros-distro">
+<TabItem value="humble" label="Humble">
 
 ```bash
 sudo apt update
 sudo apt install --only-upgrade tros-humble-hobot-stereonet
 sudo apt install --only-upgrade tros-humble-mipi-cam
 ```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+sudo apt update
+sudo apt install --only-upgrade tros-jazzy-hobot-stereonet
+sudo apt install --only-upgrade tros-jazzy-mipi-cam
+```
+
+</TabItem>
+</Tabs>
 
 :::caution **Note**
 **If the `sudo apt update` command fails or reports an error, please refer to the [FAQ](https://developer.d-robotics.cc/rdk_x_doc/en/FAQ/hardware_and_system?v=3.5.0&p=RDK+X5#q10-what-to-do-if-apt-update-fails-eg-key-error-update-failure-lock-file-in-use) section `Q10: How to handle apt update command failure or error?` for resolution.**
@@ -100,9 +118,25 @@ ll /sys/bus/iio/devices/
 
 1. Run the following to start the camera:
 
+<Tabs groupId="tros-distro">
+<TabItem value="humble" label="Humble">
+
 ```bash
 source /opt/tros/humble/setup.bash
+```
 
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+source /opt/tros/jazzy/setup.bash
+```
+
+</TabItem>
+</Tabs>
+
+```bash
 ros2 launch mipi_cam mipi_cam_dual_channel.launch.py \
 mipi_channel:=2 mipi_channel2:=0 \
 mipi_lpwm_enable:=True mipi_frame_ts_type:=realtime \
@@ -170,9 +204,25 @@ Online VIO is not yet supported. Record a rosbag and process on PC
 
 - Run commands
 
+<Tabs groupId="tros-distro">
+<TabItem value="humble" label="Humble">
+
 ```bash
 source /opt/tros/humble/setup.bash
+```
 
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+source /opt/tros/jazzy/setup.bash
+```
+
+</TabItem>
+</Tabs>
+
+```bash
 ros2 pkg prefix mipi_cam
 
 ros2 launch mipi_cam mipi_cam_dual_channel.launch.py \

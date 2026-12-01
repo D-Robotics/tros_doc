@@ -21,7 +21,7 @@ import DocScope from '@site/src/components/DocScope';
 
 | 平台                            | 运行方式     | 示例功能           |
 | ------------------------------- | ------------ | ------------------ |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | 视觉语音盒子体验 |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) | 视觉语音盒子体验 |
 | RDK S100, RDK S100P | Ubuntu 22.04 (Humble) | 视觉语音盒子体验 |
 
 ## 准备工作
@@ -32,6 +32,12 @@ import DocScope from '@site/src/components/DocScope';
 2. RDK 已烧录好 RDK OS 系统。
 3. RDK 已成功安装 TogetheROS.Bot。
 4. 安装 ASR 模块用于语言输入，命令为 `apt install tros-humble-sensevoice-ros2` 。
+
+<DocScope products="RDK-X5">
+
+Ubuntu 24.04 (Jazzy) 版本对应的命令为 `apt install tros-jazzy-sensevoice-ros2` 。
+
+</DocScope>
 
 ## 使用方式
 
@@ -73,8 +79,25 @@ by-id  by-path  controlC0  controlC2  pcmC0D0c  pcmC0D0p  pcmC2D0c  pcmC2D0p  ti
 
 **使用 MIPI 摄像头发布图片**
 
+<Tabs groupId="tros-distro">
+<TabItem value="humble" label="Humble">
+
 ```shell
 source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```shell
+source /opt/tros/jazzy/setup.bash
+```
+
+</TabItem>
+</Tabs>
+
+```shell
 cp -r /opt/tros/${TROS_DISTRO}/lib/hobot_llamacpp/config/ .
 # 配置MIPI摄像头
 export CAM_TYPE=mipi
@@ -83,8 +106,25 @@ ros2 launch hobot_llamacpp llama_vlm.launch.py audio_device:=plughw:0,0
 
 **使用 USB 摄像头发布图片**
 
+<Tabs groupId="tros-distro">
+<TabItem value="humble" label="Humble">
+
 ```shell
 source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```shell
+source /opt/tros/jazzy/setup.bash
+```
+
+</TabItem>
+</Tabs>
+
+```shell
 cp -r /opt/tros/${TROS_DISTRO}/lib/hobot_llamacpp/config/ .
 # 配置USB摄像头
 export CAM_TYPE=usb
@@ -202,6 +242,16 @@ ros2 launch hobot_llamacpp llama_vlm.launch.py llamacpp_vit_model_file_name:=vit
 ```bash
 # 配置tros.b环境
 source /opt/tros/humble/setup.bash
+```
+
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
 ```
 
 

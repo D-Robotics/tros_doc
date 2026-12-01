@@ -26,7 +26,7 @@ import DocScope from '@site/src/components/DocScope';
 | 平台     | 运行方式     | 示例功能                       |
 | -------- | ------------ | ------------------------------ |
 | RDK X3, RDK X3 Module | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) | 启动 MIPI/USB 摄像头获取图像，并进行人体关键点检测以及姿态检测，最后通过 Web 展示图像和算法效果，发布姿态事件 |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | 启动 MIPI/USB 摄像头获取图像，并进行人体关键点检测以及姿态检测，最后通过 Web 展示图像和算法效果，发布姿态事件 |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) | 启动 MIPI/USB 摄像头获取图像，并进行人体关键点检测以及姿态检测，最后通过 Web 展示图像和算法效果，发布姿态事件 |
 ## 准备工作
 
 ### RDK 平台
@@ -85,6 +85,16 @@ source /opt/tros/humble/setup.bash
 
 </TabItem>
 
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
+```
+
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -135,6 +145,16 @@ source /opt/tros/humble/setup.bash
 ```bash
 # 配置tros.b环境
 source /opt/tros/humble/setup.bash
+```
+
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
 ```
 
 

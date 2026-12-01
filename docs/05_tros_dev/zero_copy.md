@@ -70,6 +70,18 @@ source /opt/tros/humble/setup.bash
 使用以下命令创建一个 workspace，详细介绍可见 ROS2 官方教程[Creating a workspace](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-A-Workspace/Creating-A-Workspace.html)。
 
 </TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
+```
+
+使用以下命令创建一个 workspace，详细介绍可见 ROS2 官方教程[Creating a workspace](https://docs.ros.org/en/jazzy/Tutorials/Beginner-Client-Libraries/Creating-A-Workspace/Creating-A-Workspace.html)。
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -327,6 +339,83 @@ int main(int argc, char * argv[])
 <DocScope products="RDK-X5">
 <Tabs groupId="tros-distro">
 <TabItem value="humble" label="Humble">
+
+```c++
+#include <chrono>
+#include <functional>
+#include <memory>
+#include <string>
+
+#include "rclcpp/rclcpp.hpp"
+#include "hbmem_pubsub/msg/sample_message.hpp"
+
+using namespace std::chrono_literals;
+
+class MinimalHbmemPublisher  : public rclcpp::Node {
+ public:
+  MinimalHbmemPublisher () : Node("minimal_hbmem_publisher"), count_(0) {
+    // 创建publisher_hbmem，topic为"topic"
+    publisher_ = this->create_publisher<hbmem_pubsub::msg::SampleMessage>(
+        "topic", rclcpp::SensorDataQoS());
+
+    // 定时器，每隔40毫秒调用一次timer_callback进行消息发送
+    timer_ = this->create_wall_timer(
+        40ms, std::bind(&MinimalHbmemPublisher ::timer_callback, this));
+  }
+
+ private:
+  // 定时器回调函数
+  void timer_callback() {
+    // 获取要发送的消息
+    auto loanedMsg = publisher_->borrow_loaned_message();
+    // 判断消息是否可用，可能出现获取消息失败导致消息不可用的情况
+    if (loanedMsg.is_valid()) {
+      // 引用方式获取实际的消息
+      auto& msg = loanedMsg.get();
+      
+      // 获取当前时间，单位为us
+      auto time_now =
+          std::chrono::duration_cast<std::chrono::microseconds>(
+              std::chrono::steady_clock::now().time_since_epoch()).count();
+      
+      // 对消息的index和time_stamp进行赋值
+      msg.index = count_;
+      msg.time_stamp = time_now;
+      
+      // 打印发送消息
+      RCLCPP_INFO(this->get_logger(), "message: %d", msg.index);
+      publisher_->publish(std::move(loanedMsg));
+      // 注意，发送后，loanedMsg已不可用
+      // 计数器加一
+      count_++;
+    } else {
+      // 获取消息失败，丢弃该消息
+      RCLCPP_INFO(this->get_logger(), "Failed to get LoanMessage!");
+    }
+  }
+  
+  // 定时器
+  rclcpp::TimerBase::SharedPtr timer_;
+
+  // hbmem publisher
+  rclcpp::Publisher<hbmem_pubsub::msg::SampleMessage>::SharedPtr publisher_;
+  
+  // 计数器
+  size_t count_;
+};
+
+int main(int argc, char * argv[])
+{
+  rclcpp::init(argc, argv);
+  rclcpp::spin(std::make_shared<MinimalHbmemPublisher>());
+  rclcpp::shutdown();
+  return 0;
+}
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
 
 ```c++
 #include <chrono>
@@ -764,6 +853,58 @@ int main(int argc, char * argv[])
 
 </TabItem>
 
+<TabItem value="jazzy" label="Jazzy">
+
+```c++
+#include <memory>
+
+#include "rclcpp/rclcpp.hpp"
+#include "hbmem_pubsub/msg/sample_message.hpp"
+
+class MinimalHbmemSubscriber  : public rclcpp::Node {
+ public:
+  MinimalHbmemSubscriber () : Node("minimal_hbmem_subscriber") {
+    // 创建subscription_hbmem，topic为"sample"
+    // 消息回调函数为topic_callback
+    subscription_ =
+        this->create_subscription<hbmem_pubsub::msg::SampleMessage>(
+            "topic", rclcpp::SensorDataQoS(),
+            std::bind(&MinimalHbmemSubscriber ::topic_callback, this,
+                      std::placeholders::_1));
+  }
+
+ private:
+  // 消息回调函数
+  void topic_callback(
+      const hbmem_pubsub::msg::SampleMessage::SharedPtr msg) const {
+    // 注意，msg只能在回调函数中使用，回调函数返回后，该消息就会被释放
+    // 获取当前时间
+    auto time_now =
+        std::chrono::duration_cast<std::chrono::microseconds>(
+            std::chrono::steady_clock::now().time_since_epoch())
+            .count();
+    // 计算延时并打印出来
+    RCLCPP_INFO(this->get_logger(), "msg %d, time cost %dus", msg->index,
+                time_now - msg->time_stamp);
+  }
+  
+  // hbmem subscription
+  rclcpp::Subscription<hbmem_pubsub::msg::SampleMessage>::SharedPtr
+      subscription_;
+};
+
+
+int main(int argc, char * argv[])
+{
+  rclcpp::init(argc, argv);
+  rclcpp::spin(std::make_shared<MinimalHbmemSubscriber>());
+  rclcpp::shutdown();
+  return 0;
+}
+```
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -1021,6 +1162,23 @@ ros2 run hbmem_pubsub talker
 ```
 
 </TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+source /opt/tros/jazzy/setup.bash
+cd ~/dev_ws
+. install/setup.bash
+export RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+export FASTRTPS_DEFAULT_PROFILES_FILE=/opt/tros/jazzy/lib/hobot_shm/config/shm_fastdds.xml
+export RMW_FASTRTPS_USE_QOS_FROM_XML=1
+export ROS_DISABLE_LOANED_MESSAGES=0
+# 运行talker node:
+ros2 run hbmem_pubsub talker
+```
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -1125,6 +1283,22 @@ ros2 run hbmem_pubsub listener
 ```
 
 </TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+source /opt/tros/jazzy/setup.bash
+cd ~/dev_ws
+. install/setup.bash
+export RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+export FASTRTPS_DEFAULT_PROFILES_FILE=/opt/tros/jazzy/lib/hobot_shm/config/shm_fastdds.xml
+export RMW_FASTRTPS_USE_QOS_FROM_XML=1
+export ROS_DISABLE_LOANED_MESSAGES=0
+ros2 run hbmem_pubsub listener
+```
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 

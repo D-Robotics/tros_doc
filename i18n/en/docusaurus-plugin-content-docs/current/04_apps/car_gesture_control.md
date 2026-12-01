@@ -35,7 +35,7 @@ Code repository: (https://github.com/D-Robotics/gesture_control)
 | Platform                             | Runtime Environment     | Example Functionality                                                                           |
 | -------------------------------- | ------------ | ---------------------------------------------------------------------------------- |
 | RDK X3, RDK X3 Module | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) | Start MIPI/USB camera to capture images, perform gesture recognition and gesture control, and display control results via Gazebo |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | Start MIPI/USB camera to capture images, perform gesture recognition and gesture control, and display control results via Gazebo |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) | Start MIPI/USB camera to capture images, perform gesture recognition and gesture control, and display control results via Gazebo |
 ## Preparation
 
 ### RDK Platform
@@ -94,6 +94,18 @@ Code repository: (https://github.com/D-Robotics/gesture_control)
 
   </TabItem>
 
+  <TabItem value="jazzy" label="Jazzy">
+
+    - Ubuntu 24.04 and [ROS2 Jazzy desktop edition](https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debians.html)
+    - Gazebo and Turtlebot3 related packages (the new Gazebo simulator is installed as a dependency). Installation:
+
+     ```shell
+     sudo apt install ros-jazzy-turtlebot3
+     sudo apt install ros-jazzy-turtlebot3-simulations
+     ```
+
+  </TabItem>
+
  </Tabs>
  </DocScope>
 
@@ -136,6 +148,18 @@ source /opt/ros/humble/setup.bash
 
 ```shell
 source /opt/ros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+:::caution **Note**
+Jazzy uses the new Gazebo simulator (installed with `ros-jazzy-turtlebot3-simulations`; its GUI differs from the Gazebo Classic shown below). The simulated robot subscribes to `/cmd_vel` as `geometry_msgs/msg/TwistStamped` by default, while gesture_control publishes `/cmd_vel` as `geometry_msgs/msg/Twist`. Before starting the simulation, change the `ros_type_name` of `cmd_vel` in `/opt/ros/jazzy/share/turtlebot3_gazebo/params/turtlebot3_burger_bridge.yaml` from `geometry_msgs/msg/TwistStamped` to `geometry_msgs/msg/Twist`; otherwise the simulated robot will not move.
+:::
+
+```shell
+source /opt/ros/jazzy/setup.bash
 ```
 
 </TabItem>
@@ -187,6 +211,16 @@ source /opt/tros/humble/setup.bash
 ```bash
 # Configure tros.b environment
 source /opt/tros/humble/setup.bash
+```
+
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
 ```
 
 
@@ -244,6 +278,16 @@ source /opt/tros/humble/setup.bash
 ```bash
 # Configure tros.b environment
 source /opt/tros/humble/setup.bash
+```
+
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
 ```
 
 

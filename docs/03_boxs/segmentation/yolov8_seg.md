@@ -26,7 +26,7 @@ YOLOv8-Seg 是使用[COCO128-seg 数据集](http://cocodataset.org/)训练出来
 
 | 平台    | 运行方式      | 示例功能                       |
 | ------- | ------------ | ------------------------------ |
-| RDK X5, RDK X5 Module| Ubuntu 22.04 (Humble) | · 启动 MIPI/USB 摄像头/本地回灌，渲染结果保存在本地 |
+| RDK X5, RDK X5 Module| Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) | · 启动 MIPI/USB 摄像头/本地回灌，渲染结果保存在本地 |
 | RDK S100, RDK S100P | Ubuntu 22.04 (Humble) | · 启动 MIPI/USB 摄像头/本地回灌，渲染结果保存在本地 |
 
 ## 算法信息
@@ -79,6 +79,16 @@ source /opt/tros/humble/setup.bash
 
 </TabItem>
 
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
+```
+
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -115,6 +125,16 @@ ros2 launch dnn_node_example dnn_node_example.launch.py dnn_example_dump_render_
 ```bash
 # 配置tros.b环境
 source /opt/tros/humble/setup.bash
+```
+
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
 ```
 
 
@@ -157,6 +177,16 @@ YOLOv8-Seg 分割示例使用本地 JPEG/PNG 格式图片回灌，经过推理�
 ```bash
 # 配置tros.b环境
 source /opt/tros/humble/setup.bash
+```
+
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# 配置tros.b环境
+source /opt/tros/jazzy/setup.bash
 ```
 
 

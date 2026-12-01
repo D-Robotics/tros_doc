@@ -21,7 +21,7 @@ Code repository: (https://github.com/D-Robotics/hobot_llamacpp.git)
 
 | Platform                            | Runtime Environment     | Example Functionality           |
 | ------------------------------- | ------------ | ------------------ |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | Vision-voice box experience |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) | Vision-voice box experience |
 | RDK S100, RDK S100P | Ubuntu 22.04 (Humble) | Vision-voice box experience |
 
 ## Preparation
@@ -32,6 +32,12 @@ Code repository: (https://github.com/D-Robotics/hobot_llamacpp.git)
 2. The RDK has been flashed with the RDK OS system.
 3. TogetheROS.Bot has been successfully installed on the RDK.
 4. Install the ASR module for voice input with the command `apt install tros-humble-sensevoice-ros2` .
+
+<DocScope products="RDK-X5">
+
+For Ubuntu 24.04 (Jazzy), the command is `apt install tros-jazzy-sensevoice-ros2` .
+
+</DocScope>
 
 ## Usage
 
@@ -73,8 +79,25 @@ The audio device name shown should be "plughw:0,0".
 
 **Publish images using MIPI camera**
 
+<Tabs groupId="tros-distro">
+<TabItem value="humble" label="Humble">
+
 ```shell
 source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```shell
+source /opt/tros/jazzy/setup.bash
+```
+
+</TabItem>
+</Tabs>
+
+```shell
 cp -r /opt/tros/${TROS_DISTRO}/lib/hobot_llamacpp/config/ .
 # Configure MIPI camera
 export CAM_TYPE=mipi
@@ -83,8 +106,25 @@ ros2 launch hobot_llamacpp llama_vlm.launch.py audio_device:=plughw:0,0
 
 **Publish images using USB camera**
 
+<Tabs groupId="tros-distro">
+<TabItem value="humble" label="Humble">
+
 ```shell
 source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```shell
+source /opt/tros/jazzy/setup.bash
+```
+
+</TabItem>
+</Tabs>
+
+```shell
 cp -r /opt/tros/${TROS_DISTRO}/lib/hobot_llamacpp/config/ .
 # Configure USB camera
 export CAM_TYPE=usb
@@ -202,6 +242,16 @@ In addition to vision-language model capabilities, the package also supports usi
 ```bash
 # Configure tros.b environment
 source /opt/tros/humble/setup.bash
+```
+
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
 ```
 
 

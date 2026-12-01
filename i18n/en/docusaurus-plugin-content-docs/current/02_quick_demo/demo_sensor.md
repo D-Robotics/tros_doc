@@ -22,7 +22,7 @@ Code repository: [https://github.com/D-Robotics/hobot_usb_cam.git](https://githu
 | Platform    | Runtime Environment     |
 | ------- | ------------ |
 | RDK X3, RDK X3 Module | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) |
 | RDK S100, RDK S100P | Ubuntu 22.04 (Humble) |
 | RDK S600 | Ubuntu 24.04 (Jazzy) |
 
@@ -79,6 +79,15 @@ The RDK platform is used as an example below:
         ```
 
        </TabItem>
+
+        <TabItem value="jazzy" label="Jazzy">
+
+        ```bash
+        # Configure tros.b environment
+        source /opt/tros/jazzy/setup.bash
+        ```
+
+        </TabItem>
 
     </Tabs>
     </DocScope>
@@ -175,6 +184,15 @@ source /opt/tros/humble/setup.bash
 
 </TabItem>
 
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
+```
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -252,6 +270,15 @@ The RDK platform is used as an example below:
         ```bash
         # Configure tros.b environment
         source /opt/tros/humble/setup.bash
+        ```
+
+        </TabItem>
+
+        <TabItem value="jazzy" label="Jazzy">
+
+        ```bash
+        # Configure tros.b environment
+        source /opt/tros/jazzy/setup.bash
         ```
 
         </TabItem>
@@ -351,6 +378,15 @@ The RDK platform is used as an example below:
 
         </TabItem>
 
+        <TabItem value="jazzy" label="Jazzy">
+
+        ```bash
+        # Configure tros.b environment
+        source /opt/tros/jazzy/setup.bash
+        ```
+
+        </TabItem>
+
     </Tabs>
     </DocScope>
 
@@ -419,6 +455,15 @@ The RDK platform is used as an example below:
         ```bash
         # Configure tros.b environment
         source /opt/tros/humble/setup.bash
+        ```
+
+        </TabItem>
+
+        <TabItem value="jazzy" label="Jazzy">
+
+        ```bash
+        # Configure tros.b environment
+        source /opt/tros/jazzy/setup.bash
         ```
 
         </TabItem>
@@ -497,6 +542,15 @@ The RDK platform is used as an example below:
         ```bash
         # Configure tros.b environment
         source /opt/tros/humble/setup.bash
+        ```
+
+        </TabItem>
+
+        <TabItem value="jazzy" label="Jazzy">
+
+        ```bash
+        # Configure tros.b environment
+        source /opt/tros/jazzy/setup.bash
         ```
 
         </TabItem>
@@ -687,6 +741,15 @@ The following describes how to acquire and preview camera data:
 
         </TabItem>
 
+        <TabItem value="jazzy" label="Jazzy">
+
+        ```bash
+        # Configure tros.b environment
+        source /opt/tros/jazzy/setup.bash
+        ```
+
+        </TabItem>
+
     </Tabs>
     </DocScope>
 
@@ -744,6 +807,15 @@ The following describes how to acquire and preview camera data:
 
         </TabItem>
 
+        <TabItem value="jazzy" label="Jazzy">
+
+        ```bash
+        # Configure tros.b environment
+        source /opt/tros/jazzy/setup.bash
+        ```
+
+        </TabItem>
+
     </Tabs>
     </DocScope>
 
@@ -792,6 +864,14 @@ The following describes how to acquire and preview camera data:
 
    ```shell
    root@ubuntu:~# source /opt/tros/humble/setup.bash
+   ```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+   ```shell
+   root@ubuntu:~# source /opt/tros/jazzy/setup.bash
    ```
 
 </TabItem>
@@ -897,6 +977,15 @@ The following describes how to acquire and preview camera data:
 
         </TabItem>
 
+        <TabItem value="jazzy" label="Jazzy">
+
+        ```bash
+        # Configure tros.b environment
+        source /opt/tros/jazzy/setup.bash
+        ```
+
+        </TabItem>
+
     </Tabs>
     </DocScope>
 
@@ -925,6 +1014,15 @@ The following describes how to acquire and preview camera data:
         ```bash
         # Configure tros.b environment
         source /opt/tros/humble/setup.bash
+        ```
+
+        </TabItem>
+
+        <TabItem value="jazzy" label="Jazzy">
+
+        ```bash
+        # Configure tros.b environment
+        source /opt/tros/jazzy/setup.bash
         ```
 
         </TabItem>
@@ -972,7 +1070,7 @@ Code repository: [https://github.com/D-Robotics/hobot_mipi_cam.git](https://gith
 
 | Platform   | Runtime Environment      |
 | ------ | ------------- |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble)  |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy)  |
 | RDK S100, RDK S100P | Ubuntu 22.04 (Humble)  |
 | RDK S600 | Ubuntu 24.04 (Jazzy) |
 
@@ -1021,6 +1119,15 @@ The following uses SC230ai as an example to describe how to acquire and preview 
         ```bash
         # Configure tros.b environment
         source /opt/tros/humble/setup.bash
+        ```
+
+        </TabItem>
+
+        <TabItem value="jazzy" label="Jazzy">
+
+        ```bash
+        # Configure tros.b environment
+        source /opt/tros/jazzy/setup.bash
         ```
 
         </TabItem>
@@ -1092,6 +1199,15 @@ The following uses SC230ai as an example to describe how to acquire and preview 
         ```bash
         # Configure tros.b environment
         source /opt/tros/humble/setup.bash
+        ```
+
+        </TabItem>
+
+        <TabItem value="jazzy" label="Jazzy">
+
+        ```bash
+        # Configure tros.b environment
+        source /opt/tros/jazzy/setup.bash
         ```
 
         </TabItem>
@@ -1490,7 +1606,7 @@ This section describes how to use RealSense cameras on the RDK platform.
 | Platform    | Runtime Environment     |
 | ------- | ------------ |
 | RDK X3, RDK X3 Module | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) |
 ### Preparation
 
 #### RDK Platform
@@ -1545,6 +1661,17 @@ The GitHub repositories for RealSense SDK 2.0 and the RealSense ROS wrapper are 
    ```shell
    # Configure tros.b environment
    source /opt/tros/humble/setup.bash
+   # Print ROS version environment variable
+   echo $ROS_DISTRO
+   ```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+   ```shell
+   # Configure tros.b environment
+   source /opt/tros/jazzy/setup.bash
    # Print ROS version environment variable
    echo $ROS_DISTRO
    ```
@@ -1640,7 +1767,7 @@ This section describes how to use Orbbec cameras on the RDK platform.
 | Platform    | Runtime Environment     |
 | ------- | ------------ |
 | RDK X3, RDK X3 Module | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) |
 
 ### Preparation
 
@@ -1696,6 +1823,17 @@ The GitHub repositories for the Orbbec SDK and Orbbec ROS2 wrapper are listed be
    ```shell
    # Configure tros.b environment
    source /opt/tros/humble/setup.bash
+   # Print ROS version environment variable
+   echo $ROS_DISTRO
+   ```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+   ```shell
+   # Configure tros.b environment
+   source /opt/tros/jazzy/setup.bash
    # Print ROS version environment variable
    echo $ROS_DISTRO
    ```
@@ -1856,7 +1994,7 @@ This section describes how to use ZED cameras on the RDK platform.
 
 | Platform    | Runtime Environment     |
 | ------- | ------------ |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) |
 
 ### Preparation
 
@@ -1878,6 +2016,15 @@ This section describes how to use ZED cameras on the RDK platform.
 ```bash
 # Configure tros.b environment
 source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
 ```
 
 </TabItem>

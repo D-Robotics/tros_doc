@@ -23,7 +23,7 @@ Application scenarios: YOLO-World's powerful zero-shot detection capability prov
 
 | Platform                             | Runtime Environment | Example Features |
 | -------------------------------- | ------------ | -------------------------------------------------------- |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | Start MIPI/USB camera/local feedback and display inference rendering results via Web |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) | Start MIPI/USB camera/local feedback and display inference rendering results via Web |
 
 ## Algorithm Information
 
@@ -62,6 +62,15 @@ The YOLO-World (hobot_yolo_world) package subscribes to images published by the 
 ```bash
 # Configure tros.b environment
 source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
 ```
 
 </TabItem>
@@ -109,6 +118,27 @@ ros2 launch hobot_yolo_world yolo_world.launch.py yolo_world_texts:="red bottle,
 
 </TabItem>
 
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
+```
+
+```shell
+
+# Copy the configuration files required for the example from the tros.b installation path.
+cp -r /opt/tros/${TROS_DISTRO}/lib/hobot_yolo_world/config/ .
+
+# Configure USB camera
+export CAM_TYPE=usb
+
+# Launch the launch file
+ros2 launch hobot_yolo_world yolo_world.launch.py yolo_world_texts:="red bottle,trash bin"
+```
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -123,6 +153,15 @@ ros2 launch hobot_yolo_world yolo_world.launch.py yolo_world_texts:="red bottle,
 ```bash
 # Configure tros.b environment
 source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure tros.b environment
+source /opt/tros/jazzy/setup.bash
 ```
 
 </TabItem>
@@ -202,6 +241,10 @@ cd tool/
 # Install dependencies
 pip install -r requirements.txt
 ```
+
+:::caution **Note**
+If the commands above report `error: externally-managed-environment` (pip on Ubuntu 24.04 refuses to install packages into the system environment by default), append `--break-system-packages` to the command and run it again, i.e. `pip install -r requirements.txt --break-system-packages`.
+:::
 
 ```bash
 # Modify the vocabulary in class.list

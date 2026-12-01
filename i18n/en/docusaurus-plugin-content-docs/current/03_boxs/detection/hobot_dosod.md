@@ -22,7 +22,7 @@ Application scenarios: The powerful zero-shot detection capability of DOSOD give
 
 | Platform                             | Operating Mode     | Example Function                                                 |
 | -------------------------------- | ------------ | -------------------------------------------------------- |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | Start MIPI/USB camera/local loopback and display inference rendering results via Web |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble), Ubuntu 24.04 (Jazzy) | Start MIPI/USB camera/local loopback and display inference rendering results via Web |
 | RDK S100, RDK S100P | Ubuntu 22.04 (Humble) | Start MIPI/USB camera/local loopback and display inference rendering results via Web |
 | RDK S600 | Ubuntu 24.04 (Jazzy) | Start MIPI/USB camera/local loopback and display inference rendering results via Web |
 
@@ -77,6 +77,15 @@ The DOSOD (hobot_dosod) package subscribes to the images published by the sensor
 ```bash
 # Configure the tros.b environment
 source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure the tros.b environment
+source /opt/tros/jazzy/setup.bash
 ```
 
 </TabItem>
@@ -136,6 +145,15 @@ source /opt/tros/humble/setup.bash
 
 </TabItem>
 
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure the tros.b environment
+source /opt/tros/jazzy/setup.bash
+```
+
+</TabItem>
+
 </Tabs>
 </DocScope>
 
@@ -187,6 +205,15 @@ ros2 launch hobot_dosod dosod.launch.py
 ```bash
 # Configure the tros.b environment
 source /opt/tros/humble/setup.bash
+```
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+# Configure the tros.b environment
+source /opt/tros/jazzy/setup.bash
 ```
 
 </TabItem>

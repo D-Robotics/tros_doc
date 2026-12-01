@@ -128,6 +128,15 @@ sudo apt install tros-humble
 ```
 
 </TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+sudo apt update
+sudo apt install tros-jazzy
+```
+
+</TabItem>
 </Tabs>
 </DocScope>
 
@@ -322,6 +331,28 @@ Description: TogetheROS Bot
 ```
 
 可以看到当前 tros.b 版本已升级为 2.2.0 版本。
+
+</TabItem>
+
+<TabItem value="jazzy" label="Jazzy">
+
+```bash
+root@ubuntu:~# apt show tros-jazzy
+Package: tros-jazzy
+Version: 2.5.8-noble.20261128.003312
+Priority: optional
+Section: misc
+Maintainer: zhuo <zhuo.wang@d-robotics.cc>
+Installed-Size: 52.2 kB
+Depends: hobot-models-basic, tros-jazzy-ai-msgs, tros-jazzy-audio-control, tros-jazzy-audio-msg, tros-jazzy-audio-tracking, tros-jazzy-base, tros-jazzy-clip-encode-image, tros-jazzy-clip-encode-text, tros-jazzy-clip-manage, tros-jazzy-clip-msgs, tros-jazzy-dnn-benchmark-example, tros-jazzy-dnn-node, tros-jazzy-dnn-node-example, tros-jazzy-dnn-node-sample, tros-jazzy-dstereo-occnet, tros-jazzy-elevation-net, tros-jazzy-face-age-detection, tros-jazzy-face-landmarks-detection, tros-jazzy-hand-gesture-detection, tros-jazzy-hand-landmarks-mediapipe, tros-jazzy-hand-lmk-detection, tros-jazzy-hbm-img-msgs, tros-jazzy-hobot-codec, tros-jazzy-hobot-cv, tros-jazzy-hobot-dosod, tros-jazzy-hobot-falldown-detection, tros-jazzy-hobot-image-publisher, tros-jazzy-hobot-mot, tros-jazzy-hobot-rtsp-client, tros-jazzy-hobot-shm, tros-jazzy-hobot-stereonet, tros-jazzy-hobot-stereonet-utils, tros-jazzy-hobot-usb-cam, tros-jazzy-hobot-visualization, tros-jazzy-hobot-yolo-world, tros-jazzy-hobot-zed-cam, tros-jazzy-img-msgs, tros-jazzy-imu-sensor, tros-jazzy-mipi-cam, tros-jazzy-mono-edgesam, tros-jazzy-mono-mobilesam, tros-jazzy-mono-ocr-detection, tros-jazzy-mono-ocr-recognition, tros-jazzy-mono-pwcnet, tros-jazzy-mono2d-body-detection, tros-jazzy-mono2d-trash-detection, tros-jazzy-mono3d-indoor-detection, tros-jazzy-palm-detection-mediapipe, tros-jazzy-pointcloud-web-viewer, tros-jazzy-reid, tros-jazzy-tros-lowpass-filter, tros-jazzy-tros-perception-fusion, tros-jazzy-websocket, tros-jazzy-ros-workspace
+Download-Size: 6,398 B
+APT-Manual-Installed: yes
+APT-Sources: http://archive.d-robotics.cc/ubuntu-rdk-x5-beta noble/main arm64 Packages
+Description: TogetheROS Bot
+
+```
+
+可以看到当前 tros.b 版本已升级为 2.5.8 版本。
 
 </TabItem>
 </Tabs>

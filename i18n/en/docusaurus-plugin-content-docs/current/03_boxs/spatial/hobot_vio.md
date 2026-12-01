@@ -22,6 +22,15 @@ Code repository: (https://github.com/D-Robotics/hobot_vio.git)
 | ------ | ------------ | ------------------------------------------------------------ |
 | RDK X3, RDK X3 Module | Ubuntu 20.04 (Foxy), Ubuntu 22.04 (Humble) | Use RealSense image and IMU data as algorithm input; algorithm outputs robot motion trajectory, which can be visualized on rviz2 on PC |
 | RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble) | Use RealSense image and IMU data as algorithm input; algorithm outputs robot motion trajectory, which can be visualized on rviz2 on PC |
+
+<DocScope products="RDK-X5">
+
+:::info
+The Ubuntu 24.04 (Jazzy) version of RDK X5 does not provide the hobot_vio package; this chapter applies to the Ubuntu 22.04 (Humble) version only.
+:::
+
+</DocScope>
+
 ## Preparation
 
 1. RDK has been flashed with the Ubuntu system image.
