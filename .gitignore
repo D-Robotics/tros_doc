@@ -40,3 +40,6 @@ src/context/generated-sidebar-config.json
 .agentsroom/handoff-summary-*.md
 .agentsroom/fork-context-*.txt
 .agentsroom/transfer-context-*.txt
+
+# Algolia/MCP 索引中间产物
+scripts/_algolia_tmp/
