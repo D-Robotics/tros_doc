@@ -94,8 +94,8 @@ RDK板端运行speech_agent_asr package：
 
    ```shell
    # 下载并安装ASR模型
-   wget https://archive.d-robotics.cc/TogetheROS/files/speech_solution/speech_agent_asr/speech_agent_asr_v1.1.0.tar.gz
-   tar -zxvf speech_agent_asr_v1.1.0.tar.gz -C /opt/tros/${TROS_DISTRO}/lib/
+   wget https://archive.d-robotics.cc/TogetheROS/files/speech_solution/speech_agent_asr/speech_agent_asr_v1.2.0.tar.gz
+   tar -zxvf speech_agent_asr_v1.2.0.tar.gz -C /opt/tros/${TROS_DISTRO}/lib/
 
    # 启动 launch 文件（默认使用 /asr_text 发布识别结果）
    ros2 launch speech_agent_asr speech_agent_asr.launch.py

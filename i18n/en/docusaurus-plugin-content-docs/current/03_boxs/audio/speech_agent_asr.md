@@ -94,8 +94,8 @@ Running the speech_agent_asr package on the RDK:
 
    ```shell
    # Download and install the ASR model
-   wget https://archive.d-robotics.cc/TogetheROS/files/speech_solution/speech_agent_asr/speech_agent_asr_v1.1.0.tar.gz
-   tar -zxvf speech_agent_asr_v1.1.0.tar.gz -C /opt/tros/${TROS_DISTRO}/lib/
+   wget https://archive.d-robotics.cc/TogetheROS/files/speech_solution/speech_agent_asr/speech_agent_asr_v1.2.0.tar.gz
+   tar -zxvf speech_agent_asr_v1.2.0.tar.gz -C /opt/tros/${TROS_DISTRO}/lib/
 
    # Start the launch file(by default, recognition results are published to /asr_text)
    ros2 launch speech_agent_asr speech_agent_asr.launch.py
