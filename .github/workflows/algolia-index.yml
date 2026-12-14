@@ -8,8 +8,9 @@ on:
   workflow_dispatch:
 
 concurrency:
+  # 索引重建排队执行；取消正在写索引的那次会留下半份产物。
   group: algolia-index-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   algolia-index:
@@ -18,13 +19,41 @@ jobs:
         github.event_name == 'workflow_dispatch' ||
         github.event.workflow_run.conclusion == 'success'
       }}
-    runs-on: ubuntu-latest
+    # 必须跑 self-hosted：OSS key 不放行 GitHub 托管机 IP，托管机上传报 403 InvalidAccessKeyId。
+    runs-on: self-hosted
+    timeout-minutes: 30
 
     steps:
+      # runner 到 github.com 偶发断连；先做 30 秒内的可达性探测，失败立即退出
+      - name: Probe github.com egress
+        run: |
+          for i in 1 2 3; do
+            if curl -sS --max-time 10 -o /dev/null https://github.com; then
+              echo "github.com reachable (attempt $i)"
+              exit 0
+            fi
+            echo "Attempt $i failed, retrying..."
+            sleep 5
+          done
+          echo "::error::github.com unreachable from runner"
+          exit 1
+
       - name: Checkout main
         uses: actions/checkout@v4
 
-      - name: Setup Node.js
+      - name: Detect local Node.js on runner
+        id: detect_node
+        run: |
+          if command -v node >/dev/null 2>&1 && command -v npm >/dev/null 2>&1; then
+            echo "has_node=true" >> "$GITHUB_OUTPUT"
+            node -v
+            npm -v
+          else
+            echo "has_node=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Setup Node.js (fallback)
+        if: steps.detect_node.outputs.has_node != 'true'
         uses: actions/setup-node@v4
         with:
           node-version: "24"
