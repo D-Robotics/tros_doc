@@ -12,7 +12,7 @@ import DocScope from '@site/src/components/DocScope';
 
 前提：已通过 deb 包或者源码安装的方式成功安装 TogetheROS.Bot
 
-启动两个终端，均 ssh 登陆至 RDK 平台设备
+启动两个终端，均 ssh 登录至 RDK 平台设备
 
 <DocScope products="RDK-X3">
 <Tabs groupId="tros-distro">
@@ -44,7 +44,7 @@ sudo apt install ros-humble-examples-rclcpp-minimal-publisher ros-humble-example
 ```
 
 :::caution **注意**
-**如果 `sudo apt update` 命令执行失败或报错，请查看[常见问题](https://developer.d-robotics.cc/rdk_x_doc/FAQ/hardware_and_system?v=3.0.0&p=RDK+X3#q10-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86)章节的 `Q10: apt update 命令执行失败或报错如何处理？` 解决。**
+**如果 `sudo apt update` 命令执行失败或报错，请查看 [常见问题](https://developer.d-robotics.cc/rdk_x_doc/FAQ/hardware_and_system?v=3.0.0&p=RDK+X3#q10-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86) 章节的 `Q10: apt update 命令执行失败或报错如何处理？` 解决。**
 :::
 
 第一个终端运行
@@ -78,7 +78,7 @@ sudo apt install ros-humble-examples-rclcpp-minimal-publisher ros-humble-example
 ```
 
 :::caution **注意**
-**如果 `sudo apt update` 命令执行失败或报错，请查看[常见问题](https://developer.d-robotics.cc/rdk_x_doc/FAQ/hardware_and_system?v=3.5.0&p=RDK+X5#q10-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86)章节的 `Q10: apt update 命令执行失败或报错如何处理？` 解决。**
+**如果 `sudo apt update` 命令执行失败或报错，请查看 [常见问题](https://developer.d-robotics.cc/rdk_x_doc/FAQ/hardware_and_system?v=3.5.0&p=RDK+X5#q10-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86) 章节的 `Q10: apt update 命令执行失败或报错如何处理？` 解决。**
 :::
 
 第一个终端运行
@@ -112,7 +112,7 @@ sudo apt install ros-humble-examples-rclcpp-minimal-publisher ros-humble-example
 ```
 
 :::caution **注意**
-**如果 `sudo apt update` 命令执行失败或报错，请查看[常见问题](https://developer.d-robotics.cc/rdk_s_doc/FAQ/hardware_and_system?v=4.0.5&p=RDK+S100#q6-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86)章节的 `Q6: apt update 命令执行失败或报错如何处理？` 解决。**
+**如果 `sudo apt update` 命令执行失败或报错，请查看 [常见问题](https://developer.d-robotics.cc/rdk_s_doc/FAQ/hardware_and_system?v=4.0.5&p=RDK+S100#q6-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86) 章节的 `Q6: apt update 命令执行失败或报错如何处理？` 解决。**
 :::
 
 第一个终端运行
@@ -146,7 +146,7 @@ sudo apt install ros-jazzy-examples-rclcpp-minimal-publisher ros-jazzy-examples-
 ```
 
 :::caution **注意**
-**如果 `sudo apt update` 命令执行失败或报错，请查看[常见问题](https://developer.d-robotics.cc/rdk_s_doc/FAQ/hardware_and_system?v=5.1.0&p=RDK+S600#q6-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86)章节的 `Q6: apt update 命令执行失败或报错如何处理？` 解决。**
+**如果 `sudo apt update` 命令执行失败或报错，请查看 [常见问题](https://developer.d-robotics.cc/rdk_s_doc/FAQ/hardware_and_system?v=5.1.0&p=RDK+S600#q6-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86) 章节的 `Q6: apt update 命令执行失败或报错如何处理？` 解决。**
 :::
 
 第一个终端运行

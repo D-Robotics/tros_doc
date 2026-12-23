@@ -226,7 +226,7 @@ ros2 launch parking_perception parking_perception.launch.py
 
 After the package initializes, the running terminal outputs the following information:
 
-```
+```text
 
 [INFO] [launch]: All log files can be found below /root/.ros/log/2022-08-02-06-46-55-605266-ubuntu-3669
 

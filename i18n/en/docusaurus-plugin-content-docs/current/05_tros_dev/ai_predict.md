@@ -927,7 +927,7 @@ Summary: 1 package finished [33.4s]
 
 The specific error message is as follows:
 
-```
+```bash
 # colcon build --packages-select cpp_dnn_demo
 Starting >>> cpp_dnn_demo
 --- stderr: cpp_dnn_demo                         
@@ -958,7 +958,7 @@ Summary: 0 packages finished [3.44s]
 
 This indicates the ROS2 environment was not configured successfully. Enter the ros2 command in the terminal to check the environment:
 
-```
+```bash
 # ros2
 
 -bash: ros2: command not found
@@ -966,7 +966,7 @@ This indicates the ROS2 environment was not configured successfully. Enter the r
 
 If "command not found" is displayed, the ROS2 environment was not configured successfully. Check whether the `source /opt/tros/setup.bash` command executed successfully. Successful configuration output is as follows:
 
-```
+```bash
 # ros2
 
 usage: ros2 [-h] Call `ros2 <command> -h` for more detailed usage. ...
@@ -981,7 +981,7 @@ optional arguments:
 
 The specific error message is as follows:
 
-```
+```bash
 colcon build --packages-select cpp_dnn_demo
 Starting >>> cpp_dnn_demo
 [Processing: cpp_dnn_demo]
@@ -1196,7 +1196,7 @@ root@ubuntu:~/dev_ws# ros2 run cpp_dnn_demo cpp_dnn_demo
 [WARN] [1666629243.576435625] [dnn_demo]: input fps: 30.01, out fps: 30.07
 ```
 
-The output log shows that during initialization, the model input image resolution used for algorithm inference is 960x544, using one inference task. The configuration file used by the `MOT` algorithm engine is `config/iou2_method_param.json` . During inference, algorithm input and output frame rate is 30fps, with frame rate statistics refreshed every second.
+The output log shows that during initialization, the model input image resolution used for algorithm inference is 960x544, using one inference task. The configuration file used by the `MOT` algorithm engine is `config/iou2_method_param.json` . During inference, algorithm input and output frame rate is 30 fps, with frame rate statistics refreshed every second.
 
 On RDK, use the ros2 command to query and output the `/cpp_dnn_demo` topic message content published by the inference Node:
 
@@ -1500,7 +1500,7 @@ ros2 topic echo /hobot_hand_detection
 
 Output result:
 
-```
+```yaml
 header:
   stamp:
     sec: 1660034025
@@ -1560,7 +1560,7 @@ ros2 topic echo /hobot_hand_lmk_detection
 
 Output result:
 
-```
+```yaml
 header:
   stamp:
     sec: 1660034025

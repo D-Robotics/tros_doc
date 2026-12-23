@@ -69,7 +69,7 @@ New Features:
 Bug Fixes:
 - Fixed crash in [yolov8-seg image segmentation](../03_boxs/segmentation/yolov8_seg.md) algorithm post-processing caused by out-of-bounds boxes.
 - [Image codec](../02_quick_demo/hobot_codec.md) fixed incorrect frame rate statistics.
-- [Stereo MIPI image capture](../02_quick_demo/demo_sensor.md) fixed i2c detection issue; added lpwm switch configuration.
+- [Stereo MIPI image capture](../02_quick_demo/demo_sensor.md) fixed I2C detection issue; added lpwm switch configuration.
 
 ### Version: 2.3.1 (2024-11-20)
 
@@ -312,7 +312,7 @@ New Features:
 Bug Fixes:
 - Fixed crash in [yolov8-seg image segmentation](../03_boxs/segmentation/yolov8_seg.md) algorithm post-processing caused by out-of-bounds boxes.
 - [Image codec](../02_quick_demo/hobot_codec.md) fixed incorrect frame rate statistics.
-- [Stereo MIPI image capture](../02_quick_demo/demo_sensor.md) fixed i2c detection issue; added lpwm switch configuration.
+- [Stereo MIPI image capture](../02_quick_demo/demo_sensor.md) fixed I2C detection issue; added lpwm switch configuration.
 
 ### Version: 2.3.1 (2024-11-20)
 
@@ -452,7 +452,7 @@ New Features:
 Bug Fixes:
 - Fixed crash in [yolov8-seg image segmentation](../03_boxs/segmentation/yolov8_seg.md) algorithm post-processing caused by out-of-bounds boxes.
 - [Image codec](../02_quick_demo/hobot_codec.md) fixed incorrect frame rate statistics.
-- [Stereo MIPI image capture](../02_quick_demo/demo_sensor.md) fixed i2c detection issue; added lpwm switch configuration.
+- [Stereo MIPI image capture](../02_quick_demo/demo_sensor.md) fixed I2C detection issue; added lpwm switch configuration.
 
 ### Version: 2.3.1 (2024-11-20)
 

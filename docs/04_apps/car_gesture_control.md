@@ -52,7 +52,7 @@ App 以 PC 端 Gazebo 仿真环境下的虚拟小车举例，发布的控制指�
  <Tabs groupId="tros-distro">
   <TabItem value="foxy" label="Foxy">
 
-    - Ubuntu 20.04 系统和[ROS2 Foxy 桌面版](https://docs.ros.org/en/foxy/Installation/Ubuntu-Install-Debians.html)
+    - Ubuntu 20.04 系统和 [ROS2 Foxy 桌面版](https://docs.ros.org/en/foxy/Installation/Ubuntu-Install-Debians.html)
     - Gazebo 和 Turtlebot3 相关的功能包，安装方法：
 
      ```shell
@@ -65,7 +65,7 @@ App 以 PC 端 Gazebo 仿真环境下的虚拟小车举例，发布的控制指�
 
   <TabItem value="humble" label="Humble">
 
-    - Ubuntu 22.04 系统和[ROS2 Humble 桌面版](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html)
+    - Ubuntu 22.04 系统和 [ROS2 Humble 桌面版](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html)
     - Gazebo 和 Turtlebot3 相关的功能包，安装方法：
 
      ```shell
@@ -83,7 +83,7 @@ App 以 PC 端 Gazebo 仿真环境下的虚拟小车举例，发布的控制指�
  <Tabs groupId="tros-distro">
   <TabItem value="humble" label="Humble">
 
-    - Ubuntu 22.04 系统和[ROS2 Humble 桌面版](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html)
+    - Ubuntu 22.04 系统和 [ROS2 Humble 桌面版](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html)
     - Gazebo 和 Turtlebot3 相关的功能包，安装方法：
 
      ```shell

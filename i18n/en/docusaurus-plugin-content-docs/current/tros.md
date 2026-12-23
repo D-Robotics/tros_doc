@@ -121,7 +121,7 @@ Apps are algorithm application examples developed based on D-Robotics RDK robot 
 | [Stereo IMU Camera](./03_boxs/spatial/stereo_imu_cam.md) | &#10004; |
 | Visual Inertial Odometry [hobot_vio](./03_boxs/spatial/hobot_vio.md) | &#10004; |
 | Intelligent Speech [hobot_audio](./03_boxs/audio/hobot_audio.md) and Speech-Related Examples | &#10004; |
-| Intelligent Speech [Sensevoice](./03_boxs/audio/sensevoice_ros2.md) | &#10004; |
+| Intelligent Speech [SenseVoice](./03_boxs/audio/sensevoice_ros2.md) | &#10004; |
 | Vision-Language Model [hobot_llamacpp](./03_boxs/generate/hobot_llamacpp.md) | &#10004; |
 | Text-Image Feature Retrieval [hobot_clip](./03_boxs/function/hobot_clip.md) | &#10004; |
 | Optical Flow Estimation [mono_pwcnet](./03_boxs/function/mono_pwcnet.md) | &#10004; |
@@ -156,7 +156,7 @@ Apps are algorithm application examples developed based on D-Robotics RDK robot 
 | LiDAR Object Detection Algorithm [CenterPoint](./03_boxs/driver/hobot_centerpoint.md) | &#10004; |
 | [Stereo Depth Algorithm](./03_boxs/spatial/hobot_stereonet.md) | &#10004; |
 | [Stereo OCC Algorithm](./03_boxs/spatial/dstereo_occupancy.md) | &#10004; |
-| Intelligent Speech [Sensevoice](./03_boxs/audio/sensevoice_ros2.md) | &#10004; |
+| Intelligent Speech [SenseVoice](./03_boxs/audio/sensevoice_ros2.md) | &#10004; |
 | Vision-Language Model [hobot_llamacpp](./03_boxs/generate/hobot_llamacpp.md) | &#10004; |
 | DeepSeek Large Language Model [hobot_xlm](./03_boxs/generate/hobot_xlm.md) | &#10004; |
 | Text-Image Feature Retrieval [hobot_clip](./03_boxs/function/hobot_clip.md) | &#10004; |
@@ -185,7 +185,7 @@ Apps are algorithm application examples developed based on D-Robotics RDK robot 
 | Segment Anything [mono_edgesam](./03_boxs/segmentation/mono_edgesam.md) | &#10004; |
 | Human Body Detection [mono2d_yolo_pose](./03_boxs/body/mono2d_yolo_pose.md)| &#10004; |
 | [Human Body Following](./03_boxs/body/reid.md) | &#10004; |
-| Intelligent Speech [Sensevoice](./03_boxs/audio/sensevoice_ros2.md) | &#10004; |
+| Intelligent Speech [SenseVoice](./03_boxs/audio/sensevoice_ros2.md) | &#10004; |
 | [SLAM Mapping](./04_apps/slam.md) | &#10004; |
 | [Intelligent Box](./04_apps/video_boxs.md) | &#10004; |
 

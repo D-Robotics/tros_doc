@@ -872,7 +872,7 @@ ros2 launch websocket websocket.launch.py websocket_image_topic:=/image websocke
 3. 如遇到 hobot_sensor 节点启动异常，可通过下述步骤进行问题排查：
     - 检查硬件连接
     - 是否设置 tros.b 环境
-    - 参数是否正确，具体参考[README.md](https://github.com/D-Robotics/hobot_mipi_cam/blob/develop/README_cn.md)
+    - 参数是否正确，具体参考 [README.md](https://github.com/D-Robotics/hobot_mipi_cam/blob/develop/README_cn.md)
 4. 由于同时如果两路图像向同一个 topic 发送图像，导致图像冲突，因此启动第二路图像需要重映射 topic，启动第二个相机的指令（仅限 X5 和 S100）：
     <DocScope products="RDK-X5">
     <Tabs groupId="tros-distro">
@@ -1098,7 +1098,7 @@ ros2 launch websocket websocket.launch.py websocket_image_topic:=/image websocke
 2. 如遇到 hobot_sensor 节点启动异常，可通过下述步骤进行问题排查：
     - 检查硬件连接
     - 是否设置 tros.b 环境
-    - 参数是否正确，具体参考[README.md](https://github.com/D-Robotics/hobot_mipi_cam/blob/develop/README_cn.md)
+    - 参数是否正确，具体参考 [README.md](https://github.com/D-Robotics/hobot_mipi_cam/blob/develop/README_cn.md)
 
 </DocScope>
 
@@ -1563,7 +1563,7 @@ ros2 launch realsense2_camera rs_launch.py enable_rgbd:=true enable_sync:=true a
 
 #### 5. 图像和点云的显示
 
-要显示 RealSense 的图像和点云，有多种方式，可参考[数据展示](./demo_render.md)，例如可以在 PC 机上使用 `rviz2` 显示，这种方式需要确认 PC 机能够通过网络访问 RDK，数据通过网络传输，压力较大，可能会出现卡顿的现象。
+要显示 RealSense 的图像和点云，有多种方式，可参考 [数据展示](./demo_render.md)，例如可以在 PC 机上使用 `rviz2` 显示，这种方式需要确认 PC 机能够通过网络访问 RDK，数据通过网络传输，压力较大，可能会出现卡顿的现象。
 
 <img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/05_Robot_development/02_quick_demo/image/demo_sensor/realsense-rviz2.png" alt="在 RViz2 中显示 RealSense 图像与点云的可视化效果" style={{ width: '80%', maxWidth: '980px', height: 'auto', display: 'block', margin: '0 auto' }} /><br/>
 
@@ -1784,7 +1784,7 @@ ros2 launch orbbec_camera gemini2.launch.py depth_registration:=true
 
 #### 5. 图像和点云的显示
 
-要显示 Orbbec 的图像和点云，有多种方式，可参考[数据展示](./demo_render.md)，例如可以在 PC 机上使用 `rviz2` 显示，这种方式需要确认 PC 机能够通过网络访问 RDK，数据通过网络传输，压力较大，可能会出现卡顿的现象。
+要显示 Orbbec 的图像和点云，有多种方式，可参考 [数据展示](./demo_render.md)，例如可以在 PC 机上使用 `rviz2` 显示，这种方式需要确认 PC 机能够通过网络访问 RDK，数据通过网络传输，压力较大，可能会出现卡顿的现象。
 
 <img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/05_Robot_development/02_quick_demo/image/demo_sensor/orbbec-rviz2.png" alt="在 RViz2 中显示 Orbbec 图像与点云的可视化效果" style={{ width: '80%', maxWidth: '980px', height: 'auto', display: 'block', margin: '0 auto' }} /><br/>
 

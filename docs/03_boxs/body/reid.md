@@ -12,7 +12,7 @@ import DocScope from '@site/src/components/DocScope';
 
 ## 功能介绍
 
-Reid package 是基于[Reid](https://github.com/KaiyangZhou/deep-person-reid.git) 量化部署的使用示例。图像数据来源于本地图片回灌和订阅到的 image msg。Reid 依赖人体检测框输入进行人体特征提取, 将每个人物特征编码为[1, 512] 大小的特征, 通过特征余弦相似度的对比, 来判断是否是同个人物。这类方法最大特点是当跟随的目标重新出现在画面时, 会根据特征库里的特征对比, 判断是否是同个实例 ID。
+Reid package 是基于 [Reid](https://github.com/KaiyangZhou/deep-person-reid.git) 量化部署的使用示例。图像数据来源于本地图片回灌和订阅到的 image msg。Reid 依赖人体检测框输入进行人体特征提取, 将每个人物特征编码为[1, 512] 大小的特征, 通过特征余弦相似度的对比, 来判断是否是同个人物。这类方法最大特点是当跟随的目标重新出现在画面时, 会根据特征库里的特征对比, 判断是否是同个实例 ID。
 
 代码仓库：
 
@@ -243,7 +243,7 @@ ros2 launch reid reid.launch.py publish_image_source:=config/person_body.jpg pub
 
 package 初始化后, 在运行终端输出如下信息：
 
-```
+```text
 [INFO] [launch]: All log files can be found below /root/.ros/log/2025-07-28-12-05-31-492990-ubuntu-24131
 [INFO] [launch]: Default logging verbosity is set to INFO
 camera_type is  fb
@@ -384,4 +384,4 @@ webserver has launch
 
 示例中推理的结果会渲染到 Web 上, 在 PC 端的浏览器输入 `http://IP:8000` 即可查看图像和算法渲染效果（IP 为 RDK 的 IP 地址）, 其中每个人物上的 id 为实例 ID 结果。
 
-<img src="http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/05_Robot_development/03_boxs/function/image/box_adv/render_reid.png" alt="Web 端行人重识别结果及实例 ID 渲染效果" style={{ width: '80%', maxWidth: '980px', height: 'auto', display: 'block', margin: '0 auto' }} />
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/05_Robot_development/03_boxs/function/image/box_adv/render_reid.png" alt="Web 端行人重识别结果及实例 ID 渲染效果" style={{ width: '80%', maxWidth: '980px', height: 'auto', display: 'block', margin: '0 auto' }} />

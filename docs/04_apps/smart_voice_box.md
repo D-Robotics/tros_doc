@@ -13,13 +13,13 @@ import DocScope from '@site/src/components/DocScope';
 
 ## 概述
 
-本节介绍如何在RDK平台上体验完整的语音交互功能，它由音频前处理 + 唤醒词/命令词/语音活动检测 + 语音识别 + 语义理解 + 语音合成组成，包含四个节点模块：**speech_agent_audio**、**speech_agent_asr**、**hobot_llamacpp** 和 **speech_agent_tts**。
+本节介绍如何在 RDK 平台上体验完整的语音交互功能，它由音频前处理 + 唤醒词/命令词/语音活动检测 + 语音识别 + 语义理解 + 语音合成组成，包含四个节点模块：**speech_agent_audio**、**speech_agent_asr**、**hobot_llamacpp** 和 **speech_agent_tts**。
 
-[speech_agent_audio](../03_boxs/audio/speech_agent_audio.md) 用于音频降噪，增益控制和回声消除等音频前处理任务，同时实现唤醒词、自定义命令词和语音活动检测，经过预处理后的音频送入[speech_agent_asr](../03_boxs/audio/speech_agent_asr.md) 进行语音识别并输出对应的文本，识别文本交由 [hobot_llamacpp](../03_boxs/generate/hobot_llamacpp.md) 中的语言模型做语义理解和应答生成，最后下发应答文本至 [speech_agent_tts](../03_boxs/audio/speech_agent_tts.md) 合成语音并播放输出。
+[speech_agent_audio](../03_boxs/audio/speech_agent_audio.md) 用于音频降噪，增益控制和回声消除等音频前处理任务，同时实现唤醒词、自定义命令词和语音活动检测，经过预处理后的音频送入 [speech_agent_asr](../03_boxs/audio/speech_agent_asr.md) 进行语音识别并输出对应的文本，识别文本交由 [hobot_llamacpp](../03_boxs/generate/hobot_llamacpp.md) 中的语言模型做语义理解和应答生成，最后下发应答文本至 [speech_agent_tts](../03_boxs/audio/speech_agent_tts.md) 合成语音并播放输出。
 
 完整的语音交互链路如下图所示：
 
-![smart_voice_box](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/05_Robot_development/04_apps/image/smart_voice_box/smart_voice_box_workflow.jpg)
+![smart_voice_box](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/05_Robot_development/04_apps/image/smart_voice_box/smart_voice_box_workflow.jpg)
 
 ## 支持平台
 
@@ -29,9 +29,9 @@ import DocScope from '@site/src/components/DocScope';
 
 ## 准备工作
 
-1. RDK已烧录好Ubuntu系统镜像。
-2. RDK已成功安装TogetheROS.Bot。
-3. RDK已成功安装语音算法包，安装命令：
+1. RDK 已烧录好 Ubuntu 系统镜像。
+2. RDK 已成功安装TogetheROS.Bot。
+3. RDK 已成功安装语音算法包，安装命令：
 
     <DocScope products="RDK-X5">
     <Tabs groupId="tros-distro">
@@ -79,7 +79,7 @@ import DocScope from '@site/src/components/DocScope';
 
 - 已安装语义理解算法包
 
-- RDK连接音频板和扬声器，确认音频板已正确安装：
+- RDK 连接音频板和扬声器，确认音频板已正确安装：
 
     ```bash
     # 检查音频板是否安装成功
@@ -100,7 +100,7 @@ import DocScope from '@site/src/components/DocScope';
 
 <DocScope products="RDK-X5">
 
-![smart_voice_box_device](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/05_Robot_development/04_apps/image/smart_voice_box/smart_voice_box_device.jpg)
+![smart_voice_box_device](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/05_Robot_development/04_apps/image/smart_voice_box/smart_voice_box_device.jpg)
 
 </DocScope>
 
@@ -148,6 +148,6 @@ buffer: '讲个笑话'
 
 ## 注意事项
 
-1. 语音交互链路中的ASR模块启动相对较慢。当日志中出现`[speech_agent_asr]: asr init success`信息时，表示ASR模块已完成初始化。
+1. 语音交互链路中的 ASR 模块启动相对较慢。当日志中出现 `[speech_agent_asr]: asr init success` 信息时，表示 ASR 模块已完成初始化。
 
 2. 如果在使用过程中发现句子开头偶尔会被吞掉，可以尝试在说完唤醒词后稍作停顿，再说文本内容。例如，用“土豆土豆”唤醒设备后，停顿 0.5s ~ 1s 后，说“一加一等于几”。

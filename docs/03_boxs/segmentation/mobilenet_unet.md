@@ -13,7 +13,7 @@ import DocScope from '@site/src/components/DocScope';
 
 mobilenet_unet 分割算法示例使用图片作为输入，利用 BPU 进行算法推理，发布包含分割结果 msg。
 
-mobilenet_unet 是使用[Cityscapes](https://www.cityscapes-dataset.com/)数据集训练出来的 Onnx 模型，支持对人、车辆、路面、路标等类别进行分割。
+mobilenet_unet 是使用 [Cityscapes](https://www.cityscapes-dataset.com/) 数据集训练出来的 Onnx 模型，支持对人、车辆、路面、路标等类别进行分割。
 
 代码仓库： https://github.com/D-Robotics/hobot_dnn
 

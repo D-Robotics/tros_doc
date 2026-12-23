@@ -391,5 +391,5 @@ You can see the current tros.b version has been upgraded to 2.5.0.
 
 :::caution Note
 - The version number `Version` displayed in the query is the actually installed `tros.b` version, which may differ from the version number `Version` shown in this example.
-- For tros.b release version information, see [Release Notes](./changelog).
+- For tros.b release version information, see [Release Notes](./changelog.md).
 :::

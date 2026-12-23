@@ -43,7 +43,7 @@ import DocScope from '@site/src/components/DocScope';
 
 3 可以通过网络访问 RDK 的 PC。
 
-关于 `hobot_dnn` 的详细使用说明可以参考 `hobot_dnn` 代码中的[README.md](https://github.com/D-Robotics/hobot_dnn/blob/develop/README_cn.md)和[接口说明文档](https://github.com/D-Robotics/hobot_dnn/blob/develop/dnn_node/docs/API-Manual/API-Manual.md)。hobot_dnn 的使用逻辑流程如下：
+关于 `hobot_dnn` 的详细使用说明可以参考 `hobot_dnn` 代码中的 [README.md](https://github.com/D-Robotics/hobot_dnn/blob/develop/README_cn.md) 和 [接口说明文档](https://github.com/D-Robotics/hobot_dnn/blob/develop/dnn_node/docs/API-Manual/API-Manual.md)。hobot_dnn 的使用逻辑流程如下：
 
 <img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/05_Robot_development/05_tros_dev/image/ai_predict/dnnnode_workflow.jpg" alt="hobot_dnn / DNN Node 算法推理节点工作流程示意图" style={{ width: '80%', maxWidth: '980px', height: 'auto', display: 'block', margin: '0 auto' }} /><br/>
 
@@ -927,7 +927,7 @@ Summary: 1 package finished [33.4s]
 
 具体错误信息如下：
 
-```
+```bash
 # colcon build --packages-select cpp_dnn_demo
 Starting >>> cpp_dnn_demo
 --- stderr: cpp_dnn_demo                         
@@ -958,7 +958,7 @@ Summary: 0 packages finished [3.44s]
 
 说明 ROS2 环境没有配置成功。在终端输入 ros2 命令进行环境检查：
 
-```
+```bash
 # ros2
 
 -bash: ros2: command not found
@@ -966,7 +966,7 @@ Summary: 0 packages finished [3.44s]
 
 如果提示 “command not found”，说明 ROS2 环境没有配置成功，检查 source /opt/tros/setup.bash 命令是否执行成功。配置成功的输出信息如下：
 
-```
+```bash
 # ros2
 
 usage: ros2 [-h] Call `ros2 <command> -h` for more detailed usage. ...
@@ -981,7 +981,7 @@ optional arguments:
 
 具体错误信息如下：
 
-```
+```bash
 colcon build --packages-select cpp_dnn_demo
 Starting >>> cpp_dnn_demo
 [Processing: cpp_dnn_demo]
@@ -1196,7 +1196,7 @@ root@ubuntu:~/dev_ws# ros2 run cpp_dnn_demo cpp_dnn_demo
 [WARN] [1666629243.576435625] [dnn_demo]: input fps: 30.01, out fps: 30.07
 ```
 
-输出 log 显示，初始化时算法推理使用的模型输入图片分辨率为 960x544，使用一个推理任务， `MOT` 算法引擎使用的配置文件为 `config/iou2_method_param.json` 。推理时算法输入和输出帧率为 30fps，每秒钟刷新一次统计帧率。
+输出 log 显示，初始化时算法推理使用的模型输入图片分辨率为 960x544，使用一个推理任务， `MOT` 算法引擎使用的配置文件为 `config/iou2_method_param.json` 。推理时算法输入和输出帧率为 30 fps，每秒钟刷新一次统计帧率。
 
 在 RDK 上使用 ros2 命令查询并输出推理 Node 发布的 `/cpp_dnn_demo` 话题消息内容：
 
@@ -1323,7 +1323,7 @@ disappeared_targets: []
 
 本章节介绍了如何使用 D-Robotics 提供的模型，基于 `hobot_dnn` 创建并运行一个人体检测的算法推理示例。使用从摄像头发布的图片，获取算法输出并在 PC 端浏览器上实时渲染展示图片和算法推理结果。
 
-用户可以参考 `hobot_dnn` 中的[README.md](https://github.com/D-Robotics/hobot_dnn/blob/develop/README_cn.md)和[接口说明文档](https://github.com/D-Robotics/hobot_dnn/blob/develop/dnn_node/docs/API-Manual/API-Manual.md)，了解更丰富的算法推理功能。
+用户可以参考 `hobot_dnn` 中的 [README.md](https://github.com/D-Robotics/hobot_dnn/blob/develop/README_cn.md) 和 [接口说明文档](https://github.com/D-Robotics/hobot_dnn/blob/develop/dnn_node/docs/API-Manual/API-Manual.md)，了解更丰富的算法推理功能。
 
 ## 算法 wokflow 构建
 
@@ -1500,7 +1500,7 @@ ros2 topic echo /hobot_hand_detection
 
 输出结果：
 
-```
+```yaml
 header:
   stamp:
     sec: 1660034025
@@ -1560,7 +1560,7 @@ ros2 topic echo /hobot_hand_lmk_detection
 
 输出结果：
 
-```
+```yaml
 header:
   stamp:
     sec: 1660034025

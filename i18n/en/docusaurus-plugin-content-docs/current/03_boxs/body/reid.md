@@ -242,7 +242,7 @@ ros2 launch reid reid.launch.py publish_image_source:=config/person_body.jpg pub
 
 After the package initializes, the terminal output is as follows:
 
-```
+```text
 [INFO] [launch]: All log files can be found below /root/.ros/log/2025-07-28-12-05-31-492990-ubuntu-24131
 [INFO] [launch]: Default logging verbosity is set to INFO
 camera_type is  fb
@@ -383,4 +383,4 @@ webserver has launch
 
 In this example, inference results are rendered on the Web. Enter `http://IP:8000` in a PC browser to view the image and algorithm rendering results (IP is the RDK IP address). The ID on each person is the instance ID result.
 
-<img src="http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/05_Robot_development/03_boxs/function/image/box_adv/render_reid.png" alt="Web UI render of person re-identification results with instance IDs" style={{ width: '80%', maxWidth: '980px', height: 'auto', display: 'block', margin: '0 auto' }} /><br/>
+<img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/05_Robot_development/03_boxs/function/image/box_adv/render_reid.png" alt="Web UI render of person re-identification results with instance IDs" style={{ width: '80%', maxWidth: '980px', height: 'auto', display: 'block', margin: '0 auto' }} /><br/>

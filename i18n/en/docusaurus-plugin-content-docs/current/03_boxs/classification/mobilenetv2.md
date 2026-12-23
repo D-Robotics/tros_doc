@@ -308,7 +308,7 @@ The following information is output in the running terminal:
 [example-3] [WARN] [1655095486.057854228] [example]: Smart fps 30.07
 ```
 
-The output log shows that the topic publishing algorithm inference results is `hobot_dnn_detection` , and the topic subscribing to images is `/hbmem_img` . The frame rate for subscribed images and algorithm inference output is approximately 30fps.
+The output log shows that the topic publishing algorithm inference results is `hobot_dnn_detection` , and the topic subscribing to images is `/hbmem_img` . The frame rate for subscribed images and algorithm inference output is approximately 30 fps.
 
 Enter `http://IP:8000` in the browser on the PC to view the image and algorithm rendering results (IP is the IP address of the RDK):
 

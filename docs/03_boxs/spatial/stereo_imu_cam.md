@@ -12,7 +12,7 @@ import TabItem from '@theme/TabItem';
 
 ## 1. 功能介绍
 
-地瓜双目 IMU 相机自带完整的标定参数，包括双目标定参数、IMU 内参、双目和 IMU 之间的外参，用户无需额外标定即可直接使用。
+D-Robotics 双目 IMU 相机自带完整的标定参数，包括双目标定参数、IMU 内参、双目和 IMU 之间的外参，用户无需额外标定即可直接使用。
 利用这些参数，可以通过双目立体匹配算法计算高精度的深度图，实现实时的三维环境感知。
 同时，相机的数据能应用于开源视觉惯性里程计（VIO）算法，如 OpenVINS 等，可计算相机位姿与轨迹信息。
 适用于机器人导航、避障等应用，为开发者提供即插即用的深度感知与视觉惯性融合能力。
@@ -51,7 +51,7 @@ sudo apt install --only-upgrade tros-humble-mipi-cam
 ```
 
 :::caution **注意**
-**如果 `sudo apt update` 命令执行失败或报错，请查看[常见问题](https://developer.d-robotics.cc/rdk_x_doc/FAQ/hardware_and_system?v=3.5.0&p=RDK+X5#q10-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86)章节的 `Q10: apt update 命令执行失败或报错如何处理？` 解决。**
+**如果 `sudo apt update` 命令执行失败或报错，请查看 [常见问题](https://developer.d-robotics.cc/rdk_x_doc/FAQ/hardware_and_system?v=3.5.0&p=RDK+X5#q10-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86) 章节的 `Q10: apt update 命令执行失败或报错如何处理？` 解决。**
 :::
 
 ## 4. 启动双目相机
@@ -123,7 +123,7 @@ log_level:=info
 - mipi_out_format:=nv12 设置图像格式，支持 nv12/bgr8
 - log_level:=info 日志等级，info 等级可以打印标定参数，如果不需要显示那么多信息，则设置为 warn
 
-2. 程序运行成功会打印如下日志，包括相机全部的标定参数，目前双目标定采用鱼眼模式，可以参考[OpenCV fisheye](https://docs.opencv.org/4.x/db/d58/group__calib3d__fisheye.html)的介绍：
+2. 程序运行成功会打印如下日志，包括相机全部的标定参数，目前双目标定采用鱼眼模式，可以参考 [OpenCV fisheye](https://docs.opencv.org/4.x/db/d58/group__calib3d__fisheye.html) 的介绍：
 
 <img src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/05_Robot_development/03_boxs/function/image/box_adv/LH_IMU_cam_run_success_log.png" alt="双目 IMU 相机启动成功并打印标定参数的日志" style={{ width: '100%', maxWidth: '980px', height: 'auto', display: 'block', margin: '0 auto' }} /><br/>
 
@@ -147,7 +147,7 @@ ros2 topic list -v
 
 ### 5.1. 启动指令
 
-- 参考[双目深度算法](./hobot_stereonet.md)，里面有双目算法的相关介绍和启动指令介绍
+- 参考 [双目深度算法](./hobot_stereonet.md)，里面有双目算法的相关介绍和启动指令介绍
 - 本相机启动指令为：
 
 ```bash

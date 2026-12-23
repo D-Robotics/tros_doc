@@ -12,21 +12,21 @@ import DocScope from '@site/src/components/DocScope';
 
 ## 功能介绍
 
-speech_agent_audio采用本地离线模式运行，将麦克风采集到的音频送入模型中进行处理（包括降噪、自动增益控制、回声消除和波束形成等），然后输出**唤醒**、**命令词识别**、**VAD事件**以及**声源定位DOA角度**等信息，speech_agent_audio功能由TogetheROS.Bot的 **speech_agent_audio** package 实现，适用于RDK配套的线形四麦阵列和环形六麦阵列。
+speech_agent_audio 采用本地离线模式运行，将麦克风采集到的音频送入模型中进行处理（包括降噪、自动增益控制、回声消除和波束形成等），然后输出**唤醒**、**命令词识别**、**VAD 事件**以及**声源定位 DOA 角度**等信息，speech_agent_audio 功能由TogetheROS.Bot的 **speech_agent_audio** package 实现，适用于 RDK 配套的线形四麦阵列和环形六麦阵列。
 
-应用场景：speech_agent_audio算法能够检测音频中的唤醒词和自定义命令词，并输出降噪后的ASR音频数据和VAD事件，主要应用于智能家居、智能座舱、智能穿戴设备等领域。
+应用场景：speech_agent_audio 算法能够检测音频中的唤醒词和自定义命令词，并输出降噪后的 ASR 音频数据和 VAD 事件，主要应用于智能家居、智能座舱、智能穿戴设备等领域。
 
 ## 支持平台
 
 | 平台   | 运行环境     | 示例功能                           |
 | ------ | ------------ | ---------------------------------- |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble)| 启动Audio模块并输出唤醒结果 |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble)| 启动 Audio 模块并输出唤醒结果 |
 
 ## 准备工作
 
-1. RDK已烧录好Ubuntu系统镜像。
-2. RDK已成功安装TogetheROS.Bot。
-3. RDK已成功连接音频板。
+1. RDK 已烧录好 Ubuntu 系统镜像。
+2. RDK 已成功安装TogetheROS.Bot。
+3. RDK 已成功连接音频板。
    ```shell
    # 检查音频板是否安装成功
    cat /proc/asound/cards
@@ -64,15 +64,15 @@ speech_agent_audio采用本地离线模式运行，将麦克风采集到的音�
 <DocScope products="RDK-X5">
 
 :::caution **注意**
-**如果 `sudo apt update` 命令执行失败或报错，请查看[常见问题](https://developer.d-robotics.cc/rdk_x_doc/FAQ/hardware_and_system?v=3.5.0&p=RDK+X5#q10-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86)章节的 `Q10: apt update 命令执行失败或报错如何处理？` 解决。**
+**如果 `sudo apt update` 命令执行失败或报错，请查看 [常见问题](https://developer.d-robotics.cc/rdk_x_doc/FAQ/hardware_and_system?v=3.5.0&p=RDK+X5#q10-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86) 章节的 `Q10: apt update 命令执行失败或报错如何处理？` 解决。**
 :::
 </DocScope>
 
 ## 使用介绍
 
-speech_agent_audio开始运行后，会从麦克风阵列采集音频，并将采集到的音频数据送入算法模型中进行处理，输出唤醒事件、命令词、VAD事件、ASR音频数据和声源定位DOA角度信息。唤醒事件通过 `std_msgs::msg::String` 类型消息发布，命令词、声源定位DOA角度、ASR音频数据和VAD事件都通过 `audio_msg::msg::SmartAudioData` 类型消息发布。
+speech_agent_audio 开始运行后，会从麦克风阵列采集音频，并将采集到的音频数据送入算法模型中进行处理，输出唤醒事件、命令词、VAD 事件、ASR 音频数据和声源定位 DOA 角度信息。唤醒事件通过 `std_msgs::msg::String` 类型消息发布，命令词、声源定位 DOA 角度、ASR 音频数据和 VAD 事件都通过 `audio_msg::msg::SmartAudioData` 类型消息发布。
 
-speech_agent_audio支持唤醒词和自定义命令词。命令词定义在 `/opt/tros/${TROS_DISTRO}/lib/speech_agent_audio/res/cmd_word/cmd_word.json` 文件中，默认为：
+speech_agent_audio 支持唤醒词和自定义命令词。命令词定义在 `/opt/tros/${TROS_DISTRO}/lib/speech_agent_audio/res/cmd_word/cmd_word.json` 文件中，默认为：
 
 ```json
 {
@@ -101,17 +101,17 @@ speech_agent_audio支持唤醒词和自定义命令词。命令词定义在 `/op
 }
 ```
 
-另外，speech_agent_audio支持输出声源定位的DOA角度信息，单位为角度。线形麦克风阵列取值范围为 0°~180°，环形麦克风阵列取值范围为 0°~360°。
+另外，speech_agent_audio 支持输出声源定位的 DOA 角度信息，单位为角度。线形麦克风阵列取值范围为 0°~180°，环形麦克风阵列取值范围为 0°~360°。
 
-角度的相对位置关系与麦克风的安装位置强相关，线形四麦阵列DOA角度示意图如下：
+角度的相对位置关系与麦克风的安装位置强相关，线形四麦阵列 DOA 角度示意图如下：
 
-![doa_line_4mic](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/05_Robot_development/03_boxs/function/image/box_adv/doa_line_4mic.jpg)
+![doa_line_4mic](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/05_Robot_development/03_boxs/function/image/box_adv/doa_line_4mic.jpg)
 
-环形六麦阵列DOA角度示意图如下：
+环形六麦阵列 DOA 角度示意图如下：
 
-![doa_circ_6mic](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/05_Robot_development/03_boxs/function/image/box_adv/doa_circ_6mic.jpg)
+![doa_circ_6mic](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/05_Robot_development/03_boxs/function/image/box_adv/doa_circ_6mic.jpg)
 
-RDK板端运行speech_agent_audio package：
+RDK 板端运行 speech_agent_audio package：
 
 1. 配置 tros.b 环境并启动应用
 
@@ -138,7 +138,7 @@ RDK板端运行speech_agent_audio package：
 
 ## 结果分析
 
-在RDK X5上运行时，终端会输出如下信息：
+在 RDK X5 上运行时，终端会输出如下信息：
 
 ```text
 [INFO] [launch]: All log files can be found below /root/.ros/log/2026-07-06-21-25-02-500375-ubuntu-3158
@@ -167,7 +167,7 @@ RDK板端运行speech_agent_audio package：
 [bash-1] alsa_device_init. hwparams(0xaaab181ccf30), swparams(0xaaab181bc440)
 ```
 
-以上log显示，音频设备初始化成功，并且打开了音频设备，可正常采集音频。
+以上 log 显示，音频设备初始化成功，并且打开了音频设备，可正常采集音频。
 
 当说出唤醒词“土豆土豆”时，会触发唤醒，log 显示如下：
 
@@ -195,9 +195,9 @@ RDK板端运行speech_agent_audio package：
 [WARN] [1783391845.219007336] [speech_agent_audio]: angle:138.000000
 ```
 
-log显示，当触发唤醒和命令词时，会输出对应的唤醒词和命令词文字信息以及DOA角度信息，例如，"angle:138.000000" 字段表示DOA角度为138度。
+log 显示，当触发唤醒和命令词时，会输出对应的唤醒词和命令词文字信息以及 DOA 角度信息，例如，"angle:138.000000" 字段表示 DOA 角度为 138 度。
 
-speech_agent_audio发布五个消息话题：**/wkp_text**、**/doa_data**、**/audio_smart**、**/asr_data**、**/vad_data**，在另一个终端使用 `ros2 topic list` 命令可以查询到话题信息：
+speech_agent_audio 发布五个消息话题：**/wkp_text**、**/doa_data**、**/audio_smart**、**/asr_data**、**/vad_data**，在另一个终端使用 `ros2 topic list` 命令可以查询到话题信息：
 
 ```shell
 $ ros2 topic list
@@ -212,6 +212,6 @@ $ ros2 topic list
 | --- | --- | --- |
 | /wkp_text | std_msgs/msg/String | 唤醒词结果 |
 | /audio_smart | audio_msg/msg/SmartAudioData | 命令词结果 |
-| /asr_data | audio_msg/msg/SmartAudioData | 降噪后的ASR音频数据 |
-| /vad_data | audio_msg/msg/SmartAudioData | VAD状态事件（BOS/MID/EOS/超时） |
+| /asr_data | audio_msg/msg/SmartAudioData | 降噪后的 ASR 音频数据 |
+| /vad_data | audio_msg/msg/SmartAudioData | VAD 状态事件（BOS/MID/EOS/超时） |
 | /doa_data | audio_msg/msg/SmartAudioData | 声源定位角度 |

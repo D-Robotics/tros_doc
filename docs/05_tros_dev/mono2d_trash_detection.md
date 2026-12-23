@@ -23,7 +23,7 @@ mono2d_trash_detection package 是基于 hobot_dnn package 开发的 2D 垃圾�
 
 ## 算法介绍
 
-本 package 采用[PaddlePaddle](https://github.com/PaddlePaddle/PaddleDetection.git)开源框架， 利用[PPYOLO](https://github.com/PaddlePaddle/PaddleDetection/tree/release/2.5)模型进行垃圾检测任务设计和训练，具体的模型配置为[ppyolo_r18vd_coco.yml](https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.5/configs/ppyolo/ppyolo_r18vd_coco.yml)。
+本 package 采用 [PaddlePaddle](https://github.com/PaddlePaddle/PaddleDetection.git) 开源框架， 利用 [PPYOLO](https://github.com/PaddlePaddle/PaddleDetection/tree/release/2.5) 模型进行垃圾检测任务设计和训练，具体的模型配置为 [ppyolo_r18vd_coco.yml](https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.5/configs/ppyolo/ppyolo_r18vd_coco.yml)。
 
 算法支持的目标检测类别如下：
 
@@ -41,11 +41,11 @@ mono2d_trash_detection package 是基于 hobot_dnn package 开发的 2D 垃圾�
 
 由于部署阶段我们不考虑算法模型内部的结构信息，只关注算法前后处理环节，前处理部分如图像读取、图像 Resize 等，后处理部分如检测头解码器、非极大值抑制（NMS）等。这些前后处理的方法在多数同类模型中是一致的，通用性较强，因此可以利用基础部署包进行快速部署。
 
-D-Robotics RDK 机器人操作系统提供了[dnn_node_example](https://github.com/D-Robotics/hobot_dnn/tree/develop/dnn_node_example)部署包用于快速部署基础算法。目前支持的常见算法有图像分类、2D 目标检测、语义分割。其中 2D 目标检测集成了 Fasterrcnn、Fcos、yolov2、yolov3、yolov5、SSD、efficientnet 供用户选择。
+D-Robotics RDK 机器人操作系统提供了 [dnn_node_example](https://github.com/D-Robotics/hobot_dnn/tree/develop/dnn_node_example) 部署包用于快速部署基础算法。目前支持的常见算法有图像分类、2D 目标检测、语义分割。其中 2D 目标检测集成了 Fasterrcnn、Fcos、yolov2、yolov3、yolov5、SSD、efficientnet 供用户选择。
 
-本示例利用[dnn_node_example](https://github.com/D-Robotics/hobot_dnn/tree/develop/dnn_node_example)，通过替换 D-Robotics 交叉编译模型、后处理配置文件、检测类别配置文件用以适配自定义检测模型。
+本示例利用 [dnn_node_example](https://github.com/D-Robotics/hobot_dnn/tree/develop/dnn_node_example)，通过替换 D-Robotics 交叉编译模型、后处理配置文件、检测类别配置文件用以适配自定义检测模型。
 
-如果前后处理环节与上述模型不同无法快速适配，自定义部署方法可参考[dnn_node_sample](https://github.com/D-Robotics/hobot_dnn/tree/develop/dnn_node_example)示例。
+如果前后处理环节与上述模型不同无法快速适配，自定义部署方法可参考 [dnn_node_sample](https://github.com/D-Robotics/hobot_dnn/tree/develop/dnn_node_example) 示例。
 
 ### RDK 平台
 
@@ -53,21 +53,21 @@ D-Robotics RDK 机器人操作系统提供了[dnn_node_example](https://github.c
 
 2. RDK 已成功安装 TogetheROS.Bot。
 
-3. 获得 D-Robotics 交叉编译模型（如本例中[ppyolo_trashdet_416x416_nv12.bin](https://github.com/D-Robotics/mono2d_trash_detection/blob/develop/config/x3/ppyolo_trashdet_416x416_nv12.bin)
+3. 获得 D-Robotics 交叉编译模型（如本例中 [ppyolo_trashdet_416x416_nv12.bin](https://github.com/D-Robotics/mono2d_trash_detection/blob/develop/config/x3/ppyolo_trashdet_416x416_nv12.bin)
 
-4. 后处理配置文件 (如本例中[ppyoloworkconfig.json](https://github.com/D-Robotics/mono2d_trash_detection/blob/develop/config/ppyoloworkconfig.json))
+4. 后处理配置文件 (如本例中 [ppyoloworkconfig.json](https://github.com/D-Robotics/mono2d_trash_detection/blob/develop/config/ppyoloworkconfig.json))
 
-5. 检测类别配置文件 (如本例中[trash_coco.list](https://github.com/D-Robotics/mono2d_trash_detection/blob/develop/config/trash_coco.list))
+5. 检测类别配置文件 (如本例中 [trash_coco.list](https://github.com/D-Robotics/mono2d_trash_detection/blob/develop/config/trash_coco.list))
 
-3. 获得交叉编译模型（如本例中[ppyolo_trashdet_416x416_nv12.bin](https://github.com/D-Robotics/mono2d_trash_detection/blob/develop/config/x3/ppyolo_trashdet_416x416_nv12.bin)
+3. 获得交叉编译模型（如本例中 [ppyolo_trashdet_416x416_nv12.bin](https://github.com/D-Robotics/mono2d_trash_detection/blob/develop/config/x3/ppyolo_trashdet_416x416_nv12.bin)
 
-4. 后处理配置文件 (如本例中[ppyoloworkconfig.json](https://github.com/D-Robotics/mono2d_trash_detection/blob/develop/config/ppyoloworkconfig.json))
+4. 后处理配置文件 (如本例中 [ppyoloworkconfig.json](https://github.com/D-Robotics/mono2d_trash_detection/blob/develop/config/ppyoloworkconfig.json))
 
-5. 检测类别配置文件 (如本例中[trash_coco.list](https://github.com/D-Robotics/mono2d_trash_detection/blob/develop/config/trash_coco.list))
+5. 检测类别配置文件 (如本例中 [trash_coco.list](https://github.com/D-Robotics/mono2d_trash_detection/blob/develop/config/trash_coco.list))
 
 ## 后处理配置文件说明
 
-config_file 配置文件格式为 json 格式，本示例[ppyoloworkconfig.json](https://github.com/D-Robotics/mono2d_trash_detection/blob/develop/config/ppyoloworkconfig.json)，具体配置如下：
+config_file 配置文件格式为 json 格式，本示例 [ppyoloworkconfig.json](https://github.com/D-Robotics/mono2d_trash_detection/blob/develop/config/ppyoloworkconfig.json)，具体配置如下：
 
 ```bash
   {

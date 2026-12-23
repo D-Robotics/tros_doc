@@ -14,7 +14,7 @@ import DocScope from '@site/src/components/DocScope';
 
 FCOS 目标检测算法示例使用图片作为输入，利用 BPU 进行算法推理，发布包含目标类别和检测框的智能 msg。
 
-FCOS 是 D-Robotics 开源的 Onnx 模型，使用[COCO 数据集](http://cocodataset.org/)进行训练，支持的目标检测类型包括人、动物、水果、交通工具等共 80 种类型。
+FCOS 是 D-Robotics 开源的 Onnx 模型，使用 [COCO 数据集](http://cocodataset.org/) 进行训练，支持的目标检测类型包括人、动物、水果、交通工具等共 80 种类型。
 
 代码仓库： (https://github.com/D-Robotics/hobot_dnn)
 
@@ -228,7 +228,7 @@ ros2 launch dnn_node_example dnn_node_example_feedback.launch.py dnn_example_con
 
 ```
 
-输出 log 显示，发布算法推理结果的 topic 为 `hobot_dnn_detection` ，订阅图片的 topic 为 `/hbmem_img` ，订阅到的图片和算法推理输出帧率约为 30fps。
+输出 log 显示，发布算法推理结果的 topic 为 `hobot_dnn_detection` ，订阅图片的 topic 为 `/hbmem_img` ，订阅到的图片和算法推理输出帧率约为 30 fps。
 
 在 PC 端的浏览器输入 `http://IP:8000` 即可查看图像和算法渲染效果（IP 为 RDK 的 IP 地址）：
 

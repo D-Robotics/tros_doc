@@ -161,7 +161,7 @@ Results are published on `/perception/locateanything`. Prompts are updated throu
 
 #### Local Image Replay
 
-The default launch replays `image/07_detection_multiclass.jpg` at 2 FPS. Change `publish_image_source` to use another image.
+The default launch replays `image/07_detection_multiclass.jpg` at 2 fps. Change `publish_image_source` to use another image.
 
 ##### Commands
 
@@ -259,7 +259,7 @@ targets:
         confidence: -1.0
 ```
 
-The image publisher supplies input at 2 FPS. The result topic's `fps: 1` is the measured inference result rate for this run.
+The image publisher supplies input at 2 fps. The result topic's `fps: 1` is the measured inference result rate for this run.
 
 Terminal 3, Prompt publisher output:
 

@@ -13,7 +13,7 @@ import DocScope from '@site/src/components/DocScope';
 
 YOLO 目标检测算法示例使用图片作为输入，利用 BPU 进行算法推理，发布包含目标类别和检测框的算法 msg。目前支持 YOLOv2、YOLOv3、Ultralytics YOLOv5、YOLOv5x、Ultralytics YOLOv8、YOLOv10、YOLOv11、YOLOv12 等版本。
 
-模型使用[COCO 数据集](http://cocodataset.org/)进行训练，支持的目标检测类型包括人、动物、水果、交通工具等共 80 种类型。
+模型使用 [COCO 数据集](http://cocodataset.org/) 进行训练，支持的目标检测类型包括人、动物、水果、交通工具等共 80 种类型。
 
 也可以使用 Ultralytics 软件包来进行自定义数据集的训练. (https://docs.ultralytics.com/zh/modes/train)
 

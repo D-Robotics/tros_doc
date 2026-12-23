@@ -105,11 +105,11 @@ Additionally, speech_agent_audio supports outputting DOA angle information for s
 
 The relative angular position is closely related to the microphone installation position. The linear four-microphone array DOA angle diagram is shown below:
 
-![doa_line_4mic](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/05_Robot_development/03_boxs/function/image/box_adv/doa_line_4mic.jpg)
+![doa_line_4mic](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/05_Robot_development/03_boxs/function/image/box_adv/doa_line_4mic.jpg)
 
 The circular six-microphone array DOA angle diagram is shown below:
 
-![doa_circ_6mic](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/05_Robot_development/03_boxs/function/image/box_adv/doa_circ_6mic.jpg)
+![doa_circ_6mic](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/05_Robot_development/03_boxs/function/image/box_adv/doa_circ_6mic.jpg)
 
 Running the speech_agent_audio package on the RDK:
 

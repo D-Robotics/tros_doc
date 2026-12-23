@@ -82,19 +82,19 @@ APP 以 PC 端 Gazebo 仿真环境下的虚拟小车举例，发布的控制指�
 <DocScope products="RDK-X3">
 
 :::caution **注意**
-**如果 `sudo apt update` 命令执行失败或报错，请查看[常见问题](https://developer.d-robotics.cc/rdk_x_doc/FAQ/hardware_and_system?v=3.0.0&p=RDK+X3#q10-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86)章节的 `Q10: apt update 命令执行失败或报错如何处理？` 解决。**
+**如果 `sudo apt update` 命令执行失败或报错，请查看 [常见问题](https://developer.d-robotics.cc/rdk_x_doc/FAQ/hardware_and_system?v=3.0.0&p=RDK+X3#q10-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86) 章节的 `Q10: apt update 命令执行失败或报错如何处理？` 解决。**
 :::
 
 </DocScope>
 <DocScope products="RDK-X5">
 
 :::caution **注意**
-**如果 `sudo apt update` 命令执行失败或报错，请查看[常见问题](https://developer.d-robotics.cc/rdk_x_doc/FAQ/hardware_and_system?v=3.5.0&p=RDK+X5#q10-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86)章节的 `Q10: apt update 命令执行失败或报错如何处理？` 解决。**
+**如果 `sudo apt update` 命令执行失败或报错，请查看 [常见问题](https://developer.d-robotics.cc/rdk_x_doc/FAQ/hardware_and_system?v=3.5.0&p=RDK+X5#q10-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86) 章节的 `Q10: apt update 命令执行失败或报错如何处理？` 解决。**
 :::
 
 </DocScope>
 
-4. RDK 已成功接好适配的音频板（可参考[智能语音章节](../03_boxs/audio/hobot_audio.md)）。
+4. RDK 已成功接好适配的音频板（可参考 [智能语音章节](../03_boxs/audio/hobot_audio.md)）。
 
 5. 和 RDK 在同一网段（有线或者连接同一无线网，IP 地址前三段需保持一致）的 PC，PC 端需要安装的环境包括：
 
@@ -102,7 +102,7 @@ APP 以 PC 端 Gazebo 仿真环境下的虚拟小车举例，发布的控制指�
  <Tabs groupId="tros-distro">
   <TabItem value="foxy" label="Foxy">
 
-    - Ubuntu 20.04 系统和[ROS2 Foxy 桌面版](https://docs.ros.org/en/foxy/Installation/Ubuntu-Install-Debians.html)
+    - Ubuntu 20.04 系统和 [ROS2 Foxy 桌面版](https://docs.ros.org/en/foxy/Installation/Ubuntu-Install-Debians.html)
     - Gazebo 和 Turtlebot3 相关的功能包，安装方法：
 
      ```shell
@@ -115,7 +115,7 @@ APP 以 PC 端 Gazebo 仿真环境下的虚拟小车举例，发布的控制指�
 
   <TabItem value="humble" label="Humble">
 
-    - Ubuntu 22.04 系统和[ROS2 Humble 桌面版](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html)
+    - Ubuntu 22.04 系统和 [ROS2 Humble 桌面版](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html)
     - Gazebo 和 Turtlebot3 相关的功能包，安装方法：
 
      ```shell
@@ -133,7 +133,7 @@ APP 以 PC 端 Gazebo 仿真环境下的虚拟小车举例，发布的控制指�
  <Tabs groupId="tros-distro">
   <TabItem value="humble" label="Humble">
 
-    - Ubuntu 22.04 系统和[ROS2 Humble 桌面版](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html)
+    - Ubuntu 22.04 系统和 [ROS2 Humble 桌面版](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html)
     - Gazebo 和 Turtlebot3 相关的功能包，安装方法：
 
      ```shell

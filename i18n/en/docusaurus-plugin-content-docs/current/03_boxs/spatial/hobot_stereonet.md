@@ -1398,7 +1398,7 @@ This is the simplest approach. You only need to publish stereo image and camera 
 
 Left and right images must be vertically stacked into a single image: top half is the left image, bottom half is the right image. Both images must have the same resolution. For example, if the model input size is 640x352, the stitched image is 640x704.
 
-```
+```text
 +------------------+
 |   Left Image     |  640x352
 +------------------+
@@ -1584,7 +1584,7 @@ If you need to call the stereo algorithm API in a standalone project, follow the
 
 **Project directory structure**
 
-```
+```text
 my_stereo_project/
 ├── CMakeLists.txt
 ├── main.cpp

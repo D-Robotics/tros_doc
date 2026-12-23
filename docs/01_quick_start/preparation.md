@@ -38,7 +38,7 @@ TogetheROS.Bot 支持在 RDK 平台的 Ubuntu 系统上安装。使用 Ubuntu �
 
 :::caution **注意**
 - **如果您使用的是 RDK X3，并且安装的是 1.x 版本系统，需要将系统升级到 2.x 版本。**
-- **系统版本号查看方法以及详细说明，请查看[常见问题](https://developer.d-robotics.cc/rdk_x_doc/FAQ/applications_and_examples)。**
+- **系统版本号查看方法以及详细说明，请查看 [常见问题](https://developer.d-robotics.cc/rdk_x_doc/FAQ/applications_and_examples)。**
 :::
 
 </DocScope>
@@ -61,10 +61,10 @@ TogetheROS.Bot 支持在 RDK 平台的 Ubuntu 系统上安装。使用 Ubuntu �
 
 :::caution **注意**
 <DocScope products="RDK-X3">
-**如果 `sudo apt update` 命令执行失败或报错，请查看[常见问题](https://developer.d-robotics.cc/rdk_x_doc/FAQ/hardware_and_system?v=3.0.0&p=RDK+X3#q10-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86)章节的 `Q10: apt update 命令执行失败或报错如何处理？` 解决。**
+**如果 `sudo apt update` 命令执行失败或报错，请查看 [常见问题](https://developer.d-robotics.cc/rdk_x_doc/FAQ/hardware_and_system?v=3.0.0&p=RDK+X3#q10-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86) 章节的 `Q10: apt update 命令执行失败或报错如何处理？` 解决。**
 </DocScope>
 <DocScope products="RDK-X5">
-**如果 `sudo apt update` 命令执行失败或报错，请查看[常见问题](https://developer.d-robotics.cc/rdk_x_doc/FAQ/hardware_and_system?v=3.5.0&p=RDK+X5#q10-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86)章节的 `Q10: apt update 命令执行失败或报错如何处理？` 解决。**
+**如果 `sudo apt update` 命令执行失败或报错，请查看 [常见问题](https://developer.d-robotics.cc/rdk_x_doc/FAQ/hardware_and_system?v=3.5.0&p=RDK+X5#q10-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86) 章节的 `Q10: apt update 命令执行失败或报错如何处理？` 解决。**
 </DocScope>
 :::
 
@@ -72,17 +72,17 @@ TogetheROS.Bot 支持在 RDK 平台的 Ubuntu 系统上安装。使用 Ubuntu �
 <DocScope products="RDK S100,RDK S600">
 :::caution **注意**
 <DocScope products="RDK-S100">
-**如果 `sudo apt update` 命令执行失败或报错，请查看[常见问题](https://developer.d-robotics.cc/rdk_s_doc/FAQ/hardware_and_system#q6-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86)章节的 `Q6: apt update 命令执行失败或报错如何处理？` 解决。**
+**如果 `sudo apt update` 命令执行失败或报错，请查看 [常见问题](https://developer.d-robotics.cc/rdk_s_doc/FAQ/hardware_and_system#q6-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86) 章节的 `Q6: apt update 命令执行失败或报错如何处理？` 解决。**
 </DocScope>
 <DocScope products="RDK-S600">
-**如果 `sudo apt update` 命令执行失败或报错，请查看[常见问题](https://developer.d-robotics.cc/rdk_s_doc/FAQ/hardware_and_system?v=5.1.0&p=RDK+S600#q6-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86)章节的 `Q6: apt update 命令执行失败或报错如何处理？` 解决。**
+**如果 `sudo apt update` 命令执行失败或报错，请查看 [常见问题](https://developer.d-robotics.cc/rdk_s_doc/FAQ/hardware_and_system?v=5.1.0&p=RDK+S600#q6-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86) 章节的 `Q6: apt update 命令执行失败或报错如何处理？` 解决。**
 </DocScope>
 :::
 </DocScope>
 
 ### 系统配置
 
-镜像成功烧写后，需要配置 RDK IP 地址，方便日常使用。登录用户名：root 密码：root。
+镜像成功烧录后，需要配置 RDK IP 地址，方便日常使用。登录用户名：root 密码：root。
 
 :::caution **注意**
 为方便后续顺利安装和使用 tros.b，请使用**root**账户进行登录。
@@ -140,7 +140,7 @@ ping 命令正常返回说明互联网访问以及 DNS 配置均正确
 
 升级系统镜像以及源信息 `sudo apt update` `sudo apt upgrade`
 
-测试 ssh， `ssh root@RDK IP地址` 这里 RDK IP 地址为 10.64.61.228，因此输入 `ssh root@10.64.61.228` ，第一次 ssh 登陆会有如下提示
+测试 ssh， `ssh root@RDK IP地址` 这里 RDK IP 地址为 10.64.61.228，因此输入 `ssh root@10.64.61.228` ，第一次 ssh 登录会有如下提示
 
 ```shell
  ssh root@10.64.61.241

@@ -77,7 +77,7 @@ devmem 0x2b047004 32 0x99
 
 Two experience modes are currently provided: direct terminal text chat, and subscribing to text messages and publishing results as text.
 
-#### Terminal Interactive Experience
+### Terminal Interactive Experience
 
 
 
@@ -109,7 +109,7 @@ After the program starts, you can chat with the robot directly in the current te
 
 Currently supported model types are `DeepSeek_R1_Distill_Qwen_1.5B"` and `"DeepSeek_R1_Distill_Qwen_7B"` . The 7B model is only applicable to RDK S100P.
 
-#### Subscribe and Publish Experience
+### Subscribe and Publish Experience
 
 1. Start hobot_llm
 
