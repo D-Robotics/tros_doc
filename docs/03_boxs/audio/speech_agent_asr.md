@@ -76,8 +76,8 @@ RDK板端运行speech_agent_asr package：
 
    ```shell
    # 下载并安装ASR模型
-   wget https://archive.d-robotics.cc/TogetheROS/files/speech_solution/speech_agent_asr/speech_agent_asr_v1.1.0.tar.gz
-   tar -zxvf speech_agent_asr_v1.1.0.tar.gz -C /opt/tros/${TROS_DISTRO}/lib/
+   wget https://archive.d-robotics.cc/TogetheROS/files/speech_solution/speech_agent_asr/speech_agent_asr_v1.2.0.tar.gz
+   tar -zxvf speech_agent_asr_v1.2.0.tar.gz -C /opt/tros/${TROS_DISTRO}/lib/
 
    # 启动 launch 文件（默认使用 /asr_text 发布识别结果）
    ros2 launch speech_agent_asr speech_agent_asr.launch.py
@@ -91,15 +91,14 @@ RDK板端运行speech_agent_asr package：
 在RDK上运行时，终端会输出如下信息：
 
 ```text
-[INFO] [launch]: All log files can be found below /root/.ros/log/2026-07-06-15-57-22-756663-ubuntu-3450
-[INFO] [launch]: Default logging verbosity is set to INFO
-[INFO] [bash-1]: process started with pid [3451]
-[bash-1] [INFO] [1783324643.764947952] [speech_agent_asr]: This is speech agent asr example!
-[bash-1] [2026-07-06 15:57:23.983] [info] [3453] [:] sa_init: config loaded
-[bash-1] [INFO] [1783324696.558063174] [speech_agent_asr]: asr init success
+[INFO] [bash-1]: process started with pid [3896]
+[bash-1] [INFO] [1798196689.928589641] [speech_agent_asr]: This is speech agent asr example!
+[bash-1] [INFO] [1798196690.044131582] [speech_agent_asr]: asr options: punct=0 itn=0 threads=4 affinity=auto hotwords=off score=2.0
+[bash-1] [INFO] [1798196690.324102744] [speech_agent_asr]: asr init success
+[bash-1] [INFO] [1798196723.817417841] [speech_agent_asr]: create asr session success, cost 33493 ms
 ```
 
-以上log显示speech_agent_asr节点已成功初始化，如果 [speech_agent_audio](speech_agent_audio.md) 节点也已准备就绪，可以说“土豆土豆，明天天气怎么样”，speech_agent_asr发布的识别结果话题默认为 **/asr_text**，并且只有在唤醒后才能说ASR内容。可以使用`ros2 topic echo /asr_text`查看ASR识别结果：
+以上log显示speech_agent_asr节点已成功完成**引擎初始化**和**创建会话**，如果 [speech_agent_audio](speech_agent_audio.md) 节点也已准备就绪，此时就可以说“土豆土豆，明天天气怎么样”，speech_agent_asr发布的识别结果话题默认为 **/asr_text**，并且只有在唤醒后才能说ASR内容。可以使用`ros2 topic echo /asr_text`查看ASR识别结果：
 
 ```
 root@ubuntu:~# ros2 topic echo /asr_text

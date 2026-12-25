@@ -79,7 +79,7 @@ import DocScope from '@site/src/components/DocScope';
 
 - 已安装语义理解算法包
 
-- RDK连接音频板和扬声器，确认音频板已正确安装：
+- RDK连接音频板和扬声器，确认音频板已正确安装，安装方法见 [RDK 音频套件用户手册](https://developer.d-robotics.cc/accessories_audio_kit_doc/overview)。
 
     ```bash
     # 检查音频板是否安装成功
@@ -120,7 +120,10 @@ source /opt/tros/humble/setup.bash
 </DocScope>
 
 ```shell
-# 在启动智能语音盒子之前，你要先下载语言模型到本地，同时要指定 prompt 和 LLM 模型文件路径（启动脚本默认使用线性4麦克风阵列）
+# 在启动智能语音盒子之前，你要先下载和解压ASR资源包到本地
+wget https://archive.d-robotics.cc/TogetheROS/files/speech_solution/speech_agent_asr/speech_agent_asr_v1.2.0.tar.gz
+tar -zxvf speech_agent_asr_v1.2.0.tar.gz -C /opt/tros/${TROS_DISTRO}/lib/
+# 然后下载语言模型到本地，同时要指定 prompt 和 LLM 模型文件路径（启动脚本默认使用线性4麦克风阵列）
 cp -r /opt/tros/${TROS_DISTRO}/lib/hobot_llamacpp/config/ .
 wget https://hf-mirror.com/D-Robotics/InternVL2_5-1B-GGUF-BPU/resolve/main/Qwen2.5-0.5B-Instruct-Q4_0.gguf
 ros2 launch speech_agent_audio speech_agent.launch.py system_prompt:=./config/system_prompt.txt llm_model_name:=./Qwen2.5-0.5B-Instruct-Q4_0.gguf
