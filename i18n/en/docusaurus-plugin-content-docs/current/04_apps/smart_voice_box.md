@@ -87,7 +87,7 @@ The full voice interaction pipeline is illustrated below:
 
 - Semantic understanding algorithm package installed
 
-- Connect an audio board and speaker to the RDK, and verify that the audio board is properly installed:
+- Connect an audio board and speaker to the RDK, and verify that the audio board is properly installed. For installation instructions, see the [RDK Audio Kit User Manual](https://developer.d-robotics.cc/accessories_audio_kit_doc/en/overview):
 
     ```bash
     # Check if the audio board is installed successfully
@@ -136,7 +136,10 @@ source /opt/tros/jazzy/setup.bash
 </DocScope>
 
 ```shell
-# Before starting the smart voice box, you need to download the language model locally, and specify the file paths for the prompt and LLM model. (The launch script uses a 4‑microphone linear array by default.)
+# Before starting the smart voice box, you need to download and extract the ASR resource package locally
+wget https://archive.d-robotics.cc/TogetheROS/files/speech_solution/speech_agent_asr/speech_agent_asr_v1.2.0.tar.gz
+tar -zxvf speech_agent_asr_v1.2.0.tar.gz -C /opt/tros/${TROS_DISTRO}/lib/
+# Then download the language model locally, and specify the file paths for the prompt and LLM model. (The launch script uses a 4‑microphone linear array by default.)
 cp -r /opt/tros/${TROS_DISTRO}/lib/hobot_llamacpp/config/ .
 wget https://hf-mirror.com/D-Robotics/InternVL2_5-1B-GGUF-BPU/resolve/main/Qwen2.5-0.5B-Instruct-Q4_0.gguf
 ros2 launch speech_agent_audio speech_agent.launch.py system_prompt:=./config/system_prompt.txt llm_model_name:=./Qwen2.5-0.5B-Instruct-Q4_0.gguf

@@ -28,7 +28,7 @@ Application scenarios: The speech_agent_audio algorithm can detect wake words an
 
 1. The RDK has been flashed with the Ubuntu system image.
 2. TogetheROS.Bot has been successfully installed on the RDK.
-3. The RDK has been successfully connected to the audio board.
+3. The RDK has been successfully connected to the audio board. For installation instructions, see the [RDK Audio Kit User Manual](https://developer.d-robotics.cc/accessories_audio_kit_doc/en/overview).
    ```shell
    # Check if the audio board is installed successfully
    cat /proc/asound/cards
