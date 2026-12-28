@@ -375,6 +375,24 @@ Bug Fixes:
 
 ## tros-humble
 
+### Version: 2.5.7 (2026-11-20)
+
+New Features ( `RDK S100` platform):
+- Added [OCR text recognition](../03_boxs/function/mono_ocr.md) algorithm, consisting of `mono_ocr_detection` (text detection) and `mono_ocr_recognition` (text recognition) packages, supporting `640×640`, `1080P`, and `2160P` resolution inputs.
+- [Stereo depth estimation algorithm](../03_boxs/spatial/hobot_stereonet.md) adds `S100/S600` `V3.1` and `V3.2` model versions, improving accuracy compared with `V2.X` model versions.
+- [MIPI image capture](../02_quick_demo/demo_sensor.md) adds IMU `event` trigger mode for `S100`.
+- [MIPI image capture](../02_quick_demo/demo_sensor.md) adds main and sub streams for `S100`.
+- Image processing acceleration [ `hobot_cv` ](../02_quick_demo/demo_cv.md) adds `image_processor_plugin` lib.
+- Added point cloud web visualization tool [ `pointcloud_web_viewer` ](https://github.com/D-Robotics/pointcloud_web_viewer); [stereo depth estimation algorithm](../03_boxs/spatial/hobot_stereonet.md) visualization is updated to `pointcloud_web_viewer`, and visualization display stability is improved.
+
+Changes ( `RDK S100` platform):
+- Adapted to system version: `RDKS100_V4.1.0`.
+
+Bug Fixes ( `RDK S100` platform):
+- Image processing acceleration [ `hobot_cv` ](../02_quick_demo/demo_cv.md) fixed the issue that threads do not join on exit.
+- [MIPI image capture](../02_quick_demo/demo_sensor.md) fixed the bug of separate control of `S100` main and sub streams.
+- [MIPI image capture](../02_quick_demo/demo_sensor.md) fixed the eeprom I2C bus traversal hang issue.
+
 ### Version: 2.5.3 (2026-05-08)
 
 New Features ( `RDK S100` platform):
