@@ -1,4 +1,6 @@
 ---
+title: OCR 文本识别
+description: OCR 文本识别算法示例，基于 PaddleOCR ppocrv6 模型实现中英文文字、数字与常用符号的检测与识别。
 sidebar_position: 3
 sidebar_products: RDK-X5,RDK-S100
 ---
@@ -14,7 +16,7 @@ import DocScope from '@site/src/components/DocScope';
 
 OCR 文本识别算法示例由 [mono_ocr_detection](https://github.com/D-Robotics/mono_ocr_detection)（文本检测）和 [mono_ocr_recognition](https://github.com/D-Robotics/mono_ocr_recognition)（文本识别）两个功能包组成，基于 dnn_node 推理框架，是对 [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) ppocrv6 模型的量化部署。
 
-文本检测包使用图片作为输入，利用 BPU 进行算法推理，发布包含文本框坐标的算法 msg；文本识别包订阅检测结果，并结合 NV12 原图裁剪文本区域送入识别模型，发布包含文本内容的算法 msg。两个包配合 websocket package，可在 PC 端浏览器上实时查看图片和对应的 OCR 识别结果。
+文本检测包使用图片作为输入，利用 BPU（Brain Processing Unit）进行算法推理，发布包含文本框坐标的算法 msg；文本识别包订阅检测结果，并结合 NV12 原图裁剪文本区域送入识别模型，发布包含文本内容的算法 msg。两个包配合 websocket package，可在 PC 端浏览器上实时查看图片和对应的 OCR 识别结果。
 
 模型使用 PaddleOCR 官方 ppocrv6 中英文模型，支持中英文文字、数字与常用符号的检测与识别。
 
@@ -33,14 +35,14 @@ OCR 文本识别算法示例由 [mono_ocr_detection](https://github.com/D-Roboti
 
 | 模型 | 平台 | 输入尺寸 | 推理帧率(fps) |
 | ---- | ---- | ---- | ---- |
-| ppocrv6_medium_det_int8_640_m | X5 | 640×640 | 32.53 |
+| ppocrv6_medium_det_int8_640_m | RDK X5 | 640×640 | 32.53 |
 
 </DocScope>
 <DocScope products="RDK-S100">
 
 | 模型 | 平台 | 输入尺寸 | 推理帧率(fps) |
 | ---- | ---- | ---- | ---- |
-| ppocrv6_medium_det_int8_640_m | S100 | 640×640 | 186.25 |
+| ppocrv6_medium_det_int8_640_m | RDK S100 | 640×640 | 186.25 |
 
 </DocScope>
 
@@ -48,15 +50,11 @@ OCR 文本识别算法示例由 [mono_ocr_detection](https://github.com/D-Roboti
 
 ### RDK 平台
 
-1. RDK 已烧录好 RDK OS 系统。
-
-2. RDK 已成功安装 TogetheROS.Bot。
-
-3. RDK 已安装 mono_ocr_detection 和 mono_ocr_recognition 功能包（随 TROS 安装，位于 `/opt/tros/${TROS_DISTRO}/lib/` 路径下）。
-
-4. RDK 已安装 MIPI 或者 USB 摄像头，无摄像头的情况下通过回灌本地 JPEG/PNG 格式图片的方式体验算法效果。
-
-5. 确认 PC 机能够通过网络访问 RDK。
+- RDK 已烧录好 RDK OS 系统。
+- RDK 已成功安装 TogetheROS.Bot。
+- RDK 已安装 mono_ocr_detection 和 mono_ocr_recognition 功能包（随 TROS 安装，位于 `/opt/tros/${TROS_DISTRO}/lib/` 路径下）。
+- RDK 已安装 MIPI 或者 USB 摄像头，无摄像头的情况下通过回灌本地 JPEG/PNG 格式图片的方式体验算法效果。
+- 确认 PC 机能够通过网络访问 RDK。
 
 ## 使用介绍
 
@@ -155,13 +153,14 @@ ros2 launch mono_ocr_recognition mono_ocr_recognition.launch.py mono_ocr_detecti
 - `mono_ocr_detection_config_file`：检测模型配置文件路径，默认 `config/mono_ocr_detection_workconfig.json`。
 - `mono_ocr_detection_image_width` / `mono_ocr_detection_image_height`：输入图片分辨率，默认 960×544。
 - `device`：摄像头设备，USB 摄像头默认 `/dev/video0`，MIPI 摄像头默认 `F37`。
-- `dump_render_img`：是否保存渲染结果图，默认 `0`；设为 `1` 时在运行路径下保存渲染图片。
+- `publish_image_source`：本地回灌图片路径，默认 `./config/component.jpg`（仅 `CAM_TYPE=fb` 时生效）。
+- `mono_ocr_detection_dump_render_img`：检测节点是否保存渲染结果图，默认 `0`；设为 `1` 时在运行路径下保存渲染图片。
 
 <DocScope products="RDK-S100">
 
 **可选：4K 分辨率链路**
 
-`_4k.launch.py` 作为可选项，不在上述主运行方法之内。4K 链路将 3840×2160 全分辨率图片直接送入检测模型（`ppocrv6_medium_det_int8_4k_m`，检测配置使用 `config/mono_ocr_detection_4k_workconfig.json`），适合远距离小字号文本场景。
+`mono_ocr_recognition_4k.launch.py` 作为可选项，不在上述主运行方法之内。4K 链路将 3840×2160 全分辨率图片直接送入检测模型（`ppocrv6_medium_det_int8_4k_m`，检测配置使用 `config/mono_ocr_detection_4k_workconfig.json`），适合远距离小字号文本场景。
 
 <Tabs groupId="tros-distro">
 <TabItem value="humble" label="Humble">
@@ -189,8 +188,6 @@ ros2 launch mono_ocr_recognition mono_ocr_recognition_4k.launch.py
 
 ## 结果分析
 
-在运行终端输出如下信息：
-
 以 RDK S100 本地回灌运行为例，在运行终端输出如下信息：
 
 ```text
@@ -200,7 +197,7 @@ ros2 launch mono_ocr_recognition mono_ocr_recognition_4k.launch.py
 [mono_ocr_recognition-4] [WARN] [1793870934.296509605] [mono_ocr_recognition]: Rec rois: 12, Sub fps: 5.86, Smart fps: 5.88, det msg delay ms: 165, infer time ms: 138, post process time ms: 13
 ```
 
-输出 log 显示：发布算法推理结果的 topic 为 `/hobot_ocr_detection`（检测）与 `/hobot_ocr_recognition`（识别），订阅图片的 topic 为 `/hbmem_img`。检测节点推理耗时 5 ms；识别节点每次处理 12 个文本区域（Rec rois: 12），识别推理耗时约 136 ms；图片订阅帧率与算法输出帧率一致（回灌源为 5 fps 时 Smart fps 约为 5）。
+输出日志显示：发布算法推理结果的话题为 `/hobot_ocr_detection`（检测）与 `/hobot_ocr_recognition`（识别），订阅图片的话题为 `/hbmem_img`。检测节点推理耗时 5 ms；识别节点每次处理 12 个文本区域（Rec rois: 12），识别推理耗时约 136 ms；图片订阅帧率与算法输出帧率一致（回灌源为 5 fps 时 Smart fps 约为 5）。
 
 在 PC 端的浏览器输入 `http://IP:8000` 即可查看图像和算法渲染效果（IP 为 RDK 的 IP 地址）。
 
@@ -208,6 +205,9 @@ ros2 launch mono_ocr_recognition mono_ocr_recognition_4k.launch.py
 
 ## 注意事项
 
-1. `mono_ocr_recognition` 的 launch 不会自动拷贝配置文件，首次运行前需要手动拷贝 `mono_ocr_detection` 和 `mono_ocr_recognition` 两个包的 config 到运行目录（见上文命令）。
-2. 识别节点必须在检测结果话题 `/hobot_ocr_detection` 有输入时才会输出识别结果；全链路 launch 已同时拉起两个节点，单独运行识别节点时需自行提供检测结果。
-3. 回灌或摄像头启动初期，codec 与 websocket 可能输出数条 "未收到图片/AI 数据" 告警，属于启动时序的正常现象，链路建立后自动恢复。
+- `mono_ocr_recognition` 的 launch 不会自动拷贝配置文件，首次运行前需要手动拷贝 `mono_ocr_detection` 和 `mono_ocr_recognition` 两个包的 config 到运行目录（见上文命令）。
+- 识别节点必须在检测结果话题 `/hobot_ocr_detection` 有输入时才会输出识别结果；全链路 launch 已同时拉起两个节点，单独运行识别节点时需自行提供检测结果。
+
+:::note
+回灌或摄像头启动初期，codec 与 websocket 可能输出数条 "未收到图片/AI 数据" 告警，属于启动时序的正常现象，链路建立后自动恢复。
+:::
