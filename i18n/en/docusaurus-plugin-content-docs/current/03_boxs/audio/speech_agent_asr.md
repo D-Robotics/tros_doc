@@ -76,8 +76,8 @@ Running the speech_agent_asr package on the RDK:
 
    ```shell
    # Download and install the ASR model
-   wget https://archive.d-robotics.cc/TogetheROS/files/speech_solution/speech_agent_asr/speech_agent_asr_v1.1.0.tar.gz
-   tar -zxvf speech_agent_asr_v1.1.0.tar.gz -C /opt/tros/${TROS_DISTRO}/lib/
+   wget https://archive.d-robotics.cc/TogetheROS/files/speech_solution/speech_agent_asr/speech_agent_asr_v1.2.0.tar.gz
+   tar -zxvf speech_agent_asr_v1.2.0.tar.gz -C /opt/tros/${TROS_DISTRO}/lib/
 
    # Start the launch file(by default, recognition results are published to /asr_text)
    ros2 launch speech_agent_asr speech_agent_asr.launch.py
@@ -91,15 +91,14 @@ Running the speech_agent_asr package on the RDK:
 The following output is displayed in the terminal when running on the RDK:
 
 ```text
-[INFO] [launch]: All log files can be found below /root/.ros/log/2026-07-06-15-57-22-756663-ubuntu-3450
-[INFO] [launch]: Default logging verbosity is set to INFO
-[INFO] [bash-1]: process started with pid [3451]
-[bash-1] [INFO] [1783324643.764947952] [speech_agent_asr]: This is speech agent asr example!
-[bash-1] [2026-07-06 15:57:23.983] [info] [3453] [:] sa_init: config loaded
-[bash-1] [INFO] [1783324696.558063174] [speech_agent_asr]: asr init success
+[INFO] [bash-1]: process started with pid [3896]
+[bash-1] [INFO] [1798196689.928589641] [speech_agent_asr]: This is speech agent asr example!
+[bash-1] [INFO] [1798196690.044131582] [speech_agent_asr]: asr options: punct=0 itn=0 threads=4 affinity=auto hotwords=off score=2.0
+[bash-1] [INFO] [1798196690.324102744] [speech_agent_asr]: asr init success
+[bash-1] [INFO] [1798196723.817417841] [speech_agent_asr]: create asr session success, cost 33493 ms
 ```
 
-The above log shows that the speech_agent_asr node has been initialized successfully. If the [speech_agent_audio](speech_agent_audio.md) node is also ready, you can say "土豆土豆，明天天气怎么样" (tu dou tu dou, what's the weather like tomorrow). The default topic for recognition results published by speech_agent_asr is **/asr_text**. Moreover, ASR content can only be spoken after the wake word is triggered. You can use `ros2 topic echo /asr_text` to view the ASR recognition result:
+The above log shows that the speech_agent_asr node has successfully completed **engine initialization** and **session creation**. If the [speech_agent_audio](speech_agent_audio.md) node is also ready, you can now say "土豆土豆，明天天气怎么样" (tu dou tu dou, what's the weather like tomorrow). The default topic for recognition results published by speech_agent_asr is **/asr_text**. Moreover, ASR content can only be spoken after the wake word is triggered. You can use `ros2 topic echo /asr_text` to view the ASR recognition result:
 
 ```
 root@ubuntu:~# ros2 topic echo /asr_text
