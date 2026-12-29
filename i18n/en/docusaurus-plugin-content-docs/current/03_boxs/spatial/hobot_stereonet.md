@@ -1406,21 +1406,6 @@ Left and right images must be vertically stacked into a single image: top half i
 +------------------+
 ```
 
-**Stereo image topic `encoding` field:**
-
-StereoNetNode automatically recognizes the image format via the `encoding` field:
-
-```cpp
-// If encoding contains "nv12", process as NV12 without color conversion
-if (stereo_msg->encoding.find("nv12") != std::string::npos) {
-    // Use NV12 data directly
-}
-// Otherwise process as bgr8/rgb8 and automatically convert to NV12
-else {
-    // Auto-convert to NV12 format
-}
-```
-
 **Publishing example:**
 
 ```cpp
@@ -1473,7 +1458,7 @@ After StereoNetNode starts, it automatically publishes the following topics. Sub
 
 If you don't want to depend on the ROS2 framework, you can directly use the `stereonet::StereonetProcess` class for inference. This is suitable for embedded and offline evaluation scenarios.
 
-**14.2.1. Standalone Reference Project**
+#### 14.2.1. Standalone Reference Project
 
 The project source code provides a complete standalone reference project that can be compiled and run directly:
 
@@ -1578,7 +1563,7 @@ After running, fps, latency, cpu_usage, and bpu_usage are printed to the console
 
 The source code `test_perf.cpp` demonstrates a multi-threaded pipeline: capture thread → inference thread → postprocessing/saving thread, serving as a reference for high-performance real-time scenarios.
 
-**14.2.2. Building Your Own C++ Project**
+#### 14.2.2. Building Your Own C++ Project
 
 If you need to call the stereo algorithm API in a standalone project, follow these steps.
 
@@ -1752,12 +1737,3 @@ int main() {
 | `disp_to_depth(disp, depth, intrinsic)`                   | Convert disparity map to depth map (requires camera intrinsics) |
 | `depth_to_pointcloud_rgb(depth, rgb, intrinsic, pcl)`     | Generate colored point cloud from depth map + RGB image         |
 | `convert_visual_img(rgb, disp, depth, intrinsic, visual)` | Generate visualization image with depth annotations             |
-
-**Comparison of the two approaches:**
-
-| Dimension           | ROS2 Topic Integration      | C++ API Direct Calls                     |
-| ------------------- | --------------------------- | ---------------------------------------- |
-| Use case            | Integrate into ROS2 systems | Embedded/offline/non-ROS scenarios       |
-| Difficulty          | Low, just publish topics    | Medium, requires cross-compilation setup |
-| Flexibility         | Depends on ROS2 framework   | High, full control over pipeline         |
-| Image rectification | Must be done separately     | Must be done separately                  |
