@@ -13,7 +13,7 @@ import DocScope from '@site/src/components/DocScope';
 
 ## 功能介绍
 
-**地瓜双目 OCC 算法**订阅双目图像，利用 BPU 进行算法推理，发布占用网格信息。
+**D-Robotics 双目 OCC 算法**订阅双目图像，利用 BPU 进行算法推理，发布占用网格信息。
 
 双目 OCC 算法代码仓库：https://github.com/D-Robotics/dstereo_occnet
 

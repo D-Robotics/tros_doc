@@ -275,7 +275,7 @@ ros2 launch mono2d_body_detection mono2d_body_detection.launch.py publish_image_
 [mono2d_body_detection-3] [WARN] [1660219828.955764872] [mono2d_body_det]: input fps: 30.01, out fps: 30.00
 ```
 
-输出 log 显示，程序运行成功，推理时算法输入和输出帧率为 30fps，每秒钟刷新一次统计帧率。
+输出 log 显示，程序运行成功，推理时算法输入和输出帧率为 30 fps，每秒钟刷新一次统计帧率。
 
 在 PC 端的浏览器输入 `http://IP:8000` 即可查看图像和算法（人体、人头、人脸、人手检测框，检测框类型和目标跟踪 ID，人体关键点）渲染效果（IP 为 RDK 设备的 IP 地址）：
 

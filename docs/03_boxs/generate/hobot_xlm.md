@@ -78,7 +78,7 @@ devmem 0x2b047004 32 0x99
 
 目前提供两种体验方式，一种直接终端输入文本聊天体验，一种订阅文本消息，然后将结果以文本方式发布出去。
 
-#### 终端交互体验
+### 终端交互体验
 
 
 
@@ -110,7 +110,7 @@ ros2 run hobot_xlm hobot_xlm --ros-args -p feed_type:=0 -p model_name:="DeepSeek
 
 当前支持的模型类型为 `DeepSeek_R1_Distill_Qwen_1.5B"` ， `"DeepSeek_R1_Distill_Qwen_7B"` 。其中 7B 模型仅适用于 RDK S100P。
 
-#### 订阅发布体验
+### 订阅发布体验
 
 1. 启动 hobot_llm
 

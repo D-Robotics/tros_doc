@@ -15,7 +15,7 @@ import DocScope from '@site/src/components/DocScope';
 
 本章节介绍模型推理功能的使用，输入一张本地图片进行推理，得到渲染后的图片并保存在本地。
 
-最后展示 TROS 应用算法中的[人体检测](../03_boxs/body/mono2d_body_detection.md)、[年龄识别](../03_boxs/body/mono_face_age_detection.md)、[人脸关键点检测](../03_boxs/body/mono_face_landmarks_detection.md)、[人手关键点检测](../03_boxs/body/hand_lmk_detection.md)、[手势识别](../03_boxs/body/hand_gesture_detection.md)的算法同时推理和融合后的效果。示例使用 MIPI/USB 摄像头/本地回灌输入，通过 WEB 展示推理渲染结果。
+最后展示 TROS 应用算法中的 [人体检测](../03_boxs/body/mono2d_body_detection.md)、[年龄识别](../03_boxs/body/mono_face_age_detection.md)、[人脸关键点检测](../03_boxs/body/mono_face_landmarks_detection.md)、[人手关键点检测](../03_boxs/body/hand_lmk_detection.md)、[手势识别](../03_boxs/body/hand_gesture_detection.md) 的算法同时推理和融合后的效果。示例使用 MIPI/USB 摄像头/本地回灌输入，通过 WEB 展示推理渲染结果。
 
 代码仓库：[https://github.com/D-Robotics/hobot_dnn](https://github.com/D-Robotics/hobot_dnn)
 

@@ -15,7 +15,7 @@ import DocScope from '@site/src/components/DocScope';
 
 Nav2 (Navigation2) is the built-in navigation framework in ROS2, designed to find a safe way for mobile robots to move from point A to point B. Nav2 can also be applied to other robot navigation scenarios, such as dynamic point tracking, which requires dynamic path planning, motor speed calculation, obstacle avoidance, and more.
 
-[SLAM Mapping](./slam) describes how to run SLAM algorithms for mapping. This section describes how to use Nav2 for navigation based on the built map. Similarly, Gazebo is used on the PC to create a virtual environment and robot, Rviz2 is used to set navigation destinations, and the RDK runs the Nav2 program for navigation.
+[SLAM Mapping](./slam.md) describes how to run SLAM algorithms for mapping. This section describes how to use Nav2 for navigation based on the built map. Similarly, Gazebo is used on the PC to create a virtual environment and robot, Rviz2 is used to set navigation destinations, and the RDK runs the Nav2 program for navigation.
 
 
 ## Supported Platforms

@@ -148,7 +148,7 @@ ros2 launch mono_mobilesam sam.launch.py
 
 package 初始化后, 在运行终端输出如下信息：
 
-```
+```text
 [INFO] [launch]: All log files can be found below .ros/log/1970-01-02-22-39-09-001251-buildroot-22955
 [INFO] [hobot_codec_republish-2]: process started with pid [22973]
 [INFO] [mono_mobilesam-3]: process started with pid [22975]

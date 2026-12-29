@@ -14,7 +14,7 @@ import DocScope from '@site/src/components/DocScope';
 
 MobileNet_SSD 目标检测算法示例使用图片作为输入，利用 BPU 进行算法推理，发布包含目标类别和检测框的算法 msg。
 
-Mobilenet_SSD 是从  (https://github.com/chuanqi305/MobileNet-SSD) 获得的 caffe 模型，使用[VOC 数据集](http://host.robots.ox.ac.uk/pascal/VOC/voc2012/)进行训练，支持的目标检测类型包括人、动物、水果、交通工具等共 20 种类型。
+Mobilenet_SSD 是从  (https://github.com/chuanqi305/MobileNet-SSD) 获得的 caffe 模型，使用 [VOC 数据集](http://host.robots.ox.ac.uk/pascal/VOC/voc2012/) 进行训练，支持的目标检测类型包括人、动物、水果、交通工具等共 20 种类型。
 
 代码仓库： (https://github.com/D-Robotics/hobot_dnn)
 
@@ -222,7 +222,7 @@ ros2 launch dnn_node_example dnn_node_example_feedback.launch.py dnn_example_con
 [example-3] [WARN] [1655095282.744084511] [example]: Smart fps 30.00
 ```
 
-输出 log 显示，发布算法推理结果的 topic 为 `hobot_dnn_detection` ，订阅图片的 topic 为 `/hbmem_img` ，订阅到的图片和算法推理输出帧率约为 30fps。
+输出 log 显示，发布算法推理结果的 topic 为 `hobot_dnn_detection` ，订阅图片的 topic 为 `/hbmem_img` ，订阅到的图片和算法推理输出帧率约为 30 fps。
 
 在 PC 端的浏览器输入 `http://IP:8000` 即可查看图像和算法渲染效果（IP 为 RDK 的 IP 地址）：
 

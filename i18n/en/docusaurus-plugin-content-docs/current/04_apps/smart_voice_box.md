@@ -19,7 +19,7 @@ This section describes how to experience the full voice interaction pipeline on 
 
 The full voice interaction pipeline is illustrated below:
 
-![smart_voice_box](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/05_Robot_development/04_apps/image/smart_voice_box/smart_voice_box_workflow.jpg)
+![smart_voice_box](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/05_Robot_development/04_apps/image/smart_voice_box/smart_voice_box_workflow.jpg)
 
 ## Supported Platforms
 
@@ -100,7 +100,7 @@ As shown above, the audio board recording device is "plughw:0,1", and the audio 
 
 <DocScope products="RDK-X5">
 
-![smart_voice_box_device](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/05_Robot_development/04_apps/image/smart_voice_box/smart_voice_box_device.jpg)
+![smart_voice_box_device](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/05_Robot_development/04_apps/image/smart_voice_box/smart_voice_box_device.jpg)
 
 </DocScope>
 

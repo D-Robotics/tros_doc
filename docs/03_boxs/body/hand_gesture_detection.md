@@ -303,7 +303,7 @@ ros2 launch hand_gesture_detection hand_gesture_detection.launch.py publish_imag
 [hand_gesture_detection-5] [WARN] [1660268384.256141566] [hand_gesture_det]: Pub smart fps 30.39
 ```
 
-输出 log 显示，程序运行成功，推理时算法输入和输出帧率为 30fps，每秒钟刷新一次统计帧率。
+输出 log 显示，程序运行成功，推理时算法输入和输出帧率为 30 fps，每秒钟刷新一次统计帧率。
 
 输出 log 显示，订阅到的算法 msg 中有一个 hand（包含人手框和人手关键点检测结果），手势识别算法输出的手势分类结果是 “Palm” 手势（分类结果为 5）。
 

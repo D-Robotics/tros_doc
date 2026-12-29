@@ -12,21 +12,21 @@ import DocScope from '@site/src/components/DocScope';
 
 ## 功能介绍
 
-speech_agent_tts提供语音合成功能，该节点订阅 **/tts_text** 文本消息，将文本合成为音频数据，并通过ALSA接口播放，speech_agent_tts功能由TogetheROS.Bot的 **speech_agent_tts** package 实现。
+speech_agent_tts 提供语音合成功能，该节点订阅 **/tts_text** 文本消息，将文本合成为音频数据，并通过 ALSA 接口播放，speech_agent_tts 功能由TogetheROS.Bot的 **speech_agent_tts** package 实现。
 
-应用场景：speech_agent_tts可将文字转换为对应的语音，主要应用于智能家居、智能座舱、智能穿戴设备等领域的语音交互场景。
+应用场景：speech_agent_tts 可将文字转换为对应的语音，主要应用于智能家居、智能座舱、智能穿戴设备等领域的语音交互场景。
 
 ## 支持平台
 
 | 平台   | 运行环境     | 示例功能                           |
 | ------ | ------------ | ---------------------------------- |
-| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble)| 启动TTS模块并播出合成音频 |
+| RDK X5, RDK X5 Module | Ubuntu 22.04 (Humble)| 启动 TTS 模块并播出合成音频 |
 
 ## 准备工作
 
-1. RDK已烧录好Ubuntu 系统镜像。
-2. RDK已成功安装TogetheROS.Bot。
-3. RDK已成功连接音频板，安装方法见 [RDK 音频套件用户手册](https://developer.d-robotics.cc/accessories_audio_kit_doc/overview)。
+1. RDK 已烧录好 Ubuntu 系统镜像。
+2. RDK 已成功安装TogetheROS.Bot。
+3. RDK 已成功连接音频板，安装方法见 [RDK 音频套件用户手册](https://developer.d-robotics.cc/accessories_audio_kit_doc/overview)。
    ```shell
    # 检查音频板是否安装成功
    cat /proc/asound/cards
@@ -64,13 +64,13 @@ speech_agent_tts提供语音合成功能，该节点订阅 **/tts_text** 文本�
 <DocScope products="RDK-X5">
 
 :::caution **注意**
-**如果 `sudo apt update` 命令执行失败或报错，请查看[常见问题](https://developer.d-robotics.cc/rdk_x_doc/FAQ/hardware_and_system?v=3.5.0&p=RDK+X5#q10-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86)章节的 `Q10: apt update 命令执行失败或报错如何处理？` 解决。**
+**如果 `sudo apt update` 命令执行失败或报错，请查看 [常见问题](https://developer.d-robotics.cc/rdk_x_doc/FAQ/hardware_and_system?v=3.5.0&p=RDK+X5#q10-apt-update-%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%A4%B1%E8%B4%A5%E6%88%96%E6%8A%A5%E9%94%99%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86) 章节的 `Q10: apt update 命令执行失败或报错如何处理？` 解决。**
 :::
 </DocScope>
 
 ## 使用介绍
 
-speech_agent_tts开始运行后，会接收订阅的TTS文本消息，将文本合成为音频数据，并通过扬声器播放。TTS文本消息通过 `std_msgs::msg::String` 类型消息订阅。需要注意在第一次使用时需要连接网络，用于鉴权并在本地生成离线鉴权文件，后续使用时就不需要联网了。
+speech_agent_tts 开始运行后，会接收订阅的 TTS 文本消息，将文本合成为音频数据，并通过扬声器播放。TTS 文本消息通过 `std_msgs::msg::String` 类型消息订阅。需要注意在第一次使用时需要连接网络，用于鉴权并在本地生成离线鉴权文件，后续使用时就不需要联网了。
 
 RDK 板端运行 speech_agent_tts package：
 

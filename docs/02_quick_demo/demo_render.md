@@ -603,7 +603,7 @@ TogetheROS.Bot 兼容 ROS2，为了方便预览图像效果，可以通过 RViz2
    ros2 run rviz2 rviz2
    ```
 
-   注意：RDK 上运行 rviz，需要使用 mobaxterm 等工具进行 ssh 连接，或者命令行 ssh 连接时加上“-Y” 参数。
+   注意：RDK 上运行 rviz，需要使用 MobaXterm 等工具进行 ssh 连接，或者命令行 ssh 连接时加上“-Y” 参数。
 
    在 RViz2 界面上首先点击 add 按钮，然后按照 topic 选择发布的图像，在该示例中 topic 名为/image_raw，然后点击 image：
 
@@ -752,7 +752,7 @@ TogetheROS.Bot 兼容 ROS2，支持通过 RQt 预览压缩格式图像，可以�
    ros2 run rqt_image_view rqt_image_view
    ```
 
-   注意：RDK 上运行 rqt，需要使用 mobaxterm 等工具进行 ssh 连接，或者命令行 ssh 连接时加上“-Y” 参数。
+   注意：RDK 上运行 rqt，需要使用 MobaXterm 等工具进行 ssh 连接，或者命令行 ssh 连接时加上“-Y” 参数。
 
    选择话题 `/image_raw/compressed` ，图像效果图如下：
 

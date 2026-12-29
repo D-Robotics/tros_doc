@@ -14,7 +14,7 @@ import DocScope from '@site/src/components/DocScope';
 
 Ultralytics YOLOv8-Seg 实例分割算法示例使用图片作为输入，利用 BPU 进行算法推理，发布包含检测和分割结果 msg。
 
-YOLOv8-Seg 是使用[COCO128-seg 数据集](http://cocodataset.org/)训练出来的 Onnx 模型，模型来源： https://github.com/D-Robotics/hobot_model 。
+YOLOv8-Seg 是使用 [COCO128-seg 数据集](http://cocodataset.org/) 训练出来的 Onnx 模型，模型来源： https://github.com/D-Robotics/hobot_model 。
 支持对人、动物、水果、交通工具等共 80 种类型进行实例分割。
 
 代码仓库： https://github.com/D-Robotics/hobot_dnn

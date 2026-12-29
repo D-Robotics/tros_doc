@@ -16,7 +16,7 @@ import DocScope from '@site/src/components/DocScope';
 
 前提：
 
-- 开发机能够正常访问[D-Robotics](https://github.com/D-Robotics)组织
+- 开发机能够正常访问 [D-Robotics](https://github.com/D-Robotics) 组织
 - 开发机已安装 docker
 
 ### 编译 tros.b
@@ -250,7 +250,7 @@ vcs-import src < ./robot_dev_config/ros2_release.repos
 编译时，在 `robot_dev_config/aarch64_toolchainfile.cmake` 编译脚本中通过 `CMAKE_SYSROOT` 宏指定 `sysroot_docker` 的安装路径。
 
 :::info
-robot_dev_config 的 tag 号（版本信息），请查看[版本发布记录](./changelog.md)章节。
+robot_dev_config 的 tag 号（版本信息），请查看 [版本发布记录](./changelog.md) 章节。
 :::
 
 #### 3 交叉编译
@@ -319,7 +319,7 @@ vcs-import src < ./robot_dev_config/ros2_release.repos
 ```
 
 :::info
-robot_dev_config 的 tag 号（版本信息），请查看[版本发布记录](./changelog.md)章节。
+robot_dev_config 的 tag 号（版本信息），请查看 [版本发布记录](./changelog.md) 章节。
 :::
 
 ## 常见问题
@@ -332,4 +332,4 @@ A1：如下图所示，vcs import 过程中打印.表示成功拉取 repo，如�
 
 Q2：条件受限无法从 github 拉取代码
 
-A2：可以直接在[TogetheROS 文件服务器](http://archive.d-robotics.cc/TogetheROS/source_code/)中选择下载需要的版本代码。例如 `tros_2.0.0_source_code.tar.gz` 文件对应于 tros.b 2.0.0 版本。
+A2：可以直接在 [TogetheROS 文件服务器](http://archive.d-robotics.cc/TogetheROS/source_code/) 中选择下载需要的版本代码。例如 `tros_2.0.0_source_code.tar.gz` 文件对应于 tros.b 2.0.0 版本。

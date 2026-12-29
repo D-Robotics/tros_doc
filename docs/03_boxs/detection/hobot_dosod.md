@@ -12,7 +12,7 @@ import DocScope from '@site/src/components/DocScope';
 
 ## 功能介绍
 
-DOSOD (Decoupled Open-Set Object Detector)[https://github.com/D-Robotics-AI-Lab/DOSOD] 是地瓜自研的开放词汇目标检测方法，利用输入文本特征进行重参数化，可以实现以零样本的方式更改目标检测类别。此为与常规检测器最大的差别。
+DOSOD (Decoupled Open-Set Object Detector)[https://github.com/D-Robotics-AI-Lab/DOSOD] 是 D-Robotics 自研的开放词汇目标检测方法，利用输入文本特征进行重参数化，可以实现以零样本的方式更改目标检测类别。此为与常规检测器最大的差别。
 
 代码仓库： (https://github.com/D-Robotics/hobot_dosod)
 
@@ -362,4 +362,4 @@ webserver has launch
 
 
 ## 进阶使用
-如果您希望修改自定义类别, 请参考[模型重参数化方法](https://horizonrobotics.feishu.cn/docx/G5z3dOzWKozBtCxBZK9ceWEknTh)
+如果您希望修改自定义类别, 请参考 [模型重参数化方法](https://horizonrobotics.feishu.cn/docx/G5z3dOzWKozBtCxBZK9ceWEknTh)

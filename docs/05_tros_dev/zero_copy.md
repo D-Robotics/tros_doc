@@ -16,13 +16,13 @@ import DocScope from '@site/src/components/DocScope';
 
 :::info
 - tros.b Foxy 版本基于 ROS2 Foxy 新增了 “zero-copy” 功能。
-- tros.b Humble 以及之后的版本使用的是 ROS2 的 “zero-copy” 功能，具体使用方法请参考 ROS2 官方[文档](https://docs.ros.org/en/humble/Tutorials/Advanced/FastDDS-Configuration.html#)和[代码](https://github.com/ros2/demos/blob/humble/demo_nodes_cpp/src/topics/talker_loaned_message.cpp)。
+- tros.b Humble 以及之后的版本使用的是 ROS2 的 “zero-copy” 功能，具体使用方法请参考 ROS2 官方 [文档](https://docs.ros.org/en/humble/Tutorials/Advanced/FastDDS-Configuration.html#) 和 [代码](https://github.com/ros2/demos/blob/humble/demo_nodes_cpp/src/topics/talker_loaned_message.cpp)。
 - tros.b Humble 之后的版本使用方式和 Humble 版本一致，参考本章节的 Humble 版本示例。
 :::
 
 ## 前置条件
 
-已按照[apt 安装与升级](../01_quick_start/install_tros.md)成功安装 tros.b，并已掌握 ROS2 node，topic，qos 等基础知识，以及如何创建 package 和使用自定义消息，具体教程可见 ROS2 官方教程[Creating a package](https://docs.ros.org/en/foxy/Tutorials/Beginner-Client-Libraries/Creating-Your-First-ROS2-Package.html)。
+已按照 [apt 安装与升级](../01_quick_start/install_tros.md) 成功安装 tros.b，并已掌握 ROS2 node，topic，qos 等基础知识，以及如何创建 package 和使用自定义消息，具体教程可见 ROS2 官方教程 [Creating a package](https://docs.ros.org/en/foxy/Tutorials/Beginner-Client-Libraries/Creating-Your-First-ROS2-Package.html)。
 
 ROS2 软件包构建、编译等工具。安装命令： `sudo apt install ros-dev-tools`
 
@@ -41,7 +41,7 @@ ROS2 软件包构建、编译等工具。安装命令： `sudo apt install ros-d
 source /opt/tros/setup.bash
 ```
 
-使用以下命令创建一个 workspace，详细介绍可见 ROS2 官方教程[Creating a workspace](https://docs.ros.org/en/foxy/Tutorials/Workspace/Creating-A-Workspace.html)。
+使用以下命令创建一个 workspace，详细介绍可见 ROS2 官方教程 [Creating a workspace](https://docs.ros.org/en/foxy/Tutorials/Workspace/Creating-A-Workspace.html)。
 
 </TabItem>
 
@@ -52,7 +52,7 @@ source /opt/tros/setup.bash
 source /opt/tros/humble/setup.bash
 ```
 
-使用以下命令创建一个 workspace，详细介绍可见 ROS2 官方教程[Creating a workspace](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-A-Workspace/Creating-A-Workspace.html)。
+使用以下命令创建一个 workspace，详细介绍可见 ROS2 官方教程 [Creating a workspace](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-A-Workspace/Creating-A-Workspace.html)。
 
 </TabItem>
 </Tabs>
@@ -67,7 +67,7 @@ source /opt/tros/humble/setup.bash
 source /opt/tros/humble/setup.bash
 ```
 
-使用以下命令创建一个 workspace，详细介绍可见 ROS2 官方教程[Creating a workspace](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-A-Workspace/Creating-A-Workspace.html)。
+使用以下命令创建一个 workspace，详细介绍可见 ROS2 官方教程 [Creating a workspace](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-A-Workspace/Creating-A-Workspace.html)。
 
 </TabItem>
 </Tabs>
@@ -82,7 +82,7 @@ source /opt/tros/humble/setup.bash
 source /opt/tros/humble/setup.bash
 ```
 
-使用以下命令创建一个 workspace，详细介绍可见 ROS2 官方教程[Creating a workspace](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-A-Workspace/Creating-A-Workspace.html)。
+使用以下命令创建一个 workspace，详细介绍可见 ROS2 官方教程 [Creating a workspace](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-A-Workspace/Creating-A-Workspace.html)。
 
 </TabItem>
 </Tabs>
@@ -97,7 +97,7 @@ source /opt/tros/humble/setup.bash
 source /opt/tros/jazzy/setup.bash
 ```
 
-使用以下命令创建一个 workspace，详细介绍可见 ROS2 官方教程[Creating a workspace](https://docs.ros.org/en/jazzy/Tutorials/Beginner-Client-Libraries/Creating-A-Workspace/Creating-A-Workspace.html)。
+使用以下命令创建一个 workspace，详细介绍可见 ROS2 官方教程 [Creating a workspace](https://docs.ros.org/en/jazzy/Tutorials/Beginner-Client-Libraries/Creating-A-Workspace/Creating-A-Workspace.html)。
 
 </TabItem>
 </Tabs>

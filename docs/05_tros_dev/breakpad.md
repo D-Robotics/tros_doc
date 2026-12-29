@@ -11,7 +11,7 @@ Breakpad 是一个比 Linux core 机制更强大的、用于记录程序崩溃�
 
 ## 前置条件
 
-Breakpad 位于[代码仓库](https://github.com/D-Robotics/breakpad.git)，分支为 develop，目录内包含了经过交叉编译，可在 RDK 上运行的 bin，lib，includes 等文件夹，分别包含了 breakpad 工具，静态链接库，头文件等内容。
+Breakpad 位于 [代码仓库](https://github.com/D-Robotics/breakpad.git)，分支为 develop，目录内包含了经过交叉编译，可在 RDK 上运行的 bin，lib，includes 等文件夹，分别包含了 breakpad 工具，静态链接库，头文件等内容。
 
 ## 支持平台
 

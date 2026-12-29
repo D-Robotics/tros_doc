@@ -156,7 +156,7 @@ Saved
 
 #### 本地图片回灌
 
-默认以 2 FPS 回灌 `image/07_detection_multiclass.jpg`。使用其他图片时修改 `publish_image_source`。
+默认以 2 fps 回灌 `image/07_detection_multiclass.jpg`。使用其他图片时修改 `publish_image_source`。
 
 ##### 启动命令
 
@@ -254,7 +254,7 @@ targets:
         confidence: -1.0
 ```
 
-图片发布节点以 2 FPS 输入，结果话题中的 `fps: 1` 是本次实际推理结果帧率。
+图片发布节点以 2 fps 输入，结果话题中的 `fps: 1` 是本次实际推理结果帧率。
 
 终端 3，Prompt 发布输出：
 

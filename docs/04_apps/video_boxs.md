@@ -35,7 +35,7 @@ import DocScope from '@site/src/components/DocScope';
 
 1. RDK 已烧录好 RDK OS 系统。
 
-2. RDK 安装 TogetheROS.Bot 参照[apt 安装与升级](../01_quick_start/install_tros.md)。
+2. RDK 安装 TogetheROS.Bot 参照 [apt 安装与升级](../01_quick_start/install_tros.md)。
 
 3. 准备支持传输 H264/H265 码流 RTSP 协议的 IPC 设备，并且配置同一网段的 IP 地址。
 
@@ -49,25 +49,25 @@ sudo bash -c "echo performance > /sys/devices/system/cpu/cpufreq/policy0/scaling
 
 <DocScope products="RDK-X3">
 
-6. 启动多路时，ion_size 配置成 1G，请参考[srpi-config 配置](https://developer.d-robotics.cc/rdk_x_doc/System_configuration/srpi-config?v=3.0.0&p=RDK+X3)
+6. 启动多路时，ion_size 配置成 1G，请参考 [srpi-config 配置](https://developer.d-robotics.cc/rdk_x_doc/System_configuration/srpi-config?v=3.0.0&p=RDK+X3)
 
 </DocScope>
 
 <DocScope products="RDK-X5">
 
-6. 启动多路时，ion_size 配置成 1G，请参考[srpi-config 配置](https://developer.d-robotics.cc/rdk_x_doc/System_configuration/srpi-config?v=3.5.0&p=RDK+X5)
+6. 启动多路时，ion_size 配置成 1G，请参考 [srpi-config 配置](https://developer.d-robotics.cc/rdk_x_doc/System_configuration/srpi-config?v=3.5.0&p=RDK+X5)
 
 </DocScope>
 
 <DocScope products="RDK-S100">
 
-6. 启动多路时，ion_size 配置成 1G，请参考[srpi-config 配置](https://developer.d-robotics.cc/rdk_s_doc/System_configuration/srpi-config?v=4.0.5&p=RDK+S100)
+6. 启动多路时，ion_size 配置成 1G，请参考 [srpi-config 配置](https://developer.d-robotics.cc/rdk_s_doc/System_configuration/srpi-config?v=4.0.5&p=RDK+S100)
 
 </DocScope>
 
 <DocScope products="RDK-S600">
 
-6. 启动多路时，ion_size 配置成 1G，请参考[srpi-config 配置](https://developer.d-robotics.cc/rdk_s_doc/System_configuration/srpi-config?v=5.1.0&p=RDK+S600)
+6. 启动多路时，ion_size 配置成 1G，请参考 [srpi-config 配置](https://developer.d-robotics.cc/rdk_s_doc/System_configuration/srpi-config?v=5.1.0&p=RDK+S600)
 
 </DocScope>
 
@@ -256,7 +256,7 @@ launch 脚本中默认的算法引用 yolov8;
         extra_arguments=[{'use_intra_process_comms': True}],
     ) 
 ```
-如果引用算法 yolov5，请修改 config_file 为"config/yolov5xworkconfig.json"，参考[YOLO](../03_boxs/detection/yolo.md)，
+如果引用算法 yolov5，请修改 config_file 为"config/yolov5xworkconfig.json"，参考 [YOLO](../03_boxs/detection/yolo.md)，
 
 ## 结果分析
 

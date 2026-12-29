@@ -100,7 +100,7 @@ The following output is displayed in the terminal when running on the RDK:
 
 The above log shows that the speech_agent_asr node has successfully completed **engine initialization** and **session creation**. If the [speech_agent_audio](speech_agent_audio.md) node is also ready, you can now say "土豆土豆，明天天气怎么样" (tu dou tu dou, what's the weather like tomorrow). The default topic for recognition results published by speech_agent_asr is **/asr_text**. Moreover, ASR content can only be spoken after the wake word is triggered. You can use `ros2 topic echo /asr_text` to view the ASR recognition result:
 
-```
+```bash
 root@ubuntu:~# ros2 topic echo /asr_text
 data: 明天天气怎么样
 ---

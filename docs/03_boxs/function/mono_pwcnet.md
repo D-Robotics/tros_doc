@@ -12,7 +12,7 @@ import DocScope from '@site/src/components/DocScope';
 
 ## 功能介绍
 
-光流估计算法是使用 PwcNet 在[FlyingChairs 数据集](https://lmb.informatik.uni-freiburg.de/resources/datasets/FlyingChairs.en.html)上训练出来的光流估计模型。
+光流估计算法是使用 PwcNet 在 [FlyingChairs 数据集](https://lmb.informatik.uni-freiburg.de/resources/datasets/FlyingChairs.en.html) 上训练出来的光流估计模型。
 
 算法输入为两帧连续的图像数据，输出第一帧图像的光流图，显示第一帧图像中物体分别在水平和竖直方向上的运动矢量。
 
