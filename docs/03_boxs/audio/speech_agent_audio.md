@@ -26,7 +26,7 @@ speech_agent_audio 采用本地离线模式运行，将麦克风采集到的音�
 
 1. RDK 已烧录好 Ubuntu 系统镜像。
 2. RDK 已成功安装TogetheROS.Bot。
-3. RDK 已成功连接音频板。
+3. RDK 已成功连接音频板，安装方法见 [RDK 音频套件用户手册](https://developer.d-robotics.cc/accessories_audio_kit_doc/overview)。
    ```shell
    # 检查音频板是否安装成功
    cat /proc/asound/cards
