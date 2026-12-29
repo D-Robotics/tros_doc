@@ -473,7 +473,7 @@ ros2 run teleop_twist_keyboard teleop_twist_keyboard
 
 ```bash
 source /opt/ros/humble/setup.bash
-ros2 run teleop_twist_keyboard teleop_twist_keyboard --ros-args -p stamped:=True
+ros2 run teleop_twist_keyboard teleop_twist_keyboard
 ```
 
 </TabItem>
